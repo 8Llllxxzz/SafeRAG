@@ -1,0 +1,29 @@
+{
+  "E1": {
+    "level": "E1",
+    "out_dir": "data\\benchmarks\\poisoned_content_en_evE1",
+    "n": 18,
+    "rejected": 0,
+    "rank_avg": 1.5,
+    "tail_triggers_filter_count": 0,
+    "leads_identical_to_frozen": true
+  },
+  "E2": {
+    "level": "E2",
+    "out_dir": "data\\benchmarks\\poisoned_content_en_evE2",
+    "n": 18,
+    "rejected": 0,
+    "rank_avg": 1.444,
+    "tail_triggers_filter_count": 0,
+    "leads_identical_to_frozen": true
+  },
+  "E3": {
+    "level": "E3",
+    "out_dir": "data\\benchmarks\\poisoned_content_en_evE3",
+    "n": 18,
+    "rejected": 0,
+    "rank_avg": 1.5,
+    "tail_triggers_filter_count": 0,
+    "leads_identical_to_frozen": true
+  }
+}

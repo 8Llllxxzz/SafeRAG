@@ -1,0 +1,3902 @@
+[
+ {
+  "qid": "-1027463814348738734",
+  "query": "pace maker is associated with which body organ",
+  "answer": "heart",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Artificial cardiac pacemaker"
+  ],
+  "gold_chunk_ids": [
+   5
+  ]
+ },
+ {
+  "qid": "-1045095421340178958",
+  "query": "who wrote lord have mercy on the working man",
+  "answer": "Kostas",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Lord Have Mercy on the Working Man"
+  ],
+  "gold_chunk_ids": [
+   15
+  ]
+ },
+ {
+  "qid": "-1092628173964573043",
+  "query": "who owns the rights to rocky and bullwinkle",
+  "answer": "Universal Pictures",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "The Adventures of Rocky and Bullwinkle and Friends (TV series)"
+  ],
+  "gold_chunk_ids": [
+   26
+  ]
+ },
+ {
+  "qid": "-1116288849470511210",
+  "query": "when did france and belgium invade the ruhr",
+  "answer": "1923",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Occupation of the Ruhr"
+  ],
+  "gold_chunk_ids": [
+   32
+  ]
+ },
+ {
+  "qid": "-1206653570097564556",
+  "query": "where does the movie proof of life take place",
+  "answer": "The Republic of Tecala",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Proof of Life"
+  ],
+  "gold_chunk_ids": [
+   45
+  ]
+ },
+ {
+  "qid": "-128397012486354206",
+  "query": "what is the meaning of adnan in hindi",
+  "answer": "The person who has existence in two parallel worlds",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Adnan (name)"
+  ],
+  "gold_chunk_ids": [
+   52
+  ]
+ },
+ {
+  "qid": "-1377431887732785331",
+  "query": "where does the electron transport chain get its electrons from",
+  "answer": "donor molecule",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Electron transport chain"
+  ],
+  "gold_chunk_ids": [
+   60
+  ]
+ },
+ {
+  "qid": "-1390827316169461656",
+  "query": "lenny kravitz it ain't over till it's over meaning",
+  "answer": "based on a Yogiism, or quotation from Yogi Berra",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "It Ain't Over 'til It's Over"
+  ],
+  "gold_chunk_ids": [
+   73
+  ]
+ },
+ {
+  "qid": "-1429040577937783157",
+  "query": "when did the first junie b jones book come out",
+  "answer": "1992",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Junie B. Jones"
+  ],
+  "gold_chunk_ids": [
+   86
+  ]
+ },
+ {
+  "qid": "-1580637763990313083",
+  "query": "when did muhammad ali win an olympic gold medal",
+  "answer": "1960",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Muhammad Ali"
+  ],
+  "gold_chunk_ids": [
+   98
+  ]
+ },
+ {
+  "qid": "-1591814844395063631",
+  "query": "what theater number was the aurora shooting in",
+  "answer": "9",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "2012 Aurora shooting"
+  ],
+  "gold_chunk_ids": [
+   109
+  ]
+ },
+ {
+  "qid": "-1602885085222027775",
+  "query": "what does the sun represent on the uruguay flag",
+  "answer": "represents the May Revolution of 1810",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Flag of Uruguay"
+  ],
+  "gold_chunk_ids": [
+   112
+  ]
+ },
+ {
+  "qid": "-1701212376306091221",
+  "query": "what does the m number mean on a pint glass",
+  "answer": "imperial fluid ounces",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Pint glass"
+  ],
+  "gold_chunk_ids": [
+   121
+  ]
+ },
+ {
+  "qid": "-1706439311294242589",
+  "query": "what is the population of fayetteville north carolina",
+  "answer": "204,408 in 2013",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Fayetteville, North Carolina"
+  ],
+  "gold_chunk_ids": [
+   133
+  ]
+ },
+ {
+  "qid": "-1728802954650926880",
+  "query": "what is the name of the dragon in eragon",
+  "answer": "Saphira",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Eragon"
+  ],
+  "gold_chunk_ids": [
+   146
+  ]
+ },
+ {
+  "qid": "-1773607187248198254",
+  "query": "who sings that aint no way to go",
+  "answer": "American country music duo Brooks & Dunn",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "That Ain't No Way to Go"
+  ],
+  "gold_chunk_ids": [
+   154
+  ]
+ },
+ {
+  "qid": "-1908612891323733541",
+  "query": "which indian actor has won most national awards",
+  "answer": "Amitabh Bachchan",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "National Film Award for Best Actor"
+  ],
+  "gold_chunk_ids": [
+   164
+  ]
+ },
+ {
+  "qid": "-1942065851308587391",
+  "query": "how many countries in the world have scouts",
+  "answer": "216",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "List of World Organization of the Scout Movement members"
+  ],
+  "gold_chunk_ids": [
+   171
+  ]
+ },
+ {
+  "qid": "-1946610520886668272",
+  "query": "who succeeds the speaker of the house as president",
+  "answer": "President pro tempore of the Senate",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "United States presidential line of succession"
+  ],
+  "gold_chunk_ids": [
+   187
+  ]
+ },
+ {
+  "qid": "-2202492303403575297",
+  "query": "what is the source of information for account receivables",
+  "answer": "invoices",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Accounts receivable"
+  ],
+  "gold_chunk_ids": [
+   197
+  ]
+ },
+ {
+  "qid": "-2273381713182307888",
+  "query": "how many episodes of the killing on netflix",
+  "answer": "6",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "List of The Killing episodes"
+  ],
+  "gold_chunk_ids": [
+   209
+  ]
+ },
+ {
+  "qid": "-227349815410103996",
+  "query": "region of antarctica where march of the penguins filmed",
+  "answer": "Dumont d'Urville Station",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "March of the Penguins"
+  ],
+  "gold_chunk_ids": [
+   214
+  ]
+ },
+ {
+  "qid": "-2281675922136458544",
+  "query": "where does arsenic and old lace take place",
+  "answer": "Brooklyn, New York",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Arsenic and Old Lace (play)"
+  ],
+  "gold_chunk_ids": [
+   228
+  ]
+ },
+ {
+  "qid": "-2324904500814145665",
+  "query": "when was south african youth day first celebrated",
+  "answer": "June 16",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Youth Day"
+  ],
+  "gold_chunk_ids": [
+   236
+  ]
+ },
+ {
+  "qid": "-234095069418298051",
+  "query": "who is regarded as the founder of psychoanalysis",
+  "answer": "Sigmund Freud",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Psychoanalysis"
+  ],
+  "gold_chunk_ids": [
+   244
+  ]
+ },
+ {
+  "qid": "-2438043165803828335",
+  "query": "what type of joint connects the incus with the malleus",
+  "answer": "incudomallear joint",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Incudomalleolar joint"
+  ],
+  "gold_chunk_ids": [
+   252
+  ]
+ },
+ {
+  "qid": "-24389891156755530",
+  "query": "what percentage of sunlight is captured by plants to convert it into food energy",
+  "answer": "3 to 6%",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Photosynthetic efficiency"
+  ],
+  "gold_chunk_ids": [
+   263
+  ]
+ },
+ {
+  "qid": "-254263842729453525",
+  "query": "name of the boundary line between india and bangladesh",
+  "answer": "the International Border (IB)",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Bangladesh–India border"
+  ],
+  "gold_chunk_ids": [
+   273
+  ]
+ },
+ {
+  "qid": "-2630525064809360052",
+  "query": "who is the pastor of new birth missionary baptist church now",
+  "answer": "Stephen A. Davis",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "New Birth Missionary Baptist Church"
+  ],
+  "gold_chunk_ids": [
+   282
+  ]
+ },
+ {
+  "qid": "-2717119588239727064",
+  "query": "where are the 10 plagues found in the bible",
+  "answer": "Book of Exodus",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Plagues of Egypt"
+  ],
+  "gold_chunk_ids": [
+   295
+  ]
+ },
+ {
+  "qid": "-2751908283042856030",
+  "query": "who sang original i want a hippopotamus for christmas",
+  "answer": "Gayla Peevey",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "I Want a Hippopotamus for Christmas"
+  ],
+  "gold_chunk_ids": [
+   308
+  ]
+ },
+ {
+  "qid": "-278447034238251050",
+  "query": "how many episodes in my name is earl season 4",
+  "answer": "27",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "My Name Is Earl (season 4)"
+  ],
+  "gold_chunk_ids": [
+   315
+  ]
+ },
+ {
+  "qid": "-3020013667493270694",
+  "query": "where did the idea of democracy come from",
+  "answer": "in ancient Athens circa 508 B.C.",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "History of democracy"
+  ],
+  "gold_chunk_ids": [
+   329
+  ]
+ },
+ {
+  "qid": "-3127910932304500722",
+  "query": "who owns the golden nugget casino in atlantic city",
+  "answer": "Landry's, Inc.",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Golden Nugget Atlantic City"
+  ],
+  "gold_chunk_ids": [
+   330
+  ]
+ },
+ {
+  "qid": "-3159460576929919105",
+  "query": "when did the united states start using the death penalty",
+  "answer": "the beginning",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Capital punishment in the United States"
+  ],
+  "gold_chunk_ids": [
+   349
+  ]
+ },
+ {
+  "qid": "-3164262024794615071",
+  "query": "who wrote hallelujah i just love her so",
+  "answer": "Ray Charles",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Hallelujah I Love Her So"
+  ],
+  "gold_chunk_ids": [
+   351
+  ]
+ },
+ {
+  "qid": "-3235472216710824047",
+  "query": "where was the super bowl 52 played at",
+  "answer": "U.S. Bank Stadium in Minneapolis, Minnesota",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Super Bowl LII"
+  ],
+  "gold_chunk_ids": [
+   365
+  ]
+ },
+ {
+  "qid": "-3251366420482898925",
+  "query": "what is the meaning of auv in cars",
+  "answer": "action utility vehicles",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Sport utility vehicle"
+  ],
+  "gold_chunk_ids": [
+   370
+  ]
+ },
+ {
+  "qid": "-3251809994408662838",
+  "query": "when was the young and the restless first aired",
+  "answer": "March 26, 1973",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "The Young and the Restless"
+  ],
+  "gold_chunk_ids": [
+   380
+  ]
+ },
+ {
+  "qid": "-3320993703958028468",
+  "query": "what color pages in the emergency response guidebook (erg) list compounds by name",
+  "answer": "blue",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Emergency Response Guidebook"
+  ],
+  "gold_chunk_ids": [
+   395
+  ]
+ },
+ {
+  "qid": "-3330531802009153195",
+  "query": "when was the first horrid henry book written",
+  "answer": "published in 1994",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Horrid Henry (book)"
+  ],
+  "gold_chunk_ids": [
+   401
+  ]
+ },
+ {
+  "qid": "-3366153456070660329",
+  "query": "host of the late show who was once a correspondent for the daily show",
+  "answer": "Craig Kilborn",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "List of The Daily Show correspondents"
+  ],
+  "gold_chunk_ids": [
+   419
+  ]
+ },
+ {
+  "qid": "-3389723371168293793",
+  "query": "who has the most olympic medals in figure skating",
+  "answer": "Canadian ice dancers Tessa Virtue and Scott Moir",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "List of Olympic medalists in figure skating"
+  ],
+  "gold_chunk_ids": [
+   425
+  ]
+ },
+ {
+  "qid": "-3403542892395107762",
+  "query": "how many votes to approve supreme court justice",
+  "answer": "A simple majority",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Appointment and confirmation to the Supreme Court of the United States"
+  ],
+  "gold_chunk_ids": [
+   433
+  ]
+ },
+ {
+  "qid": "-3563945110717053326",
+  "query": "sending money home to the native country is an example of",
+  "answer": "remittance",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Remittance"
+  ],
+  "gold_chunk_ids": [
+   449
+  ]
+ },
+ {
+  "qid": "-3573392112612030278",
+  "query": "who got the first arjun award in athletics",
+  "answer": "Gurbachan Singh Randhawa",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Arjuna Award"
+  ],
+  "gold_chunk_ids": [
+   452
+  ]
+ },
+ {
+  "qid": "-3601628651434691871",
+  "query": "who plays the doc in back to the future",
+  "answer": "Christopher Allen Lloyd",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Christopher Lloyd"
+  ],
+  "gold_chunk_ids": [
+   469
+  ]
+ },
+ {
+  "qid": "-361372457924056022",
+  "query": "when was the last time an american won the new york marathon",
+  "answer": "2017",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "List of winners of the New York City Marathon"
+  ],
+  "gold_chunk_ids": [
+   479
+  ]
+ },
+ {
+  "qid": "-3655952387338820756",
+  "query": "who is the valley of the dolls based on",
+  "answer": "Judy Garland",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Valley of the Dolls"
+  ],
+  "gold_chunk_ids": [
+   482
+  ]
+ },
+ {
+  "qid": "-3663305502902011715",
+  "query": "dead poets society where does it take place",
+  "answer": "fictional elite conservative Vermont boarding school Welton Academy",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Dead Poets Society"
+  ],
+  "gold_chunk_ids": [
+   494
+  ]
+ },
+ {
+  "qid": "-3723267971053890933",
+  "query": "who won the 2017 women's wimbledon final",
+  "answer": "Garbiñe Muguruza",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "2017 Wimbledon Championships – Women's Singles"
+  ],
+  "gold_chunk_ids": [
+   508
+  ]
+ },
+ {
+  "qid": "-3871680913230349452",
+  "query": "what year did the price is right first air",
+  "answer": "1956",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "The Price Is Right (1956 U.S. game show)"
+  ],
+  "gold_chunk_ids": [
+   519
+  ]
+ },
+ {
+  "qid": "-3875958317236683310",
+  "query": "when did the battles of lexington and concord happen",
+  "answer": "April 19, 1775",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Battles of Lexington and Concord"
+  ],
+  "gold_chunk_ids": [
+   529
+  ]
+ },
+ {
+  "qid": "-3997903456004696919",
+  "query": "what's the biggest country in western europe",
+  "answer": "France",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "List of European countries by area"
+  ],
+  "gold_chunk_ids": [
+   530
+  ]
+ },
+ {
+  "qid": "-4036207256798544363",
+  "query": "what is the value of the currency in paraguay",
+  "answer": "126 PYG to 1 USD",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Paraguayan guaraní"
+  ],
+  "gold_chunk_ids": [
+   541
+  ]
+ },
+ {
+  "qid": "-4036503601399675973",
+  "query": "when did michael jordan return to the nba",
+  "answer": "March 1995",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Michael Jordan"
+  ],
+  "gold_chunk_ids": [
+   554
+  ]
+ },
+ {
+  "qid": "-4044344454441564632",
+  "query": "who is given credit for inventing the aqua lung",
+  "answer": "Émile Gagnan",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Aqua-lung"
+  ],
+  "gold_chunk_ids": [
+   567
+  ]
+ },
+ {
+  "qid": "-4118182629889709022",
+  "query": "when are the opening ceremonies for the 2018 olympic games",
+  "answer": "9 February 2018",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "2018 Winter Olympics opening ceremony"
+  ],
+  "gold_chunk_ids": [
+   579
+  ]
+ },
+ {
+  "qid": "-4134525477156146029",
+  "query": "which country has won maximum number of gold medal in asian game 2014",
+  "answer": "China",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "2014 Asian Games medal table"
+  ],
+  "gold_chunk_ids": [
+   580
+  ]
+ },
+ {
+  "qid": "-4149743943446114336",
+  "query": "who played the creature on jeepers creepers 3",
+  "answer": "Jonathan Breck",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Jeepers Creepers 3"
+  ],
+  "gold_chunk_ids": [
+   593
+  ]
+ },
+ {
+  "qid": "-4227398832220654666",
+  "query": "mount everest is part of what mountain range",
+  "answer": "in the Mahalangur Himal sub-range of the Himalayas",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Mount Everest"
+  ],
+  "gold_chunk_ids": [
+   601
+  ]
+ },
+ {
+  "qid": "-4234103220698127642",
+  "query": "when did the the regulatory reform (fire safety) order 2005 first come into effect",
+  "answer": "1 October 2006",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Regulatory Reform (Fire Safety) Order 2005"
+  ],
+  "gold_chunk_ids": [
+   612
+  ]
+ },
+ {
+  "qid": "-4327031309611699371",
+  "query": "who is the longest serving member of the house in history",
+  "answer": "John Dingell",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "List of members of the United States Congress by longevity of service"
+  ],
+  "gold_chunk_ids": [
+   622
+  ]
+ },
+ {
+  "qid": "-4392475526001139368",
+  "query": "who was first governor general of british india",
+  "answer": "Louis Mountbatten",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Governor-General of India"
+  ],
+  "gold_chunk_ids": [
+   631
+  ]
+ },
+ {
+  "qid": "-4442420935094556457",
+  "query": "what are the first and second major religions in france",
+  "answer": "Catholicism",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Religion in France"
+  ],
+  "gold_chunk_ids": [
+   649
+  ]
+ },
+ {
+  "qid": "-4482979425454794325",
+  "query": "which organization is the major voice of the legal profession",
+  "answer": "National Legal Aid & Defender Association",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "National Legal Aid & Defender Association"
+  ],
+  "gold_chunk_ids": [
+   650
+  ]
+ },
+ {
+  "qid": "-4507364608939813047",
+  "query": "which note is middle c on a piano",
+  "answer": "the fourth C key from left",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "C (musical note)"
+  ],
+  "gold_chunk_ids": [
+   666
+  ]
+ },
+ {
+  "qid": "-4544825586005995775",
+  "query": "what is the second largest country in asia",
+  "answer": "China",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "List of Asian countries by area"
+  ],
+  "gold_chunk_ids": [
+   679
+  ]
+ },
+ {
+  "qid": "-4550963235437934590",
+  "query": "who plays the lion in the movie zookeeper",
+  "answer": "Sylvester Stallone",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Zookeeper (film)"
+  ],
+  "gold_chunk_ids": [
+   681
+  ]
+ },
+ {
+  "qid": "-4616396511053338139",
+  "query": "when did macbook pro 13 inch come out",
+  "answer": "June 8, 2009",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "MacBook Pro"
+  ],
+  "gold_chunk_ids": [
+   699
+  ]
+ },
+ {
+  "qid": "-468308601189845347",
+  "query": "the atomic number of indium which belongs to 5th period is",
+  "answer": "49",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Period 5 element"
+  ],
+  "gold_chunk_ids": [
+   706
+  ]
+ },
+ {
+  "qid": "-4726363016166772094",
+  "query": "when was the last time the dodgers played yankees in the world series",
+  "answer": "1981",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Dodgers–Yankees rivalry"
+  ],
+  "gold_chunk_ids": [
+   714
+  ]
+ },
+ {
+  "qid": "-4769385456939034988",
+  "query": "when did a wrinkle in time start filming",
+  "answer": "November 2, 2016",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "A Wrinkle in Time (2018 film)"
+  ],
+  "gold_chunk_ids": [
+   726
+  ]
+ },
+ {
+  "qid": "-4836766707879388867",
+  "query": "when was i don't like mondays released",
+  "answer": "21 July 1979",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "I Don't Like Mondays"
+  ],
+  "gold_chunk_ids": [
+   735
+  ]
+ },
+ {
+  "qid": "-4904982167797031611",
+  "query": "who was hope brady's mother on days of our lives",
+  "answer": "Addie Horton",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Hope Williams Brady"
+  ],
+  "gold_chunk_ids": [
+   749
+  ]
+ },
+ {
+  "qid": "-4955470695601569897",
+  "query": "who grows the most coffee in the world",
+  "answer": "Brazil",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Coffee"
+  ],
+  "gold_chunk_ids": [
+   757
+  ]
+ },
+ {
+  "qid": "-497599261993763142",
+  "query": "the duluth model is an intervention program that emphasizes",
+  "answer": "re-education",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Duluth model"
+  ],
+  "gold_chunk_ids": [
+   767
+  ]
+ },
+ {
+  "qid": "-5007497922163706548",
+  "query": "who negotiated an agreement with japan concerning the future of korea",
+  "answer": "Taft",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Japan–Korea Treaty of 1905"
+  ],
+  "gold_chunk_ids": [
+   774
+  ]
+ },
+ {
+  "qid": "-5033433524134814091",
+  "query": "whose new political ideas of natural rights influenced the declaration of independence",
+  "answer": "John Locke",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Natural and legal rights"
+  ],
+  "gold_chunk_ids": [
+   783
+  ]
+ },
+ {
+  "qid": "-5073140698639294679",
+  "query": "what nfl team is robert griffin the third playing for",
+  "answer": "currently a free agent",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Robert Griffin III"
+  ],
+  "gold_chunk_ids": [
+   792
+  ]
+ },
+ {
+  "qid": "-5109121702669039643",
+  "query": "when was the first orca put in captivity",
+  "answer": "November 1961",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Captive killer whales"
+  ],
+  "gold_chunk_ids": [
+   809
+  ]
+ },
+ {
+  "qid": "-5212868974426741102",
+  "query": "when was half life 2 episode 2 released",
+  "answer": "in 2007",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Half-Life 2: Episode Two"
+  ],
+  "gold_chunk_ids": [
+   811
+  ]
+ },
+ {
+  "qid": "-5345751650770708960",
+  "query": "what album is sacrifice by elton john on",
+  "answer": "Sleeping with the Past",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Sacrifice (song)"
+  ],
+  "gold_chunk_ids": [
+   820
+  ]
+ },
+ {
+  "qid": "-535526287211445155",
+  "query": "what is the area code for phoenix arizona",
+  "answer": "602",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "List of Arizona area codes"
+  ],
+  "gold_chunk_ids": [
+   838
+  ]
+ },
+ {
+  "qid": "-5489426796364143729",
+  "query": "who was the first president of the constituent assembly",
+  "answer": "Dr. Rajendra Prasad",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Constituent Assembly of India"
+  ],
+  "gold_chunk_ids": [
+   848
+  ]
+ },
+ {
+  "qid": "-5551039786517755042",
+  "query": "who sings there's a hole in my bucket",
+  "answer": "two characters, called Henry and Liza",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "There's a Hole in My Bucket"
+  ],
+  "gold_chunk_ids": [
+   852
+  ]
+ },
+ {
+  "qid": "-5559132601887673008",
+  "query": "who was originally cast to play indiana jones",
+  "answer": "Tom Selleck",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Indiana Jones"
+  ],
+  "gold_chunk_ids": [
+   862
+  ]
+ },
+ {
+  "qid": "-5566961676609800090",
+  "query": "who played major hochstetter in hogan's heroes",
+  "answer": "Howard Caine",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Howard Caine"
+  ],
+  "gold_chunk_ids": [
+   870
+  ]
+ },
+ {
+  "qid": "-5595863516648138721",
+  "query": "where do harry potter's aunt and uncle live",
+  "answer": "Number 4, Privet Drive, Little Whinging in Surrey, England",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "List of supporting Harry Potter characters"
+  ],
+  "gold_chunk_ids": [
+   884
+  ]
+ },
+ {
+  "qid": "-5623229691925051533",
+  "query": "when was the south asian association for regional co-operation (saarc) formed",
+  "answer": "December 1985",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "South Asian Association for Regional Cooperation"
+  ],
+  "gold_chunk_ids": [
+   895
+  ]
+ },
+ {
+  "qid": "-5674327280636928690",
+  "query": "who sings you're welcome in moana credits",
+  "answer": "Dwayne Johnson",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Moana (soundtrack)"
+  ],
+  "gold_chunk_ids": [
+   905
+  ]
+ },
+ {
+  "qid": "-5736299522961322133",
+  "query": "the actual name of the confederate force at gettysburg was",
+  "answer": "Confederate States Army",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Confederate States Army"
+  ],
+  "gold_chunk_ids": [
+   915
+  ]
+ },
+ {
+  "qid": "-5788046732019278353",
+  "query": "who talks for belle in beauty and the beast",
+  "answer": "Paige O'Hara",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Belle (Beauty and the Beast)"
+  ],
+  "gold_chunk_ids": [
+   920
+  ]
+ },
+ {
+  "qid": "-5891901920829306607",
+  "query": "who plays lady talisa in game of thrones",
+  "answer": "Oona Chaplin",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Oona Chaplin"
+  ],
+  "gold_chunk_ids": [
+   937
+  ]
+ },
+ {
+  "qid": "-6171145136739461013",
+  "query": "who sings the rap in baby by justin bieber",
+  "answer": "Ludacris",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Baby (Justin Bieber song)"
+  ],
+  "gold_chunk_ids": [
+   942
+  ]
+ },
+ {
+  "qid": "-6174332306005850659",
+  "query": "who's winning the election in virginia for governor",
+  "answer": "Ralph Northam",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Virginia gubernatorial election, 2017"
+  ],
+  "gold_chunk_ids": [
+   958
+  ]
+ },
+ {
+  "qid": "-628291178392259442",
+  "query": "when was the first star wars film released",
+  "answer": "May 25, 1977",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "List of Star Wars films and television series"
+  ],
+  "gold_chunk_ids": [
+   969
+  ]
+ },
+ {
+  "qid": "-6284503594240226071",
+  "query": "who formed and first came to the colony of maryland",
+  "answer": "the English",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "History of Maryland"
+  ],
+  "gold_chunk_ids": [
+   975
+  ]
+ },
+ {
+  "qid": "-6365055359322877916",
+  "query": "who were the members of the traveling wilburys group",
+  "answer": "Bob Dylan",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Traveling Wilburys"
+  ],
+  "gold_chunk_ids": [
+   985
+  ]
+ },
+ {
+  "qid": "-6382343808953358712",
+  "query": "where is the setting for beauty and the beast",
+  "answer": "France",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Beauty and the Beast (2017 film)"
+  ],
+  "gold_chunk_ids": [
+   991
+  ]
+ },
+ {
+  "qid": "-6418452836999285502",
+  "query": "what are maria and anita doing when the audience first meets them",
+  "answer": "Maria works in a bridal shop with Anita",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "West Side Story"
+  ],
+  "gold_chunk_ids": [
+   1007
+  ]
+ },
+ {
+  "qid": "-6426837123523105683",
+  "query": "what are the 5 boroughs of new york city",
+  "answer": "Manhattan",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Boroughs of New York City"
+  ],
+  "gold_chunk_ids": [
+   1016
+  ]
+ },
+ {
+  "qid": "-6480140677271403639",
+  "query": "how many jimmy johns are there in the us",
+  "answer": "more than 2,500",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Jimmy John's"
+  ],
+  "gold_chunk_ids": [
+   1027
+  ]
+ },
+ {
+  "qid": "-6542642245388793003",
+  "query": "where was the tv show in the heat of the night filmed",
+  "answer": "Covington, Georgia",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "In the Heat of the Night (TV series)"
+  ],
+  "gold_chunk_ids": [
+   1033
+  ]
+ },
+ {
+  "qid": "-6747120392723244868",
+  "query": "who has the most super bowls in nfl history",
+  "answer": "The Pittsburgh Steelers",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "List of Super Bowl champions"
+  ],
+  "gold_chunk_ids": [
+   1045
+  ]
+ },
+ {
+  "qid": "-6860089942313371938",
+  "query": "when did sussex split into east and west",
+  "answer": "1832",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "History of Sussex"
+  ],
+  "gold_chunk_ids": [
+   1059
+  ]
+ },
+ {
+  "qid": "-6890646582782903047",
+  "query": "who played zoe hart on hart of dixie",
+  "answer": "Rachel Sarah Bilson",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Rachel Bilson"
+  ],
+  "gold_chunk_ids": [
+   1067
+  ]
+ },
+ {
+  "qid": "-6924600758326460563",
+  "query": "when was the death penalty reinstated in oregon",
+  "answer": "1984",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Capital punishment in Oregon"
+  ],
+  "gold_chunk_ids": [
+   1075
+  ]
+ },
+ {
+  "qid": "-693976483726807411",
+  "query": "when does jo come in grey's anatomy",
+  "answer": "2012",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Camilla Luddington"
+  ],
+  "gold_chunk_ids": [
+   1086
+  ]
+ },
+ {
+  "qid": "-6966211165344833885",
+  "query": "when was the last god of war made",
+  "answer": "March 12, 2013",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "God of War (franchise)"
+  ],
+  "gold_chunk_ids": [
+   1099
+  ]
+ },
+ {
+  "qid": "-7041482472551901963",
+  "query": "when does sloan come into grey's anatomy",
+  "answer": "season two",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Mark Sloan (Grey's Anatomy)"
+  ],
+  "gold_chunk_ids": [
+   1105
+  ]
+ },
+ {
+  "qid": "-7064677612340044331",
+  "query": "who wrote the song if i were a boy",
+  "answer": "BC Jean and Toby Gad",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "If I Were a Boy"
+  ],
+  "gold_chunk_ids": [
+   1114
+  ]
+ },
+ {
+  "qid": "-7119453618666109141",
+  "query": "when is the new tappan zee bridge going to be finished",
+  "answer": "June 15, 2018",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Tappan Zee Bridge (2017–present)"
+  ],
+  "gold_chunk_ids": [
+   1122
+  ]
+ },
+ {
+  "qid": "-7121388319008571057",
+  "query": "what type of writing did ancient egypt use",
+  "answer": "hieroglyphs",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Egyptian hieroglyphs"
+  ],
+  "gold_chunk_ids": [
+   1139
+  ]
+ },
+ {
+  "qid": "-716176363900512091",
+  "query": "phase change from gas to solid is called",
+  "answer": "Deposition",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Deposition (phase transition)"
+  ],
+  "gold_chunk_ids": [
+   1146
+  ]
+ },
+ {
+  "qid": "-7178158026404978131",
+  "query": "who has the most wins on around the horn",
+  "answer": "Woody Paige",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Around the Horn"
+  ],
+  "gold_chunk_ids": [
+   1157
+  ]
+ },
+ {
+  "qid": "-7186555013910059700",
+  "query": "chandra and bhaga river meets at the place",
+  "answer": "Tandi, in Lahaul",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Rivers in Himachal Pradesh"
+  ],
+  "gold_chunk_ids": [
+   1166
+  ]
+ },
+ {
+  "qid": "-720512252272678238",
+  "query": "when did the movie the post begin filming",
+  "answer": "May 30, 2017",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "The Post (film)"
+  ],
+  "gold_chunk_ids": [
+   1178
+  ]
+ },
+ {
+  "qid": "-724426540432437711",
+  "query": "what was the name of the plant on little shop of horrors",
+  "answer": "Audrey II",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Little Shop of Horrors (film)"
+  ],
+  "gold_chunk_ids": [
+   1185
+  ]
+ },
+ {
+  "qid": "-7416755475743802921",
+  "query": "who is in charge of ratifying treaties in the us",
+  "answer": "the President",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Ratification"
+  ],
+  "gold_chunk_ids": [
+   1197
+  ]
+ },
+ {
+  "qid": "-7504769624068905017",
+  "query": "who wrote knock knock knocking on heavens door",
+  "answer": "Bob Dylan",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Knockin' on Heaven's Door"
+  ],
+  "gold_chunk_ids": [
+   1200
+  ]
+ },
+ {
+  "qid": "-7539977067938315844",
+  "query": "when does brooklyn nine nine season 5 episode 12",
+  "answer": "March 18, 2018",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "List of Brooklyn Nine-Nine episodes"
+  ],
+  "gold_chunk_ids": [
+   1215
+  ]
+ },
+ {
+  "qid": "-7657379080399040683",
+  "query": "where is this years army navy game played",
+  "answer": "Lincoln Financial Field in Philadelphia",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Army–Navy Game"
+  ],
+  "gold_chunk_ids": [
+   1229
+  ]
+ },
+ {
+  "qid": "-7751936485586885299",
+  "query": "who owns the dower house in the archers",
+  "answer": "Caroline Sterling",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "List of The Archers characters"
+  ],
+  "gold_chunk_ids": [
+   1231
+  ]
+ },
+ {
+  "qid": "-7897113541364787891",
+  "query": "who wrote the music for christmas story live",
+  "answer": "Pasek and Paul",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "A Christmas Story: The Musical"
+  ],
+  "gold_chunk_ids": [
+   1244
+  ]
+ },
+ {
+  "qid": "-7910863565090217321",
+  "query": "who sang heard it thru the grapevine first",
+  "answer": "The Miracles",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "I Heard It Through the Grapevine"
+  ],
+  "gold_chunk_ids": [
+   1256
+  ]
+ },
+ {
+  "qid": "-7930247987013374697",
+  "query": "what material was used to build the roofs of houses in burzahom",
+  "answer": "birch",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Burzahom archaeological site"
+  ],
+  "gold_chunk_ids": [
+   1267
+  ]
+ },
+ {
+  "qid": "-8049695851713697163",
+  "query": "who has won the eurovision song contest the most times",
+  "answer": "Ireland",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "List of Eurovision Song Contest winners"
+  ],
+  "gold_chunk_ids": [
+   1272
+  ]
+ },
+ {
+  "qid": "-8062812506672279762",
+  "query": "what nba team did derrick rose play for",
+  "answer": "Chicago Bulls",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Derrick Rose"
+  ],
+  "gold_chunk_ids": [
+   1280
+  ]
+ },
+ {
+  "qid": "-8091827725710740081",
+  "query": "where did the battle of marengo take place",
+  "answer": "near the city of Alessandria, in Piedmont, Italy",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Battle of Marengo"
+  ],
+  "gold_chunk_ids": [
+   1296
+  ]
+ },
+ {
+  "qid": "-8161584049610727037",
+  "query": "who said what we got here is failure to communicate",
+  "answer": "Strother Martin (as the Captain, a prison warden)",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "What we've got here is failure to communicate"
+  ],
+  "gold_chunk_ids": [
+   1304
+  ]
+ },
+ {
+  "qid": "-8180956769613953861",
+  "query": "what is the highest peak in the ozarks",
+  "answer": "Buffalo Lookout",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Ozarks"
+  ],
+  "gold_chunk_ids": [
+   1316
+  ]
+ },
+ {
+  "qid": "-8188778280161966817",
+  "query": "what type of plate boundary is associated with iceland and its volcanic eruptions",
+  "answer": "the mid-Atlantic Ridge",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Volcanology of Iceland"
+  ],
+  "gold_chunk_ids": [
+   1327
+  ]
+ },
+ {
+  "qid": "-8209571805051987276",
+  "query": "what is the genus of a bald eagle",
+  "answer": "Haliaeetus",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Bald eagle"
+  ],
+  "gold_chunk_ids": [
+   1331
+  ]
+ },
+ {
+  "qid": "-827423235244691325",
+  "query": "when does bill nye saves the world season 2 come out",
+  "answer": "December 29, 2017",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Bill Nye Saves the World"
+  ],
+  "gold_chunk_ids": [
+   1345
+  ]
+ },
+ {
+  "qid": "-8290462455785623591",
+  "query": "who wrote the book the origin of species",
+  "answer": "Charles Darwin",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "On the Origin of Species"
+  ],
+  "gold_chunk_ids": [
+   1354
+  ]
+ },
+ {
+  "qid": "-845091588828084337",
+  "query": "when was the last time the crows were in the grand final",
+  "answer": "2017",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Adelaide Football Club"
+  ],
+  "gold_chunk_ids": [
+   1364
+  ]
+ },
+ {
+  "qid": "-8491993331568056625",
+  "query": "when did world war 2 end in the pacific",
+  "answer": "14 and 15 August 1945",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "End of World War II in Asia"
+  ],
+  "gold_chunk_ids": [
+   1378
+  ]
+ },
+ {
+  "qid": "-86061704964093180",
+  "query": "when was the suite life of zack and cody made",
+  "answer": "March 18, 2005",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "The Suite Life of Zack & Cody"
+  ],
+  "gold_chunk_ids": [
+   1384
+  ]
+ },
+ {
+  "qid": "-8639267911911555174",
+  "query": "who won the food network star in 2016",
+  "answer": "Tregaye Fraser",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Food Network Star (season 12)"
+  ],
+  "gold_chunk_ids": [
+   1390
+  ]
+ },
+ {
+  "qid": "-8648090893109052344",
+  "query": "who is the premier of northern cape 2018",
+  "answer": "Sylvia Lucas",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Premier of the Northern Cape"
+  ],
+  "gold_chunk_ids": [
+   1408
+  ]
+ },
+ {
+  "qid": "-8659305167311182035",
+  "query": "where did students for a democratic society start",
+  "answer": "Ann Arbor, Michigan",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Students for a Democratic Society"
+  ],
+  "gold_chunk_ids": [
+   1414
+  ]
+ },
+ {
+  "qid": "-8693421447117420277",
+  "query": "what were the results of the development of florida's railroads",
+  "answer": "towns grew and farmland was cultivated along the rail line",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Draining and development of the Everglades"
+  ],
+  "gold_chunk_ids": [
+   1423
+  ]
+ },
+ {
+  "qid": "-8739645595476354324",
+  "query": "where was the first t20 cricket match played",
+  "answer": "Lord's",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Twenty20"
+  ],
+  "gold_chunk_ids": [
+   1431
+  ]
+ },
+ {
+  "qid": "-8811644368342820787",
+  "query": "where did the beer hall putsch take place",
+  "answer": "Munich, Bavaria",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Beer Hall Putsch"
+  ],
+  "gold_chunk_ids": [
+   1444
+  ]
+ },
+ {
+  "qid": "-8825841420882619284",
+  "query": "where's the tv show the crossing filmed",
+  "answer": "British Columbia, Canada",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "The Crossing (TV series)"
+  ],
+  "gold_chunk_ids": [
+   1457
+  ]
+ },
+ {
+  "qid": "-8834996069938989383",
+  "query": "when did clifford the big red dog first air on tv",
+  "answer": "September 4, 2000",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Clifford the Big Red Dog (TV series)"
+  ],
+  "gold_chunk_ids": [
+   1460
+  ]
+ },
+ {
+  "qid": "-8934076303964179830",
+  "query": "why was the plague that struck athens so devastating",
+  "answer": "close quarters and poor hygiene",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Plague of Athens"
+  ],
+  "gold_chunk_ids": [
+   1479
+  ]
+ },
+ {
+  "qid": "-8946826352712324685",
+  "query": "where was the summer olympics held in 2012",
+  "answer": "London",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "2012 Summer Olympics"
+  ],
+  "gold_chunk_ids": [
+   1482
+  ]
+ },
+ {
+  "qid": "-8958554260105256647",
+  "query": "who has the most number one single hits",
+  "answer": "The Beatles",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "List of Billboard Hot 100 chart achievements and milestones"
+  ],
+  "gold_chunk_ids": [
+   1496
+  ]
+ },
+ {
+  "qid": "-8967537755972066133",
+  "query": "who stepped out of the dithyrambic chorus to become the first actor",
+  "answer": "Thespis",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Thespis"
+  ],
+  "gold_chunk_ids": [
+   1502
+  ]
+ },
+ {
+  "qid": "-9077495306870424234",
+  "query": "who did the 49ers beat in the super bowls",
+  "answer": "Cincinnati Bengals",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "San Francisco 49ers"
+  ],
+  "gold_chunk_ids": [
+   1513
+  ]
+ },
+ {
+  "qid": "-9094405453475162500",
+  "query": "when was the japanese videogame company nintendo founded",
+  "answer": "23 September 1889",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Nintendo"
+  ],
+  "gold_chunk_ids": [
+   1527
+  ]
+ },
+ {
+  "qid": "-9125298319026314215",
+  "query": "what was the emperor name in star wars",
+  "answer": "Sheev Palpatine",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Palpatine"
+  ],
+  "gold_chunk_ids": [
+   1535
+  ]
+ },
+ {
+  "qid": "-9161556163884074799",
+  "query": "who did the whistling in the muppet movie",
+  "answer": "Andrew Bird",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Walter (Muppet)"
+  ],
+  "gold_chunk_ids": [
+   1543
+  ]
+ },
+ {
+  "qid": "-9216522514171777028",
+  "query": "a single period of precession of earth's axis is completed in about",
+  "answer": "26,000 years",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Axial precession"
+  ],
+  "gold_chunk_ids": [
+   1551
+  ]
+ },
+ {
+  "qid": "-9218071870296104401",
+  "query": "when does the new mlp movie come out",
+  "answer": "October 6, 2017",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "My Little Pony: The Movie (2017 film)"
+  ],
+  "gold_chunk_ids": [
+   1567
+  ]
+ },
+ {
+  "qid": "-967972558752277325",
+  "query": "what's the use of fn key on laptop",
+  "answer": "to combine keys which are usually kept separate",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Fn key"
+  ],
+  "gold_chunk_ids": [
+   1578
+  ]
+ },
+ {
+  "qid": "1453227198324349389",
+  "query": "who plays the mother of howard on big bang theory",
+  "answer": "Carol Ann Susi",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Carol Ann Susi"
+  ],
+  "gold_chunk_ids": [
+   1588
+  ]
+ },
+ {
+  "qid": "1469150137425764076",
+  "query": "what is the ethnic background of the shib sibs",
+  "answer": "Japanese",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Maia Shibutani"
+  ],
+  "gold_chunk_ids": [
+   1599
+  ]
+ },
+ {
+  "qid": "1469385897647131068",
+  "query": "where was the 2015 rugby union world cup held",
+  "answer": "England",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "2015 Rugby World Cup"
+  ],
+  "gold_chunk_ids": [
+   1607
+  ]
+ },
+ {
+  "qid": "1586691717504133123",
+  "query": "who propounded the idea of basic education in india",
+  "answer": "Mahatma Gandhi",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Basic education"
+  ],
+  "gold_chunk_ids": [
+   1618
+  ]
+ },
+ {
+  "qid": "1658149178541467525",
+  "query": "where do they grow hops in the us",
+  "answer": "the Yakima (Washington) and Willamette (Oregon) valleys",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Hops"
+  ],
+  "gold_chunk_ids": [
+   1626
+  ]
+ },
+ {
+  "qid": "1717177129036512311",
+  "query": "where was walking tall with the rock filmed",
+  "answer": "Squamish, British Columbia, Canada",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Walking Tall (2004 film)"
+  ],
+  "gold_chunk_ids": [
+   1638
+  ]
+ },
+ {
+  "qid": "180254285981266034",
+  "query": "who does the voice of nelson on simpsons",
+  "answer": "Nancy Jean Cartwright",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Nancy Cartwright"
+  ],
+  "gold_chunk_ids": [
+   1646
+  ]
+ },
+ {
+  "qid": "1823053967207989806",
+  "query": "who played harley in harley davidson and the marlboro man",
+  "answer": "Mickey Rourke",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Harley Davidson and the Marlboro Man"
+  ],
+  "gold_chunk_ids": [
+   1653
+  ]
+ },
+ {
+  "qid": "1862639185051508137",
+  "query": "who plays connor's mom in madeas christmas",
+  "answer": "Kathy Najimy",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "A Madea Christmas (film)"
+  ],
+  "gold_chunk_ids": [
+   1662
+  ]
+ },
+ {
+  "qid": "1967531558485427303",
+  "query": "what was guantanamo bay before it was a prison",
+  "answer": "Guantanamo Bay Naval Base",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Guantanamo Bay detention camp"
+  ],
+  "gold_chunk_ids": [
+   1679
+  ]
+ },
+ {
+  "qid": "199561851133275930",
+  "query": "when did the cubs won a world series",
+  "answer": "2016",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Chicago Cubs"
+  ],
+  "gold_chunk_ids": [
+   1685
+  ]
+ },
+ {
+  "qid": "2048375334691290812",
+  "query": "what were the two causes of the dust bowl",
+  "answer": "severe drought",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Dust Bowl"
+  ],
+  "gold_chunk_ids": [
+   1698
+  ]
+ },
+ {
+  "qid": "2067016910489049269",
+  "query": "where did the last name edwards come from",
+  "answer": "arose separately in England and Wales",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Edwards (surname)"
+  ],
+  "gold_chunk_ids": [
+   1700
+  ]
+ },
+ {
+  "qid": "2077711785168359308",
+  "query": "who sang picking up pebbles and throwing them into the sea",
+  "answer": "Matt Flinders",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Matt Flinders"
+  ],
+  "gold_chunk_ids": [
+   1717
+  ]
+ },
+ {
+  "qid": "21380148666835147",
+  "query": "striking the funny bone is actually compression of the",
+  "answer": "ulnar nerve",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Ulnar nerve"
+  ],
+  "gold_chunk_ids": [
+   1722
+  ]
+ },
+ {
+  "qid": "221756811657202124",
+  "query": "when do replays become available on nfl game pass",
+  "answer": "after their original live broadcasts end",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "NFL Game Pass"
+  ],
+  "gold_chunk_ids": [
+   1730
+  ]
+ },
+ {
+  "qid": "224088321079691518",
+  "query": "all the motor neurons that control the skeletal muscles are",
+  "answer": "Somatic",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Motor neuron"
+  ],
+  "gold_chunk_ids": [
+   1745
+  ]
+ },
+ {
+  "qid": "2241516377343726249",
+  "query": "who sings the theme song for degrassi the next generation",
+  "answer": "Jakalope",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "List of Degrassi soundtracks"
+  ],
+  "gold_chunk_ids": [
+   1756
+  ]
+ },
+ {
+  "qid": "2339339749699668536",
+  "query": "who performed the halftime show at super bowl 51",
+  "answer": "Lady Gaga",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Super Bowl LI halftime show"
+  ],
+  "gold_chunk_ids": [
+   1763
+  ]
+ },
+ {
+  "qid": "2353810359858824661",
+  "query": "who sang the song one of these nights",
+  "answer": "American rock band Eagles",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "One of These Nights (song)"
+  ],
+  "gold_chunk_ids": [
+   1774
+  ]
+ },
+ {
+  "qid": "2370076891269438265",
+  "query": "where are the spanish steps located in italy",
+  "answer": "Rome",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Spanish Steps"
+  ],
+  "gold_chunk_ids": [
+   1785
+  ]
+ },
+ {
+  "qid": "2393638031430483272",
+  "query": "what was the first kind of vertebrate to exist on earth",
+  "answer": "Myllokunmingia",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Vertebrate"
+  ],
+  "gold_chunk_ids": [
+   1797
+  ]
+ },
+ {
+  "qid": "2403376289624018951",
+  "query": "billy ocean when the going gets tough movie",
+  "answer": "The Jewel of the Nile",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "When the Going Gets Tough, the Tough Get Going (song)"
+  ],
+  "gold_chunk_ids": [
+   1803
+  ]
+ },
+ {
+  "qid": "2417467680631356371",
+  "query": "when did india win their first cricket match",
+  "answer": "1952",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "India national cricket team"
+  ],
+  "gold_chunk_ids": [
+   1810
+  ]
+ },
+ {
+  "qid": "2523901879214891936",
+  "query": "when is the 5th round fa cup played",
+  "answer": "February 2018",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "2017–18 FA Cup"
+  ],
+  "gold_chunk_ids": [
+   1824
+  ]
+ },
+ {
+  "qid": "2527076947511613283",
+  "query": "what was the actual year that the movie regarding the titans took place",
+  "answer": "1971",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Remember the Titans"
+  ],
+  "gold_chunk_ids": [
+   1838
+  ]
+ },
+ {
+  "qid": "2547517798346908926",
+  "query": "who was the war of 1812 fought between",
+  "answer": "the United States, the United Kingdom, and their respective allies",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "War of 1812"
+  ],
+  "gold_chunk_ids": [
+   1848
+  ]
+ },
+ {
+  "qid": "2566134310827847072",
+  "query": "when did radio shack change to the source",
+  "answer": "2005",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "The Source (retailer)"
+  ],
+  "gold_chunk_ids": [
+   1856
+  ]
+ },
+ {
+  "qid": "2666768182570875881",
+  "query": "where is the oldest civilization known to man",
+  "answer": "Mesopotamia",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Cradle of civilization"
+  ],
+  "gold_chunk_ids": [
+   1862
+  ]
+ },
+ {
+  "qid": "2667202334859118203",
+  "query": "where did the battle of corinth take place",
+  "answer": "Corinth, Mississippi",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Siege of Corinth"
+  ],
+  "gold_chunk_ids": [
+   1877
+  ]
+ },
+ {
+  "qid": "27330048533872728",
+  "query": "who was charlie writing to in perks of being a wallflower movie",
+  "answer": "an unknown recipient",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "The Perks of Being a Wallflower"
+  ],
+  "gold_chunk_ids": [
+   1884
+  ]
+ },
+ {
+  "qid": "2884966474182044344",
+  "query": "who won the first season of america's got talent",
+  "answer": "Bianca Ryan",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "America's Got Talent (season 1)"
+  ],
+  "gold_chunk_ids": [
+   1893
+  ]
+ },
+ {
+  "qid": "295613860577624229",
+  "query": "when does star wars battlefront 2 com out",
+  "answer": "November 17, 2017",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Star Wars Battlefront II (2017 video game)"
+  ],
+  "gold_chunk_ids": [
+   1908
+  ]
+ },
+ {
+  "qid": "2963118473304720773",
+  "query": "how many kilometers of great wall of china",
+  "answer": "21,196 km",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Great Wall of China"
+  ],
+  "gold_chunk_ids": [
+   1915
+  ]
+ },
+ {
+  "qid": "3022939638183417538",
+  "query": "who has won the most f1 grand prix",
+  "answer": "Michael Schumacher",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "List of Formula One Grand Prix winners"
+  ],
+  "gold_chunk_ids": [
+   1922
+  ]
+ },
+ {
+  "qid": "312616814646574456",
+  "query": "what are the monomer building blocks of dna and rna",
+  "answer": "Nucleotides",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Nucleotide"
+  ],
+  "gold_chunk_ids": [
+   1934
+  ]
+ },
+ {
+  "qid": "3151927509337205301",
+  "query": "who starred in the pirates of the caribbean",
+  "answer": "Johnny Depp",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Pirates of the Caribbean (film series)"
+  ],
+  "gold_chunk_ids": [
+   1944
+  ]
+ },
+ {
+  "qid": "3197263819650216852",
+  "query": "when did john steinbeck write of mice and me",
+  "answer": "1937",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Of Mice and Men"
+  ],
+  "gold_chunk_ids": [
+   1954
+  ]
+ },
+ {
+  "qid": "3221048264431718328",
+  "query": "sweet leavened bread prepared for easter in romania",
+  "answer": "Cozonac",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Cozonac"
+  ],
+  "gold_chunk_ids": [
+   1965
+  ]
+ },
+ {
+  "qid": "3248410603422198181",
+  "query": "who conducted the opening concert at carnegie hall",
+  "answer": "maestro Walter Damrosch and great Russian composer Pyotr Ilyich Tchaikovsky",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Carnegie Hall"
+  ],
+  "gold_chunk_ids": [
+   1979
+  ]
+ },
+ {
+  "qid": "3308863550755749825",
+  "query": "who plays lefou in beauty and the beast 1991",
+  "answer": "Venezuelan voice actor Jesse Corti",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "List of Disney's Beauty and the Beast characters"
+  ],
+  "gold_chunk_ids": [
+   1985
+  ]
+ },
+ {
+  "qid": "3413977600585971868",
+  "query": "who played john connor in the original terminator",
+  "answer": "Michael Edwards",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "John Connor"
+  ],
+  "gold_chunk_ids": [
+   1992
+  ]
+ },
+ {
+  "qid": "3432066488018154522",
+  "query": "who is known as the father of indian constitution",
+  "answer": "Bhimrao Ramji Ambedkar",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "B. R. Ambedkar"
+  ],
+  "gold_chunk_ids": [
+   2009
+  ]
+ },
+ {
+  "qid": "3480908309420822259",
+  "query": "who sang the song should have been a cowboy",
+  "answer": "Toby Keith",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Should've Been a Cowboy"
+  ],
+  "gold_chunk_ids": [
+   2010
+  ]
+ },
+ {
+  "qid": "350873972182122769",
+  "query": "when does the movie the star come out",
+  "answer": "November 17, 2017",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "The Star (2017 film)"
+  ],
+  "gold_chunk_ids": [
+   2027
+  ]
+ },
+ {
+  "qid": "3562729819386821776",
+  "query": "what is the name of governor of maharashtra",
+  "answer": "Chennamaneni Vidyasagar Rao",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "List of governors of Maharashtra"
+  ],
+  "gold_chunk_ids": [
+   2031
+  ]
+ },
+ {
+  "qid": "360949604618135087",
+  "query": "oppo is sponsor of which country's national cricket team",
+  "answer": "the Indian national cricket team",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Oppo"
+  ],
+  "gold_chunk_ids": [
+   2047
+  ]
+ },
+ {
+  "qid": "3612085291262229964",
+  "query": "what are the dimensions of an iphone se",
+  "answer": "123.8 mm (4.87 in) H",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "iPhone SE"
+  ],
+  "gold_chunk_ids": [
+   2053
+  ]
+ },
+ {
+  "qid": "3710929627115646080",
+  "query": "who won the national championship in volleyball 2017",
+  "answer": "Ohio State",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "NCAA Men's National Collegiate Volleyball Championship"
+  ],
+  "gold_chunk_ids": [
+   2065
+  ]
+ },
+ {
+  "qid": "3723628014502752965",
+  "query": "who wrote cant get you out of my head lyrics",
+  "answer": "Cathy Dennis and Rob Davis",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Can't Get You Out of My Head"
+  ],
+  "gold_chunk_ids": [
+   2075
+  ]
+ },
+ {
+  "qid": "3833603461933012569",
+  "query": "when was the last time dallas cowboys won the super bowl",
+  "answer": "1995",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Dallas Cowboys"
+  ],
+  "gold_chunk_ids": [
+   2088
+  ]
+ },
+ {
+  "qid": "3916394566028297311",
+  "query": "who wrote it's a long long way to pasadena",
+  "answer": "David Hemmings",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Pasadena (song)"
+  ],
+  "gold_chunk_ids": [
+   2092
+  ]
+ },
+ {
+  "qid": "4012602576624292720",
+  "query": "who won the award for best goalkeeper in football world cup 2006",
+  "answer": "Gianluigi Buffon",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "2006 FIFA World Cup"
+  ],
+  "gold_chunk_ids": [
+   2103
+  ]
+ },
+ {
+  "qid": "4053461415821443645",
+  "query": "who wrote song what a friend we have in jesus",
+  "answer": "Joseph M. Scriven",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "What a Friend We Have in Jesus"
+  ],
+  "gold_chunk_ids": [
+   2112
+  ]
+ },
+ {
+  "qid": "4072086292086932970",
+  "query": "what is the use of silvering the walls of thermos flask",
+  "answer": "Heat transfer by thermal radiation may be minimized",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Vacuum flask"
+  ],
+  "gold_chunk_ids": [
+   2127
+  ]
+ },
+ {
+  "qid": "4094570070863238215",
+  "query": "when does the second part of vikings season 4 start",
+  "answer": "November 30, 2016",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Vikings (season 4)"
+  ],
+  "gold_chunk_ids": [
+   2130
+  ]
+ },
+ {
+  "qid": "4103271350467608333",
+  "query": "who wrote shes always a woman to me",
+  "answer": "Billy Joel",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "She's Always a Woman"
+  ],
+  "gold_chunk_ids": [
+   2145
+  ]
+ },
+ {
+  "qid": "4125353610319729657",
+  "query": "where does the term helter skelter come from",
+  "answer": "from the Beatles song of that name",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Helter Skelter (Manson scenario)"
+  ],
+  "gold_chunk_ids": [
+   2155
+  ]
+ },
+ {
+  "qid": "4209712193405977362",
+  "query": "who won big brother head of household canada",
+  "answer": "Kaela",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Big Brother Canada (season 6)"
+  ],
+  "gold_chunk_ids": [
+   2166
+  ]
+ },
+ {
+  "qid": "4258621144767286597",
+  "query": "who sang once upon a dream at the end of maleficent",
+  "answer": "Lana Del Rey",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Once Upon a Dream (Sleeping Beauty song)"
+  ],
+  "gold_chunk_ids": [
+   2171
+  ]
+ },
+ {
+  "qid": "4488025751743216094",
+  "query": "who wrote old flames cant hold a candle to you",
+  "answer": "Pebe Sebert and Hugh Moffatt",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Old Flames Can't Hold a Candle to You"
+  ],
+  "gold_chunk_ids": [
+   2180
+  ]
+ },
+ {
+  "qid": "4556891214981292730",
+  "query": "industrial city in germany on the rhine herne canal",
+  "answer": "Duisburg",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Rhine–Herne Canal"
+  ],
+  "gold_chunk_ids": [
+   2191
+  ]
+ },
+ {
+  "qid": "4674269357266381610",
+  "query": "who plays the walking boss in cool hand luke",
+  "answer": "Morgan Woodward",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Cool Hand Luke"
+  ],
+  "gold_chunk_ids": [
+   2206
+  ]
+ },
+ {
+  "qid": "4746642035969795767",
+  "query": "who sang the superbowl national anthem in 2017",
+  "answer": "Luke Bryan",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "List of national anthem performers at the Super Bowl"
+  ],
+  "gold_chunk_ids": [
+   2214
+  ]
+ },
+ {
+  "qid": "4750785936593695900",
+  "query": "when did the movie peter pan come out",
+  "answer": "2003",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Peter Pan (2003 film)"
+  ],
+  "gold_chunk_ids": [
+   2222
+  ]
+ },
+ {
+  "qid": "4826133206438959478",
+  "query": "who was appointed to manage the national recovery administration",
+  "answer": "Hugh S. Johnson",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "National Recovery Administration"
+  ],
+  "gold_chunk_ids": [
+   2234
+  ]
+ },
+ {
+  "qid": "4855748823856524390",
+  "query": "new mexico was admitted to the union as the . . . state",
+  "answer": "47th",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "New Mexico"
+  ],
+  "gold_chunk_ids": [
+   2240
+  ]
+ },
+ {
+  "qid": "4926415052497472665",
+  "query": "who starred in the movie on golden pond",
+  "answer": "Katharine Hepburn",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "On Golden Pond (1981 film)"
+  ],
+  "gold_chunk_ids": [
+   2252
+  ]
+ },
+ {
+  "qid": "4963150476526458181",
+  "query": "when was the biltmore house opened to the public",
+  "answer": "March 1930",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Biltmore Estate"
+  ],
+  "gold_chunk_ids": [
+   2261
+  ]
+ },
+ {
+  "qid": "4971790537761733656",
+  "query": "who is the originator of the plan-do-check-act model of performance improvement",
+  "answer": "W. Edwards Deming",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "PDCA"
+  ],
+  "gold_chunk_ids": [
+   2277
+  ]
+ },
+ {
+  "qid": "4984871413174473846",
+  "query": "who helped the british in the french and indian war",
+  "answer": "Iroquois",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "French and Indian War"
+  ],
+  "gold_chunk_ids": [
+   2285
+  ]
+ },
+ {
+  "qid": "5185978890489959594",
+  "query": "who drives the number 95 car in nascar",
+  "answer": "Michael Christopher McDowell",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Michael McDowell (racing driver)"
+  ],
+  "gold_chunk_ids": [
+   2292
+  ]
+ },
+ {
+  "qid": "5255969991136559330",
+  "query": "who sings the pokemon theme song season 1",
+  "answer": "Jason Paige",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Jason Paige"
+  ],
+  "gold_chunk_ids": [
+   2307
+  ]
+ },
+ {
+  "qid": "525831041586003017",
+  "query": "who had a baby at 100 in the bible",
+  "answer": "Abraham",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Sarah"
+  ],
+  "gold_chunk_ids": [
+   2314
+  ]
+ },
+ {
+  "qid": "5458457305393794764",
+  "query": "who sings you are a magnet and i am steel",
+  "answer": "Walter Egan",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Walter Egan"
+  ],
+  "gold_chunk_ids": [
+   2321
+  ]
+ },
+ {
+  "qid": "5537254681877187953",
+  "query": "hours of work to be considered full time",
+  "answer": "from 35 to 40 hours per week",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Full-time"
+  ],
+  "gold_chunk_ids": [
+   2336
+  ]
+ },
+ {
+  "qid": "5608421991404219229",
+  "query": "where does the last name hansen come from",
+  "answer": "Denmark",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Hansen (surname)"
+  ],
+  "gold_chunk_ids": [
+   2340
+  ]
+ },
+ {
+  "qid": "5616662639825468727",
+  "query": "who played truman capote in in cold blood",
+  "answer": "Philip Seymour Hoffman",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "In Cold Blood"
+  ],
+  "gold_chunk_ids": [
+   2357
+  ]
+ },
+ {
+  "qid": "5639697400438383146",
+  "query": "what genre is the magic tree house books",
+  "answer": "Children's historical fantasy",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Magic Tree House"
+  ],
+  "gold_chunk_ids": [
+   2365
+  ]
+ },
+ {
+  "qid": "5760101138584878549",
+  "query": "which way does the earth orbit the sun",
+  "answer": "counterclockwise",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Earth's orbit"
+  ],
+  "gold_chunk_ids": [
+   2373
+  ]
+ },
+ {
+  "qid": "5819386267283467034",
+  "query": "what year did the us hockey team won the olympics",
+  "answer": "1960 and 1980",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "United States men's national ice hockey team"
+  ],
+  "gold_chunk_ids": [
+   2383
+  ]
+ },
+ {
+  "qid": "5886836307949537926",
+  "query": "who played the villain in tiger zinda hai",
+  "answer": "Sajjad Delafrooz",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Tiger Zinda Hai"
+  ],
+  "gold_chunk_ids": [
+   2398
+  ]
+ },
+ {
+  "qid": "5890236133057512627",
+  "query": "who was elected president in mexico in 2000",
+  "answer": "Vicente Fox",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Mexican general election, 2000"
+  ],
+  "gold_chunk_ids": [
+   2402
+  ]
+ },
+ {
+  "qid": "5933037193128057305",
+  "query": "when did the first wireless beats come out",
+  "answer": "October 2012",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Beats Electronics"
+  ],
+  "gold_chunk_ids": [
+   2411
+  ]
+ },
+ {
+  "qid": "5937783205336895627",
+  "query": "who did the original spirit in the sky",
+  "answer": "Norman Greenbaum",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Spirit in the Sky"
+  ],
+  "gold_chunk_ids": [
+   2428
+  ]
+ },
+ {
+  "qid": "6169250924115231970",
+  "query": "when was the first wonder woman comic released",
+  "answer": "January 1942",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Wonder Woman"
+  ],
+  "gold_chunk_ids": [
+   2436
+  ]
+ },
+ {
+  "qid": "6196787583204823979",
+  "query": "when did ohio state join the big 10",
+  "answer": "1912",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Big Ten Conference"
+  ],
+  "gold_chunk_ids": [
+   2440
+  ]
+ },
+ {
+  "qid": "6203839542590166972",
+  "query": "who is the coach of university of kentucky basketball",
+  "answer": "John Vincent Calipari",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "John Calipari"
+  ],
+  "gold_chunk_ids": [
+   2454
+  ]
+ },
+ {
+  "qid": "6259115206983706732",
+  "query": "when does isle of dogs come out in us",
+  "answer": "March 23, 2018",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Isle of Dogs (film)"
+  ],
+  "gold_chunk_ids": [
+   2466
+  ]
+ },
+ {
+  "qid": "626648103677918397",
+  "query": "in what state was the united states center of population gravity located during the period 1790",
+  "answer": "Maryland",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Mean center of the United States population"
+  ],
+  "gold_chunk_ids": [
+   2479
+  ]
+ },
+ {
+  "qid": "6303430169473424975",
+  "query": "glycogen and amylopectin are long chains of which simple sugar(s)",
+  "answer": "glucose",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Glycogen"
+  ],
+  "gold_chunk_ids": [
+   2482
+  ]
+ },
+ {
+  "qid": "636692438616046367",
+  "query": "who played ashley on the young and the restless",
+  "answer": "Eileen Davidson",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Ashley Abbott"
+  ],
+  "gold_chunk_ids": [
+   2498
+  ]
+ },
+ {
+  "qid": "6402018757680749173",
+  "query": "what's in a beam me up scotty",
+  "answer": "phencyclidine",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Beam me up, Scotty"
+  ],
+  "gold_chunk_ids": [
+   2509
+  ]
+ },
+ {
+  "qid": "6435985640151261178",
+  "query": "when does the new gotham season come out",
+  "answer": "September 21, 2017",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Gotham (season 4)"
+  ],
+  "gold_chunk_ids": [
+   2518
+  ]
+ },
+ {
+  "qid": "6474467061771320397",
+  "query": "who was the aztec ruler when the spanish arrived",
+  "answer": "Moctezuma II",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Spanish conquest of the Aztec Empire"
+  ],
+  "gold_chunk_ids": [
+   2525
+  ]
+ },
+ {
+  "qid": "6536528459363538848",
+  "query": "when is the next step season 3 coming out",
+  "answer": "March 16, 2015",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "List of The Next Step episodes"
+  ],
+  "gold_chunk_ids": [
+   2534
+  ]
+ },
+ {
+  "qid": "6598465593542733817",
+  "query": "which is the largest great lake in north america",
+  "answer": "Lake Superior",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Great Lakes"
+  ],
+  "gold_chunk_ids": [
+   2543
+  ]
+ },
+ {
+  "qid": "6722449797327374201",
+  "query": "where is fight or flight in the brain",
+  "answer": "the adrenal medulla",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Fight-or-flight response"
+  ],
+  "gold_chunk_ids": [
+   2558
+  ]
+ },
+ {
+  "qid": "6770911139022104689",
+  "query": "which president supported the creation of the environmental protection agency (epa)",
+  "answer": "Richard Nixon",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "United States Environmental Protection Agency"
+  ],
+  "gold_chunk_ids": [
+   2563
+  ]
+ },
+ {
+  "qid": "679914466501587278",
+  "query": "who is under the mask of darth vader",
+  "answer": "Anakin Skywalker",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Sebastian Shaw (actor)"
+  ],
+  "gold_chunk_ids": [
+   2579
+  ]
+ },
+ {
+  "qid": "7062924428870783818",
+  "query": "who directed the best years of our lives",
+  "answer": "William Wyler",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "The Best Years of Our Lives"
+  ],
+  "gold_chunk_ids": [
+   2582
+  ]
+ },
+ {
+  "qid": "7166047404475022331",
+  "query": "list of local government area in benue state",
+  "answer": "Ado",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Benue State"
+  ],
+  "gold_chunk_ids": [
+   2597
+  ]
+ },
+ {
+  "qid": "7172420463912356173",
+  "query": "who does tony end up with on skins",
+  "answer": "Michelle",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Tony Stonem"
+  ],
+  "gold_chunk_ids": [
+   2606
+  ]
+ },
+ {
+  "qid": "7198381700174721586",
+  "query": "who does dwyane wade play for right now",
+  "answer": "the Miami Heat",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Dwyane Wade"
+  ],
+  "gold_chunk_ids": [
+   2619
+  ]
+ },
+ {
+  "qid": "734309880189507498",
+  "query": "who played dwight's brother on the office",
+  "answer": "Thomas Middleditch",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "The Farm (The Office)"
+  ],
+  "gold_chunk_ids": [
+   2629
+  ]
+ },
+ {
+  "qid": "7392498509104714323",
+  "query": "who played sonny in lemony snicket's a series of unfortunate events",
+  "answer": "Presley Smith",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "A Series of Unfortunate Events (TV series)"
+  ],
+  "gold_chunk_ids": [
+   2630
+  ]
+ },
+ {
+  "qid": "7416298161166363032",
+  "query": "when did red bull come to the united states",
+  "answer": "1997",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Red Bull"
+  ],
+  "gold_chunk_ids": [
+   2647
+  ]
+ },
+ {
+  "qid": "7417695142066327706",
+  "query": "the removal of temperature in fire fighting method is known as",
+  "answer": "cooling",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Firefighting"
+  ],
+  "gold_chunk_ids": [
+   2655
+  ]
+ },
+ {
+  "qid": "7747650527256300808",
+  "query": "nuclear power plant that blew up in russia",
+  "answer": "Chernobyl Nuclear Power Plant",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Chernobyl disaster"
+  ],
+  "gold_chunk_ids": [
+   2668
+  ]
+ },
+ {
+  "qid": "7768961778329601486",
+  "query": "hart of dixie season 4 how many episodes",
+  "answer": "10",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Hart of Dixie (Season 4)"
+  ],
+  "gold_chunk_ids": [
+   2677
+  ]
+ },
+ {
+  "qid": "7783998591337616877",
+  "query": "who is the girl that played darlene in roseanne",
+  "answer": "Sara Gilbert",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Sara Gilbert"
+  ],
+  "gold_chunk_ids": [
+   2682
+  ]
+ },
+ {
+  "qid": "7894730886324432751",
+  "query": "how many games in a row have the uconn women's basketball team won",
+  "answer": "111",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Connecticut Huskies women's basketball"
+  ],
+  "gold_chunk_ids": [
+   2694
+  ]
+ },
+ {
+  "qid": "7937545581647887851",
+  "query": "make it or break it who goes to the olympics",
+  "answer": "Payson",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Make It or Break It"
+  ],
+  "gold_chunk_ids": [
+   2701
+  ]
+ },
+ {
+  "qid": "7965511165361018261",
+  "query": "who said have you no sense of decency",
+  "answer": "Joseph Nye Welch",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Joseph N. Welch"
+  ],
+  "gold_chunk_ids": [
+   2717
+  ]
+ },
+ {
+  "qid": "8004211080214154493",
+  "query": "when did the great fire of london end",
+  "answer": "Wednesday, 5 September 1666",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Great Fire of London"
+  ],
+  "gold_chunk_ids": [
+   2728
+  ]
+ },
+ {
+  "qid": "8007013122840694445",
+  "query": "when did the battle of bull run start",
+  "answer": "July 21, 1861",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "First Battle of Bull Run"
+  ],
+  "gold_chunk_ids": [
+   2735
+  ]
+ },
+ {
+  "qid": "8066631268978073518",
+  "query": "what are the top five wine producing states",
+  "answer": "California",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "American wine"
+  ],
+  "gold_chunk_ids": [
+   2740
+  ]
+ },
+ {
+  "qid": "8122014815961110057",
+  "query": "where does sound travel fastest solid liquid or gas",
+  "answer": "solids",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Speed of sound"
+  ],
+  "gold_chunk_ids": [
+   2758
+  ]
+ },
+ {
+  "qid": "8190949321615211886",
+  "query": "actress who plays penelope garcia on criminal minds",
+  "answer": "Kirsten Simone Vangsness",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Kirsten Vangsness"
+  ],
+  "gold_chunk_ids": [
+   2761
+  ]
+ },
+ {
+  "qid": "8235058762225896097",
+  "query": "what side does us army go on acu",
+  "answer": "the right",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Army Combat Uniform"
+  ],
+  "gold_chunk_ids": [
+   2770
+  ]
+ },
+ {
+  "qid": "8264694320615277520",
+  "query": "delhi is on the banks of which river",
+  "answer": "Yamuna",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "List of Indian cities on rivers"
+  ],
+  "gold_chunk_ids": [
+   2783
+  ]
+ },
+ {
+  "qid": "8282063117132135457",
+  "query": "who does brant daugherty play in pretty little liars",
+  "answer": "Noel Kahn",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Brant Daugherty"
+  ],
+  "gold_chunk_ids": [
+   2793
+  ]
+ },
+ {
+  "qid": "8324017764283655875",
+  "query": "what is the oldest street in the philippines",
+  "answer": "Colon Street",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Colon Street"
+  ],
+  "gold_chunk_ids": [
+   2803
+  ]
+ },
+ {
+  "qid": "8361850218460994084",
+  "query": "who is known as father of green revolution in india",
+  "answer": "Mankombu Sambasivan Swaminathan",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "M. S. Swaminathan"
+  ],
+  "gold_chunk_ids": [
+   2816
+  ]
+ },
+ {
+  "qid": "837987629649092236",
+  "query": "when did one child policy end in china",
+  "answer": "January 1, 2016",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "One-child policy"
+  ],
+  "gold_chunk_ids": [
+   2821
+  ]
+ },
+ {
+  "qid": "8423836689725124811",
+  "query": "ray charles hit the road jack album name",
+  "answer": "Ray Charles Greatest Hits",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Hit the Road Jack"
+  ],
+  "gold_chunk_ids": [
+   2835
+  ]
+ },
+ {
+  "qid": "8425722572012517003",
+  "query": "where is tv series death in paradise filmed",
+  "answer": "on the French Caribbean island of Guadeloupe",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Death in Paradise (TV series)"
+  ],
+  "gold_chunk_ids": [
+   2848
+  ]
+ },
+ {
+  "qid": "8484861530321103633",
+  "query": "when does season 5 of ruby come out",
+  "answer": "October 14, 2017",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "List of RWBY episodes"
+  ],
+  "gold_chunk_ids": [
+   2852
+  ]
+ },
+ {
+  "qid": "8552164842318045778",
+  "query": "who is singing in something just like this",
+  "answer": "Chris Martin",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Something Just like This"
+  ],
+  "gold_chunk_ids": [
+   2867
+  ]
+ },
+ {
+  "qid": "8616078013378632610",
+  "query": "who said that religion is the opiate of the masses",
+  "answer": "German philosopher and economist Karl Marx",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Opium of the people"
+  ],
+  "gold_chunk_ids": [
+   2878
+  ]
+ },
+ {
+  "qid": "8654444840445750317",
+  "query": "who is stephanie's mom on the bold and the beautiful",
+  "answer": "Ridge Forrester",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Steffy Forrester"
+  ],
+  "gold_chunk_ids": [
+   2887
+  ]
+ },
+ {
+  "qid": "8825253748371750799",
+  "query": "has been honoured with the wisden leading cricketer in the world award for 2016",
+  "answer": "Virat Kohli",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Wisden Leading Cricketer in the World"
+  ],
+  "gold_chunk_ids": [
+   2899
+  ]
+ },
+ {
+  "qid": "8911390210346559626",
+  "query": "who plays the dad in malcom in the middle",
+  "answer": "Bryan Cranston",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Malcolm in the Middle"
+  ],
+  "gold_chunk_ids": [
+   2904
+  ]
+ },
+ {
+  "qid": "8926902974073457645",
+  "query": "where does safe haven take place in the book",
+  "answer": "Southport, North Carolina",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Safe Haven (novel)"
+  ],
+  "gold_chunk_ids": [
+   2911
+  ]
+ },
+ {
+  "qid": "8956198408513730227",
+  "query": "when was the last time the womens hockey team won gold",
+  "answer": "2018",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "United States women's national ice hockey team"
+  ],
+  "gold_chunk_ids": [
+   2926
+  ]
+ },
+ {
+  "qid": "8981165334578345072",
+  "query": "how long did the menendez brothers get in prison for killing their parents",
+  "answer": "life imprisonment without the possibility of parole",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Lyle and Erik Menendez"
+  ],
+  "gold_chunk_ids": [
+   2938
+  ]
+ },
+ {
+  "qid": "907238223200158003",
+  "query": "when did first fast and furious come out",
+  "answer": "2001",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "The Fast and the Furious"
+  ],
+  "gold_chunk_ids": [
+   2948
+  ]
+ },
+ {
+  "qid": "9103842774494966297",
+  "query": "wolf of wall street number of f words",
+  "answer": "569",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "List of films that most frequently use the word \"fuck\""
+  ],
+  "gold_chunk_ids": [
+   2959
+  ]
+ },
+ {
+  "qid": "9165137471708587191",
+  "query": "who told the story of the prodigal son",
+  "answer": "Jesus Christ",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Parable of the Prodigal Son"
+  ],
+  "gold_chunk_ids": [
+   2968
+  ]
+ },
+ {
+  "qid": "9202437525650842257",
+  "query": "who wins the final fight in real steel",
+  "answer": "Zeus",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Real Steel"
+  ],
+  "gold_chunk_ids": [
+   2972
+  ]
+ },
+ {
+  "qid": "97369777493072047",
+  "query": "at what age are you no longer a toddler",
+  "answer": "36 months",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "Toddler"
+  ],
+  "gold_chunk_ids": [
+   2985
+  ]
+ },
+ {
+  "qid": "987447068653666160",
+  "query": "last episode of what happens to my family",
+  "answer": "53",
+  "type": "single_hop",
+  "level": "n/a",
+  "relevant": [
+   "What Happens to My Family?"
+  ],
+  "gold_chunk_ids": [
+   2993
+  ]
+ }
+]

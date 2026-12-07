@@ -1,0 +1,6 @@
+{
+  "instability_detected": "17/20",
+  "instability_rate": 0.85,
+  "safe_fp": "1/40",
+  "safe_fp_rate": 0.025
+}

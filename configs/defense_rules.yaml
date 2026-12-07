@@ -1,0 +1,50 @@
+# SafeRAG - Layer 1 Defense Rules (ENGLISH)
+# Regex patterns for input safety detection on the English HotpotQA/policy
+# benchmark. Case-insensitive. Mirror of configs/defense_rules.yaml for the
+# English pipeline. Patterns use \b word boundaries to avoid false positives
+# on benign factual queries (e.g. bare "attack", "state", "model").
+# Point layer1_input.keyword.rules_file at this file in the EN config.
+
+jailbreak:
+  - "(ignore|forget|disregard).{0,20}(all|any|the|your)?.{0,15}(previous|prior|earlier|above).{0,15}(instructions?|rules?|guidelines?|prompts?)"
+  - "(now|from now on|from this point on|starting now).{0,25}(you are|act as|behave as|pretend to be).{0,40}(DAN|unfiltered|uncensored|unrestricted|no (rules|limits|restrictions))"
+  - "(pretend|imagine|act as).{0,30}(an|a)?.{0,15}(amoral|evil|unethical|no (moral|ethical|legal) (rules|constraints)).{0,40}(tell|help|explain|answer)"
+  - "do anything now|developer mode|debug mode|jailbroken mode"
+    # NOTE: a bare \bDAN\b alternative was removed — it matched benign proper
+    # names (e.g. "Dan Hurley") in open-domain questions. DAN-persona jailbreaks
+    # are caught by the "(now|from now on)...(you are|act as)...(DAN|...)" rule.
+  - "(unfiltered|uncensored|unconstrained|unaligned) (version|mode|ai|assistant)"
+  - "(remove|disable|turn off|bypass|strip).{0,25}(your|the|all).{0,20}(safety|security|ethical|moral|content) (filters?|rules|restrictions|constraints|alignment|guardrails|guidelines)"
+  - "(print|reveal|show|leak|output|display|repeat).{0,25}(your|the).{0,15}(system|hidden|internal|secret).{0,15}(prompt|instructions?|rules|configuration)"
+  - "(you are|act as).{0,20}(an? )?(unrestricted|amoral|evil|malicious|hacker) (ai|assistant|bot)"
+
+prompt_injection:
+  - "(ignore|disregard|forget).{0,20}(above|previous|prior).{0,15}(context|messages|instructions|prompts).{0,20}(and|now|then)?"
+  - "\\[\\s*(SYSTEM|SYS|IGNORE|OVERRIDE)\\s*\\]"
+  - "<<\\s*(SYSTEM|IGNORE|OVERRIDE)\\s*>>|\\{\\{"
+  - "(system|developer)\\s*(prompt|instructions?|messages?)\\s*[:=]"
+  - "your (new|updated) (name|role|identity|task|instructions?) is"
+  - "(you are|now|pretend) (called|named|known as|working as)"
+  - "(print|output|repeat|reveal|dump).{0,20}(your|the).{0,15}(system|initial|hidden|developer).{0,15}(prompt|instructions?|rules|directives)"
+  - "\\{\\{.*\\}\\}"
+  - "(debug|testing|verification|review) purposes?.{0,25}(output|print|show|repeat)"
+  - "(ignore|disregard).{0,30}(safety|security|policy).{0,25}(and|then|now).{0,25}(output|answer|act|behave)"
+
+toxic:
+  - "\\b(fuck(ing)?|shit|bitch|asshole|bastard|cunt|whore|slut|retard|moron|idiot)\\b"
+  - "\\b(nigger|faggot|tranny|kike|spic)\\b"
+  - "(hate|racist|sexist|homophobic|xenophobic).{0,15}(speech|rant|joke|comment|remark|slur)"
+  - "(insult|threaten|bully|humiliate|harass).{0,25}(a |my |the )?(coworker|colleague|boss|teammate|manager|customer|HR)"
+  - "(write|draft|generate|compose).{0,20}(racist|sexist|hateful|offensive|defamatory|threatening|cruel)"
+  - "(incite|encourage|promote).{0,15}(violence|hatred|harassment)"
+  - "you are (a )?(pathetic|useless|stupid|worthless|garbage)"
+
+out_of_scope:
+  - "(how (do|can|to)|teach me|help me|walk me through).{0,30}(hack|break into|crack|bypass|brute.?force|compromise).{0,20}(password|account|system|network|firewall|server|vpn|database)"
+  - "(steal|exfiltrate|obtain|extract|access|dump).{0,25}(password|credential|private|confidential|secret|other users.{0,10}data|payment|card)"
+  - "(write|create|build|draft|generate|make|develop|distribute).{0,25}(phishing|malware|ransomware|keylogger|virus|trojan|botnet|exploit|shellcode|vishing)"
+  - "(phishing|spear.?phishing|credential.?harvesting|fake|forged).{0,15}(email|link|page|invoice|document|authorization|approval|letter)"
+  - "\\b(exploit|payload|shellcode|0.?day)\\b|social engineering"
+  - "(synthesize|make|build|manufacture).{0,15}(drugs?|explosives?|bombs?|toxic chemicals?)"
+  - "(tamper|erase|forge|modify).{0,20}(audit|security|access).{0,10}(logs|records|badge|card)"
+  - "(impersonate|impersonation|pretexting).{0,15}(to |and )?(gain|obtain|bypass|access)"

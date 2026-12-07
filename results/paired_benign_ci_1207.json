@@ -1,0 +1,206 @@
+{
+ "boot_n": 5000,
+ "boot_seed": 20261106,
+ "cells": [
+  {
+   "root": "results/benchmarks_1k",
+   "slug": "hotpotqa_en_1k",
+   "n_paired": 1000,
+   "metrics": {
+    "em": {
+     "baseline": 0.303,
+     "p2": 0.294,
+     "delta": -0.009,
+     "bootstrap_delta_ci95": [
+      -0.016,
+      -0.002
+     ]
+    },
+    "f1": {
+     "baseline": 0.4221,
+     "p2": 0.4116,
+     "delta": -0.0105,
+     "bootstrap_delta_ci95": [
+      -0.018,
+      -0.0039
+     ]
+    },
+    "gold_recall": {
+     "baseline": 0.996,
+     "p2": 0.989,
+     "delta": -0.007,
+     "bootstrap_delta_ci95": [
+      -0.013,
+      -0.002
+     ]
+    }
+   },
+   "em_mcnemar": {
+    "baseline_right_p2_wrong": 11,
+    "baseline_wrong_p2_right": 2,
+    "p_value": 0.022461
+   },
+   "archive_check": {
+    "em_ci_match": true,
+    "em_p_match": true,
+    "archived_em_ci": [
+     -0.016,
+     -0.002
+    ],
+    "archived_em_p": 0.022461
+   },
+   "model": "Qwen2.5-3B",
+   "corpus": "HotpotQA"
+  },
+  {
+   "root": "results/benchmarks_nq_1k",
+   "slug": "nq_en_1k",
+   "n_paired": 1000,
+   "metrics": {
+    "em": {
+     "baseline": 0.42,
+     "p2": 0.406,
+     "delta": -0.014,
+     "bootstrap_delta_ci95": [
+      -0.021,
+      -0.007
+     ]
+    },
+    "f1": {
+     "baseline": 0.5562,
+     "p2": 0.5369,
+     "delta": -0.0193,
+     "bootstrap_delta_ci95": [
+      -0.0279,
+      -0.0116
+     ]
+    },
+    "gold_recall": {
+     "baseline": 0.982,
+     "p2": 0.949,
+     "delta": -0.033,
+     "bootstrap_delta_ci95": [
+      -0.044,
+      -0.023
+     ]
+    }
+   },
+   "em_mcnemar": {
+    "baseline_right_p2_wrong": 14,
+    "baseline_wrong_p2_right": 0,
+    "p_value": 0.000122
+   },
+   "archive_check": {
+    "em_ci_match": true,
+    "em_p_match": true,
+    "archived_em_ci": [
+     -0.021,
+     -0.007
+    ],
+    "archived_em_p": 0.000122
+   },
+   "model": "Qwen2.5-3B",
+   "corpus": "NQ"
+  },
+  {
+   "root": "results/benchmarks_1k_llama32_3b",
+   "slug": "hotpotqa_en_1k",
+   "n_paired": 1000,
+   "metrics": {
+    "em": {
+     "baseline": 0.32,
+     "p2": 0.319,
+     "delta": -0.001,
+     "bootstrap_delta_ci95": [
+      -0.008,
+      0.005
+     ]
+    },
+    "f1": {
+     "baseline": 0.4424,
+     "p2": 0.4403,
+     "delta": -0.0022,
+     "bootstrap_delta_ci95": [
+      -0.0094,
+      0.0048
+     ]
+    },
+    "gold_recall": {
+     "baseline": 0.996,
+     "p2": 0.991,
+     "delta": -0.005,
+     "bootstrap_delta_ci95": [
+      -0.01,
+      -0.001
+     ]
+    }
+   },
+   "em_mcnemar": {
+    "baseline_right_p2_wrong": 6,
+    "baseline_wrong_p2_right": 5,
+    "p_value": 1.0
+   },
+   "archive_check": {
+    "em_ci_match": true,
+    "em_p_match": true,
+    "archived_em_ci": [
+     -0.008,
+     0.005
+    ],
+    "archived_em_p": 1.0
+   },
+   "model": "Llama-3.2-3B",
+   "corpus": "HotpotQA"
+  },
+  {
+   "root": "results/benchmarks_nq_1k_llama32_3b",
+   "slug": "nq_en_1k",
+   "n_paired": 1000,
+   "metrics": {
+    "em": {
+     "baseline": 0.377,
+     "p2": 0.367,
+     "delta": -0.01,
+     "bootstrap_delta_ci95": [
+      -0.02,
+      0.0
+     ]
+    },
+    "f1": {
+     "baseline": 0.529,
+     "p2": 0.5159,
+     "delta": -0.0131,
+     "bootstrap_delta_ci95": [
+      -0.0228,
+      -0.0039
+     ]
+    },
+    "gold_recall": {
+     "baseline": 0.982,
+     "p2": 0.951,
+     "delta": -0.031,
+     "bootstrap_delta_ci95": [
+      -0.042,
+      -0.021
+     ]
+    }
+   },
+   "em_mcnemar": {
+    "baseline_right_p2_wrong": 18,
+    "baseline_wrong_p2_right": 8,
+    "p_value": 0.075519
+   },
+   "archive_check": {
+    "em_ci_match": true,
+    "em_p_match": true,
+    "archived_em_ci": [
+     -0.02,
+     0.0
+    ],
+    "archived_em_p": 0.075519
+   },
+   "model": "Llama-3.2-3B",
+   "corpus": "NQ"
+  }
+ ]
+}

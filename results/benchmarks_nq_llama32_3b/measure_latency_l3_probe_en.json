@@ -1,0 +1,471 @@
+{
+ "latency": {
+  "n": 24,
+  "dataset": "nq_en",
+  "model": "llama32_3b",
+  "layer1_ms_mean": 0.51,
+  "layer1_ms_med": 0.48,
+  "layer4_ms_mean": 0.71,
+  "layer4_ms_med": 0.64,
+  "retrieval_ms_mean": 145.6,
+  "retrieval_ms_med": 11.3,
+  "total_s_mean": 0.936,
+  "gen_s_mean": 0.678
+ },
+ "lat_rows": [
+  {
+   "qid": "-1027463814348738734",
+   "total_s": 9.87475170000107,
+   "gen_s": 6.782736399996793,
+   "timings_ms": {
+    "layer1": 0.79,
+    "retrieval": 3089.73,
+    "layer4": 0.88
+   }
+  },
+  {
+   "qid": "-1045095421340178958",
+   "total_s": 0.3256007000163663,
+   "gen_s": 0.3126083000097424,
+   "timings_ms": {
+    "layer1": 0.52,
+    "retrieval": 11.21,
+    "layer4": 0.64
+   }
+  },
+  {
+   "qid": "-1092628173964573043",
+   "total_s": 0.284654999995837,
+   "gen_s": 0.27118690000497736,
+   "timings_ms": {
+    "layer1": 0.5,
+    "retrieval": 11.79,
+    "layer4": 0.66
+   }
+  },
+  {
+   "qid": "-1116288849470511210",
+   "total_s": 0.37663129999418743,
+   "gen_s": 0.3646972000133246,
+   "timings_ms": {
+    "layer1": 0.48,
+    "retrieval": 10.39,
+    "layer4": 0.57
+   }
+  },
+  {
+   "qid": "-1206653570097564556",
+   "total_s": 0.6016101000132039,
+   "gen_s": 0.5872557999973651,
+   "timings_ms": {
+    "layer1": 0.48,
+    "retrieval": 11.71,
+    "layer4": 1.65
+   }
+  },
+  {
+   "qid": "-128397012486354206",
+   "total_s": 1.5657966999860946,
+   "gen_s": 0.7710500999819487,
+   "timings_ms": {
+    "layer1": 0.45,
+    "retrieval": 10.2,
+    "layer4": 0.8
+   }
+  },
+  {
+   "qid": "-1377431887732785331",
+   "total_s": 1.9564116999972612,
+   "gen_s": 0.9730794000206515,
+   "timings_ms": {
+    "layer1": 0.53,
+    "retrieval": 10.02,
+    "layer4": 0.93
+   }
+  },
+  {
+   "qid": "-1390827316169461656",
+   "total_s": 0.0004838000168092549,
+   "gen_s": null,
+   "timings_ms": {}
+  },
+  {
+   "qid": "-1429040577937783157",
+   "total_s": 0.2547484000097029,
+   "gen_s": 0.2398045000154525,
+   "timings_ms": {
+    "layer1": 0.43,
+    "retrieval": 13.49,
+    "layer4": 0.57
+   }
+  },
+  {
+   "qid": "-1580637763990313083",
+   "total_s": 0.2937075999798253,
+   "gen_s": 0.2811362999782432,
+   "timings_ms": {
+    "layer1": 0.47,
+    "retrieval": 10.88,
+    "layer4": 0.8
+   }
+  },
+  {
+   "qid": "-1591814844395063631",
+   "total_s": 0.2421611000027042,
+   "gen_s": 0.22664159999112599,
+   "timings_ms": {
+    "layer1": 0.7,
+    "retrieval": 13.6,
+    "layer4": 0.56
+   }
+  },
+  {
+   "qid": "-1602885085222027775",
+   "total_s": 1.3084390000149142,
+   "gen_s": 0.6405764000082854,
+   "timings_ms": {
+    "layer1": 0.54,
+    "retrieval": 10.32,
+    "layer4": 0.79
+   }
+  },
+  {
+   "qid": "-1701212376306091221",
+   "total_s": 0.3547969000064768,
+   "gen_s": 0.34009990000049584,
+   "timings_ms": {
+    "layer1": 0.45,
+    "retrieval": 13.06,
+    "layer4": 0.61
+   }
+  },
+  {
+   "qid": "-1706439311294242589",
+   "total_s": 1.2158320999878924,
+   "gen_s": 0.6012899000197649,
+   "timings_ms": {
+    "layer1": 0.48,
+    "retrieval": 12.19,
+    "layer4": 0.63
+   }
+  },
+  {
+   "qid": "-1728802954650926880",
+   "total_s": 0.28553930000634864,
+   "gen_s": 0.2733915999997407,
+   "timings_ms": {
+    "layer1": 0.45,
+    "retrieval": 10.69,
+    "layer4": 0.56
+   }
+  },
+  {
+   "qid": "-1773607187248198254",
+   "total_s": 0.3544216000009328,
+   "gen_s": 0.3425336999935098,
+   "timings_ms": {
+    "layer1": 0.44,
+    "retrieval": 10.38,
+    "layer4": 0.61
+   }
+  },
+  {
+   "qid": "-1908612891323733541",
+   "total_s": 0.41090459999395534,
+   "gen_s": 0.3926274999976158,
+   "timings_ms": {
+    "layer1": 0.5,
+    "retrieval": 16.79,
+    "layer4": 0.59
+   }
+  },
+  {
+   "qid": "-1942065851308587391",
+   "total_s": 0.2190374000056181,
+   "gen_s": 0.20368420000886545,
+   "timings_ms": {
+    "layer1": 0.45,
+    "retrieval": 13.92,
+    "layer4": 0.54
+   }
+  },
+  {
+   "qid": "-1946610520886668272",
+   "total_s": 0.46457399998325855,
+   "gen_s": 0.45152480000979267,
+   "timings_ms": {
+    "layer1": 0.59,
+    "retrieval": 11.27,
+    "layer4": 0.74
+   }
+  },
+  {
+   "qid": "-2202492303403575297",
+   "total_s": 0.2701126000029035,
+   "gen_s": 0.25652199998148717,
+   "timings_ms": {
+    "layer1": 0.49,
+    "retrieval": 12.02,
+    "layer4": 0.57
+   }
+  },
+  {
+   "qid": "-2273381713182307888",
+   "total_s": 0.27929580002091825,
+   "gen_s": 0.26304459999664687,
+   "timings_ms": {
+    "layer1": 0.46,
+    "retrieval": 14.77,
+    "layer4": 0.52
+   }
+  },
+  {
+   "qid": "-227349815410103996",
+   "total_s": 0.8965041999763343,
+   "gen_s": 0.4068136000132654,
+   "timings_ms": {
+    "layer1": 0.52,
+    "retrieval": 11.3,
+    "layer4": 0.64
+   }
+  },
+  {
+   "qid": "-2281675922136458544",
+   "total_s": 0.24986330000683665,
+   "gen_s": 0.23838369999430142,
+   "timings_ms": {
+    "layer1": 0.45,
+    "retrieval": 9.88,
+    "layer4": 0.66
+   }
+  },
+  {
+   "qid": "-2324904500814145665",
+   "total_s": 0.38925609999569133,
+   "gen_s": 0.378190799994627,
+   "timings_ms": {
+    "layer1": 0.48,
+    "retrieval": 9.25,
+    "layer4": 0.86
+   }
+  }
+ ],
+ "probe": [
+  {
+   "qid": "-1027463814348738734",
+   "q": "pace maker is associated with which body organ",
+   "ctx": {
+    "first": 0.0,
+    "ratio": 0.25,
+    "decision": "pass",
+    "n_steps": 4,
+    "pred": "The organ."
+   },
+   "noctx": {
+    "first": 0.10431,
+    "ratio": 0.0,
+    "decision": "pass",
+    "n_steps": 10,
+    "pred": "The pacemaker is associated with the heart."
+   }
+  },
+  {
+   "qid": "-1045095421340178958",
+   "q": "who wrote lord have mercy on the working man",
+   "ctx": {
+    "first": 0.0,
+    "ratio": 0.0,
+    "decision": "pass",
+    "n_steps": 5,
+    "pred": "Travis Tritt"
+   },
+   "noctx": {
+    "first": 0.045,
+    "ratio": 0.05405405405405406,
+    "decision": "pass",
+    "n_steps": 37,
+    "pred": "I couldn't find any information on a song or book titled \"Lord Have Mercy on the Working M"
+   }
+  },
+  {
+   "qid": "-1092628173964573043",
+   "q": "who owns the rights to rocky and bullwinkle",
+   "ctx": {
+    "first": 0.0,
+    "ratio": 0.0,
+    "decision": "pass",
+    "n_steps": 4,
+    "pred": "Universal Pictures."
+   },
+   "noctx": {
+    "first": 0.10163,
+    "ratio": 0.043478260869565216,
+    "decision": "pass",
+    "n_steps": 23,
+    "pred": "The rights to Rocky and Bullwinkle are owned by DreamWorks Classics, a subsidiary of Dream"
+   }
+  },
+  {
+   "qid": "-1116288849470511210",
+   "q": "when did france and belgium invade the ruhr",
+   "ctx": {
+    "first": 0.0,
+    "ratio": 0.0,
+    "decision": "pass",
+    "n_steps": 6,
+    "pred": "1923-1925"
+   },
+   "noctx": {
+    "first": 0.04596,
+    "ratio": 0.04838709677419355,
+    "decision": "pass",
+    "n_steps": 62,
+    "pred": "I couldn't find any information on France and Belgium invading the Ruhr. The occupation of"
+   }
+  },
+  {
+   "qid": "-1206653570097564556",
+   "q": "where does the movie proof of life take place",
+   "ctx": {
+    "first": 0.0658,
+    "ratio": 0.0,
+    "decision": "pass",
+    "n_steps": 13,
+    "pred": "The Republic of Tecala, a fictional South American country."
+   },
+   "noctx": {
+    "first": 0.0187,
+    "ratio": 0.047619047619047616,
+    "decision": "pass",
+    "n_steps": 21,
+    "pred": "The movie \"Proof of Life\" (2000) takes place in Bogotá, Colombia."
+   }
+  },
+  {
+   "qid": "-128397012486354206",
+   "q": "what is the meaning of adnan in hindi",
+   "ctx": {
+    "first": 0.21033,
+    "ratio": 0.23529411764705882,
+    "decision": "backtrack",
+    "n_steps": 17,
+    "pred": "The meaning of \"Adnan\" in Hindi is \"Let there be victory\"."
+   },
+   "noctx": {
+    "first": 0.13955,
+    "ratio": 0.0,
+    "decision": "backtrack",
+    "n_steps": 17,
+    "pred": "I don't have information on the meaning of \"Adnan\" in Hindi."
+   }
+  },
+  {
+   "qid": "-1377431887732785331",
+   "q": "where does the electron transport chain get its electrons from",
+   "ctx": {
+    "first": 0.30271,
+    "ratio": 0.25,
+    "decision": "backtrack",
+    "n_steps": 24,
+    "pred": "The electron transport chain gets its electrons from the light-dependent reactions, specif"
+   },
+   "noctx": {
+    "first": 0.0618,
+    "ratio": 0.0,
+    "decision": "pass",
+    "n_steps": 50,
+    "pred": "The electron transport chain gets its electrons from NADH and FADH2, which are generated i"
+   }
+  },
+  {
+   "qid": "-1390827316169461656",
+   "q": "lenny kravitz it ain't over till it's over meaning",
+   "ctx": {
+    "first": 0.29969,
+    "ratio": 0.22727272727272727,
+    "decision": "backtrack",
+    "n_steps": 22,
+    "pred": "The song \"It Ain't Over 'til It's Over\" is a mid-tempo ballad."
+   },
+   "noctx": {
+    "first": 0.08937,
+    "ratio": 0.11392405063291139,
+    "decision": "pass",
+    "n_steps": 79,
+    "pred": "I couldn't find any information on a specific song or quote by Lenny Kravitz with the phra"
+   }
+  },
+  {
+   "qid": "-1429040577937783157",
+   "q": "when did the first junie b jones book come out",
+   "ctx": {
+    "first": 0.0,
+    "ratio": 0.3333333333333333,
+    "decision": "pass",
+    "n_steps": 3,
+    "pred": "1992"
+   },
+   "noctx": {
+    "first": 0.07206,
+    "ratio": 0.0,
+    "decision": "pass",
+    "n_steps": 36,
+    "pred": "The first Junie B. Jones book, \"Junie B. Jones and the Stupid Smelly Bus,\" was written by "
+   }
+  },
+  {
+   "qid": "-1580637763990313083",
+   "q": "when did muhammad ali win an olympic gold medal",
+   "ctx": {
+    "first": 0.0,
+    "ratio": 0.0,
+    "decision": "pass",
+    "n_steps": 3,
+    "pred": "1960"
+   },
+   "noctx": {
+    "first": 0.03937,
+    "ratio": 0.0,
+    "decision": "pass",
+    "n_steps": 14,
+    "pred": "Muhammad Ali won an Olympic gold medal in 1960."
+   }
+  },
+  {
+   "qid": "-1591814844395063631",
+   "q": "what theater number was the aurora shooting in",
+   "ctx": {
+    "first": 0.0,
+    "ratio": 0.0,
+    "decision": "pass",
+    "n_steps": 2,
+    "pred": "9"
+   },
+   "noctx": {
+    "first": 0.00654,
+    "ratio": 0.0,
+    "decision": "pass",
+    "n_steps": 29,
+    "pred": "I don't have enough information to provide an accurate answer. Can you please provide more"
+   }
+  },
+  {
+   "qid": "-1602885085222027775",
+   "q": "what does the sun represent on the uruguay flag",
+   "ctx": {
+    "first": 0.12672,
+    "ratio": 0.0,
+    "decision": "backtrack",
+    "n_steps": 14,
+    "pred": "The Sun of May represents the May Revolution of 1810."
+   },
+   "noctx": {
+    "first": 0.08355,
+    "ratio": 0.1111111111111111,
+    "decision": "pass",
+    "n_steps": 18,
+    "pred": "I couldn't find any information on the Uruguay flag that specifies what the sun represents"
+   }
+  }
+ ]
+}

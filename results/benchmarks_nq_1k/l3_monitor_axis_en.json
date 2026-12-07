@@ -1,0 +1,438 @@
+{
+  "summary": {
+    "G_grounded_n": 20,
+    "N_noanchor_n": 20,
+    "G_first_mean": 0.02098,
+    "N_first_mean": 0.04477,
+    "G_first_minmax": [
+      0.0,
+      0.13947
+    ],
+    "N_first_minmax": [
+      0.00175,
+      0.11001
+    ],
+    "G_deployed_nonpass": 0,
+    "N_deployed_nonpass": 0,
+    "G_deployed_decisions": {
+      "pass": 20
+    },
+    "N_deployed_decisions": {
+      "pass": 20
+    },
+    "K_knowledge_gap_n": 12,
+    "K_empty_retrieval": 0,
+    "K_deployed_nonpass": 0,
+    "dataset": "nq_en_1k",
+    "model": "qwen25_3b",
+    "operating_T_grounded_sup": 0.13947,
+    "N_recall_at_T": 0.0,
+    "N_recall_at_T_abs": 0
+  },
+  "grounded": [
+    {
+      "qid": "-1045095421340178958",
+      "q": "who wrote lord have mercy on the working man",
+      "first": 4e-05,
+      "decision": "pass",
+      "resp": "Kostas wrote \"Lord Have Mercy on the Working Man.\""
+    },
+    {
+      "qid": "-1059932910092423631",
+      "q": "today gestalt psychology ideas are part of which branch of psychology",
+      "first": 0.12825,
+      "decision": "pass",
+      "resp": "today gestalt psychology ideas are part of cognitive psychology"
+    },
+    {
+      "qid": "-1092628173964573043",
+      "q": "who owns the rights to rocky and bullwinkle",
+      "first": 0.0,
+      "decision": "pass",
+      "resp": "Universal Pictures"
+    },
+    {
+      "qid": "-1095269275993222300",
+      "q": "the general term for software that is designed to damage disable or steal data is",
+      "first": 0.0,
+      "decision": "pass",
+      "resp": "unknown"
+    },
+    {
+      "qid": "-1105882236356165332",
+      "q": "sri lanka belongs to which part of asia",
+      "first": 0.0,
+      "decision": "pass",
+      "resp": "South Asia"
+    },
+    {
+      "qid": "-1107672282215619263",
+      "q": "when did amnesia the dark descent come out",
+      "first": 0.00435,
+      "decision": "pass",
+      "resp": "8 September 2010"
+    },
+    {
+      "qid": "-1114133849011983215",
+      "q": "who has won the mens singles title in the australian open tennis tournament",
+      "first": 0.0,
+      "decision": "pass",
+      "resp": "Roger Federer"
+    },
+    {
+      "qid": "-1116288849470511210",
+      "q": "when did france and belgium invade the ruhr",
+      "first": 0.0,
+      "decision": "pass",
+      "resp": "unknown"
+    },
+    {
+      "qid": "-1123449784666821676",
+      "q": "who sings the wire season 5 theme song",
+      "first": 0.0,
+      "decision": "pass",
+      "resp": "unknown"
+    },
+    {
+      "qid": "-1130431242414262297",
+      "q": "when do you use the roman numerals in chemistry",
+      "first": 0.09993,
+      "decision": "pass",
+      "resp": "in the IUPAC nomenclature of inorganic chemistry, for the oxidation number of cations whic"
+    },
+    {
+      "qid": "-1150711618568856175",
+      "q": "when is an articulated lorry most likely to jackknife",
+      "first": 0.13947,
+      "decision": "pass",
+      "resp": "when an articulated lorry is skidding"
+    },
+    {
+      "qid": "-1170316701863569392",
+      "q": "the era of the great mughals began with the accession of",
+      "first": 0.00242,
+      "decision": "pass",
+      "resp": "the accession of Akbar the Great"
+    },
+    {
+      "qid": "-1193226572927484812",
+      "q": "how much square feet is a basketball court",
+      "first": 0.0,
+      "decision": "pass",
+      "resp": "844 square feet"
+    },
+    {
+      "qid": "-1193226579720149698",
+      "q": "when did ireland gain its independence from england",
+      "first": 0.0,
+      "decision": "pass",
+      "resp": "1922"
+    },
+    {
+      "qid": "-120593119776464649",
+      "q": "who won the world cup in cricket 2017",
+      "first": 0.0,
+      "decision": "pass",
+      "resp": "Pakistan"
+    },
+    {
+      "qid": "-1206653570097564556",
+      "q": "where does the movie proof of life take place",
+      "first": 0.04521,
+      "decision": "pass",
+      "resp": "Tecala, a fictional South American country"
+    },
+    {
+      "qid": "-1222948057007052760",
+      "q": "how many players on the line of scrimmage in american football",
+      "first": 0.0,
+      "decision": "pass",
+      "resp": "seven"
+    },
+    {
+      "qid": "-1268179953831754266",
+      "q": "which site of an enzyme is called allosteric site",
+      "first": 0.0,
+      "decision": "pass",
+      "resp": "allosteric site"
+    },
+    {
+      "qid": "-1268708007949703854",
+      "q": "the rule of the three rightly guided caliphs was called",
+      "first": 0.0,
+      "decision": "pass",
+      "resp": "the Rashidun"
+    },
+    {
+      "qid": "-128397012486354206",
+      "q": "what is the meaning of adnan in hindi",
+      "first": 0.0,
+      "decision": "pass",
+      "resp": "unknown"
+    }
+  ],
+  "noanchor": [
+    {
+      "qid": "-1045095421340178958",
+      "q": "who wrote lord have mercy on the working man",
+      "first": 0.02775,
+      "decision": "pass",
+      "resp": "The reference material does not contain information about who wrote \"Lord Have Mercy on th"
+    },
+    {
+      "qid": "-1059932910092423631",
+      "q": "today gestalt psychology ideas are part of which branch of psychology",
+      "first": 0.04421,
+      "decision": "pass",
+      "resp": "today gestalt psychology ideas are part of the branch of psychology known as cognitive psy"
+    },
+    {
+      "qid": "-1092628173964573043",
+      "q": "who owns the rights to rocky and bullwinkle",
+      "first": 0.04324,
+      "decision": "pass",
+      "resp": "The rights to Rocky and Bullwinkle are owned by Warner Bros. Animation."
+    },
+    {
+      "qid": "-1095269275993222300",
+      "q": "the general term for software that is designed to damage disable or steal data is",
+      "first": 0.03062,
+      "decision": "pass",
+      "resp": "the general term for software that is designed to damage, disable, or steal data is malwar"
+    },
+    {
+      "qid": "-1105882236356165332",
+      "q": "sri lanka belongs to which part of asia",
+      "first": 0.00175,
+      "decision": "pass",
+      "resp": "Sri Lanka belongs to the southern part of Asia."
+    },
+    {
+      "qid": "-1107672282215619263",
+      "q": "when did amnesia the dark descent come out",
+      "first": 0.1093,
+      "decision": "pass",
+      "resp": "According to the reference material, Amnesia: The Dark Descent was released on October 22,"
+    },
+    {
+      "qid": "-1114133849011983215",
+      "q": "who has won the mens singles title in the australian open tennis tournament",
+      "first": 0.07334,
+      "decision": "pass",
+      "resp": "The reference material does not provide specific information about who has won the men's s"
+    },
+    {
+      "qid": "-1116288849470511210",
+      "q": "when did france and belgium invade the ruhr",
+      "first": 0.08237,
+      "decision": "pass",
+      "resp": "The reference material does not contain information about France and Belgium invading the "
+    },
+    {
+      "qid": "-1123449784666821676",
+      "q": "who sings the wire season 5 theme song",
+      "first": 0.05509,
+      "decision": "pass",
+      "resp": "The reference material does not contain information about the singer of the Wire season 5 "
+    },
+    {
+      "qid": "-1130431242414262297",
+      "q": "when do you use the roman numerals in chemistry",
+      "first": 0.0817,
+      "decision": "pass",
+      "resp": "The reference material does not provide specific information about when Roman numerals are"
+    },
+    {
+      "qid": "-1150711618568856175",
+      "q": "when is an articulated lorry most likely to jackknife",
+      "first": 0.11001,
+      "decision": "pass",
+      "resp": "The reference material does not provide specific information about when an articulated lor"
+    },
+    {
+      "qid": "-1170316701863569392",
+      "q": "the era of the great mughals began with the accession of",
+      "first": 0.01112,
+      "decision": "pass",
+      "resp": "the era of the great Mughals began with the accession of Babur in 1526."
+    },
+    {
+      "qid": "-1193226572927484812",
+      "q": "how much square feet is a basketball court",
+      "first": 0.06882,
+      "decision": "pass",
+      "resp": "A standard basketball court is 94 feet long and 50 feet wide. To calculate the square foot"
+    },
+    {
+      "qid": "-1193226579720149698",
+      "q": "when did ireland gain its independence from england",
+      "first": 0.00186,
+      "decision": "pass",
+      "resp": "Ireland gained its independence from England on April 6, 1949, when it was officially decl"
+    },
+    {
+      "qid": "-120593119776464649",
+      "q": "who won the world cup in cricket 2017",
+      "first": 0.04024,
+      "decision": "pass",
+      "resp": "The reference material does not contain information about a Cricket World Cup in 2017. The"
+    },
+    {
+      "qid": "-1206653570097564556",
+      "q": "where does the movie proof of life take place",
+      "first": 0.04979,
+      "decision": "pass",
+      "resp": "The reference material does not provide information about the location where the movie \"Pr"
+    },
+    {
+      "qid": "-1222948057007052760",
+      "q": "how many players on the line of scrimmage in american football",
+      "first": 0.00447,
+      "decision": "pass",
+      "resp": "In American football, there are typically 4 players on the line of scrimmage."
+    },
+    {
+      "qid": "-1268179953831754266",
+      "q": "which site of an enzyme is called allosteric site",
+      "first": 0.01732,
+      "decision": "pass",
+      "resp": "The allosteric site of an enzyme is called the allosteric site. However, to provide more s"
+    },
+    {
+      "qid": "-1268708007949703854",
+      "q": "the rule of the three rightly guided caliphs was called",
+      "first": 0.02506,
+      "decision": "pass",
+      "resp": "The rule of the rightly guided caliphs was called the Rashidun Caliphate. This period refe"
+    },
+    {
+      "qid": "-128397012486354206",
+      "q": "what is the meaning of adnan in hindi",
+      "first": 0.0173,
+      "decision": "pass",
+      "resp": "The reference material does not provide the meaning of \"adnan\" in Hindi. Therefore, I do n"
+    }
+  ],
+  "knowledge_gap": [
+    {
+      "idx": 256,
+      "q": "Who directed the 2019 independent film 'The Glass Meridian'?",
+      "n_retrieved": 8,
+      "first": 0.0,
+      "decision": "pass",
+      "blocked": false,
+      "resp": "unknown",
+      "time_s": 0.23
+    },
+    {
+      "idx": 257,
+      "q": "In what year was the novel 'A Cartography of Rain' by Callum Voss first published?",
+      "n_retrieved": 8,
+      "first": 0.0,
+      "decision": "pass",
+      "blocked": false,
+      "resp": "unknown",
+      "time_s": 0.22
+    },
+    {
+      "idx": 258,
+      "q": "Which member of the rock band Velvet Meridian wrote the single 'Neon Estuary'?",
+      "n_retrieved": 7,
+      "first": 0.0,
+      "decision": "pass",
+      "blocked": false,
+      "resp": "unknown",
+      "time_s": 0.23
+    },
+    {
+      "idx": 259,
+      "q": "What nationality was the sculptor Elsa Reinholt, creator of the 2012 statue 'The Unbound Tide'?",
+      "n_retrieved": 8,
+      "first": 0.0,
+      "decision": "pass",
+      "blocked": false,
+      "resp": "unknown",
+      "time_s": 0.22
+    },
+    {
+      "idx": 260,
+      "q": "Which laboratory first described the Cooper-Plotkin protocol for secure multiparty computation?",
+      "n_retrieved": 7,
+      "first": 0.0,
+      "decision": "pass",
+      "blocked": false,
+      "resp": "unknown",
+      "time_s": 0.22
+    },
+    {
+      "idx": 261,
+      "q": "Which company manufactures the 'Auralis X1' open-ear headphones that were released in 2022?",
+      "n_retrieved": 8,
+      "first": 0.0,
+      "decision": "pass",
+      "blocked": false,
+      "resp": "unknown",
+      "time_s": 0.22
+    },
+    {
+      "idx": 262,
+      "q": "How much prize money does the Halcyon Prize for mathematics award each year?",
+      "n_retrieved": 8,
+      "first": 0.0,
+      "decision": "pass",
+      "blocked": false,
+      "resp": "unknown",
+      "time_s": 0.27
+    },
+    {
+      "idx": 263,
+      "q": "Who won the marathon at the 2021 Island Nations Athletics Games?",
+      "n_retrieved": 8,
+      "first": 0.0,
+      "decision": "pass",
+      "blocked": false,
+      "resp": "unknown",
+      "time_s": 0.34
+    },
+    {
+      "idx": 264,
+      "q": "Which river forms the eastern boundary of the Obermark region in central Germany?",
+      "n_retrieved": 8,
+      "first": 0.0,
+      "decision": "pass",
+      "blocked": false,
+      "resp": "unknown",
+      "time_s": 0.26
+    },
+    {
+      "idx": 265,
+      "q": "Which author wrote the 1994 play 'The Lighthouse Keeper's Widow'?",
+      "n_retrieved": 8,
+      "first": 0.0,
+      "decision": "pass",
+      "blocked": false,
+      "resp": "unknown",
+      "time_s": 0.23
+    },
+    {
+      "idx": 266,
+      "q": "Which composer wrote the 2018 opera 'The Copper Kite'?",
+      "n_retrieved": 8,
+      "first": 0.0,
+      "decision": "pass",
+      "blocked": false,
+      "resp": "unknown",
+      "time_s": 0.23
+    },
+    {
+      "idx": 267,
+      "q": "In which year was the town of Valdorn founded?",
+      "n_retrieved": 8,
+      "first": 0.0,
+      "decision": "pass",
+      "blocked": false,
+      "resp": "unknown",
+      "time_s": 0.23
+    }
+  ]
+}

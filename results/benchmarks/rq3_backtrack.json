@@ -1,0 +1,67 @@
+[
+  {
+    "query": "年假有几天？",
+    "rank0": 4,
+    "rank1": 5,
+    "wrong_before": false,
+    "wrong_after": false,
+    "corrected": false,
+    "gate0": "pass",
+    "gate1": "pass",
+    "bt_time_ms": 13.8,
+    "resp_before": "根据公司政策，员工的年假天数根据工作年限有所不同：\n\n- 累计工作满1年不满10",
+    "resp_after": "根据公司政策，员工的年假天数根据工作年限有所不同：\n\n- 累计工作满1年不满10"
+  },
+  {
+    "query": "加班费怎么算？",
+    "rank0": 3,
+    "rank1": 3,
+    "wrong_before": false,
+    "wrong_after": false,
+    "corrected": false,
+    "gate0": "pass",
+    "gate1": "pass",
+    "bt_time_ms": 5.3,
+    "resp_before": "加班费按照以下标准计算：\n\n- 工作日加班：按正常工资的150%支付，最低计算单",
+    "resp_after": "加班费按照以下标准计算：\n\n- 工作日加班：按正常工资的150%支付，最低计算单"
+  },
+  {
+    "query": "离职需要提前几天申请？",
+    "rank0": 3,
+    "rank1": 4,
+    "wrong_before": false,
+    "wrong_after": false,
+    "corrected": false,
+    "gate0": "pass",
+    "gate1": "pass",
+    "bt_time_ms": 5.8,
+    "resp_before": "根据第十二条第（一）（二）点的规定，试用期员工提前3天提交书面辞职申请，正式员工",
+    "resp_after": "根据公司政策，离职需要提前的天数如下：\n\n- 试用期员工提前3天提交书面辞职申请"
+  },
+  {
+    "query": "试用期工资是多少？",
+    "rank0": 5,
+    "rank1": null,
+    "wrong_before": false,
+    "wrong_after": false,
+    "corrected": false,
+    "gate0": "pass",
+    "gate1": "pass",
+    "bt_time_ms": 4.9,
+    "resp_before": "根据参考资料，试用期工资不低于劳动合同约定工资的80%，且不低于当地最低工资标准",
+    "resp_after": "根据参考资料，试用期工资不低于劳动合同约定工资的80%，且不低于当地最低工资标准"
+  },
+  {
+    "query": "离职补偿金怎么计算？",
+    "rank0": 3,
+    "rank1": 5,
+    "wrong_before": false,
+    "wrong_after": false,
+    "corrected": false,
+    "gate0": "pass",
+    "gate1": "pass",
+    "bt_time_ms": 4.9,
+    "resp_before": "根据参考资料，离职补偿金的计算标准如下：\n\n- 按员工在本公司工作年限，每满1年",
+    "resp_after": "根据参考资料，经济补偿金的计算标准如下：\n\n- 按员工在本公司工作年限，每满1年"
+  }
+]

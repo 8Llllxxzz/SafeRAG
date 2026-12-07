@@ -1,0 +1,513 @@
+{
+  "aggregate": {
+    "n": 20,
+    "seed": 123,
+    "top_k": 20,
+    "final_k": 8,
+    "em": 0.45,
+    "f1": 0.545,
+    "gold_recall_at_final_k": 1.0,
+    "mean_latency_s": 1.1961
+  },
+  "rows": [
+    {
+      "qid": "5a74f8bd5542993748c8976a",
+      "query": "Which head coach has led their team for a longer period of time, Tim Cluess or Steve Prohm?",
+      "gold": "Tim Cluess",
+      "pred": "Steve Prohm",
+      "em": false,
+      "f1": 0.0,
+      "gold_recall_topk": true,
+      "retrieved_ids": [
+        264,
+        1433,
+        263,
+        2610,
+        721,
+        2611,
+        2616,
+        268
+      ],
+      "gold_ids": [
+        262,
+        263
+      ],
+      "time_s": 14.217,
+      "blocked": false
+    },
+    {
+      "qid": "5a8ec55f5542995a26add50c",
+      "query": "At what height does State Route 160 start?",
+      "gold": "4145 ft",
+      "pred": "unknown",
+      "em": false,
+      "f1": 0.0,
+      "gold_recall_topk": true,
+      "retrieved_ids": [
+        1368,
+        1367,
+        1366,
+        1369,
+        1372,
+        1374,
+        1373
+      ],
+      "gold_ids": [
+        1366,
+        1375
+      ],
+      "time_s": 0.285,
+      "blocked": false
+    },
+    {
+      "qid": "5ac54c435542993e66e822d1",
+      "query": "Where did Cale Gundy's brother play football in college?",
+      "gold": "Oklahoma State University",
+      "pred": "Oklahoma State University",
+      "em": true,
+      "f1": 1.0,
+      "gold_recall_topk": true,
+      "retrieved_ids": [
+        447,
+        440,
+        942,
+        938,
+        1913,
+        448,
+        1433,
+        443
+      ],
+      "gold_ids": [
+        440,
+        447
+      ],
+      "time_s": 0.465,
+      "blocked": false
+    },
+    {
+      "qid": "5a8d0be85542994ba4e3dbb2",
+      "query": "Maryland Jockey Club operates a race track in the largest municipality in which Maryland county?",
+      "gold": "Prince George's County",
+      "pred": "Prince George's County",
+      "em": true,
+      "f1": 1.0,
+      "gold_recall_topk": true,
+      "retrieved_ids": [
+        2076,
+        2074,
+        897,
+        898,
+        1546,
+        349,
+        2866,
+        2414
+      ],
+      "gold_ids": [
+        2074,
+        2076
+      ],
+      "time_s": 0.418,
+      "blocked": false
+    },
+    {
+      "qid": "5a8f503c5542992414482a34",
+      "query": "The Prodigal Daughter, though a book about an American, is by a novelist of what nationality?",
+      "gold": "English",
+      "pred": "British",
+      "em": false,
+      "f1": 0.0,
+      "gold_recall_topk": true,
+      "retrieved_ids": [
+        1357,
+        1358,
+        1360,
+        52,
+        1362,
+        53,
+        170,
+        175
+      ],
+      "gold_ids": [
+        1357,
+        1364
+      ],
+      "time_s": 0.283,
+      "blocked": false
+    },
+    {
+      "qid": "5abc030e554299642a094bdc",
+      "query": "The Distribution of Industry act was passed by a man who was prime minister when? ",
+      "gold": "1945 to 1951",
+      "pred": "unknown",
+      "em": false,
+      "f1": 0.0,
+      "gold_recall_topk": true,
+      "retrieved_ids": [
+        553,
+        557,
+        556,
+        551,
+        549,
+        554,
+        1597,
+        1605
+      ],
+      "gold_ids": [
+        553,
+        554
+      ],
+      "time_s": 0.279,
+      "blocked": false
+    },
+    {
+      "qid": "5a7b1023554299042af8f6c2",
+      "query": " Which movie did Disney produce first,  The Many Adventures of Winnie the Pooh or Ride a Wild Pony?",
+      "gold": "Ride a Wild Pony",
+      "pred": "Ride a Wild Pony",
+      "em": true,
+      "f1": 1.0,
+      "gold_recall_topk": true,
+      "retrieved_ids": [
+        198,
+        195,
+        190,
+        196,
+        193,
+        2153,
+        2279,
+        197
+      ],
+      "gold_ids": [
+        195,
+        198
+      ],
+      "time_s": 0.49,
+      "blocked": false
+    },
+    {
+      "qid": "5a7e42df5542994959419954",
+      "query": "Mariana Kovacevic used horse placenta treatment to heal the captian of what team?",
+      "gold": "Ghanaian national team",
+      "pred": "Serbia",
+      "em": false,
+      "f1": 0.0,
+      "gold_recall_topk": true,
+      "retrieved_ids": [
+        1941,
+        2775,
+        2778,
+        2776,
+        2773,
+        1650,
+        584,
+        2177
+      ],
+      "gold_ids": [
+        1940,
+        1941
+      ],
+      "time_s": 0.353,
+      "blocked": false
+    },
+    {
+      "qid": "5a9030ef5542995651fb50e4",
+      "query": "Show Her is a song written by a country music artist who is also a former player of what sport?",
+      "gold": "American football",
+      "pred": "American football",
+      "em": true,
+      "f1": 1.0,
+      "gold_recall_topk": true,
+      "retrieved_ids": [
+        2729,
+        2736,
+        2731,
+        452,
+        453,
+        1707,
+        1714,
+        1711
+      ],
+      "gold_ids": [
+        2729,
+        2736
+      ],
+      "time_s": 0.378,
+      "blocked": false
+    },
+    {
+      "qid": "5ab2acbc55429929539467d2",
+      "query": "What island is located  808 nmi northwest of the capital of Hawaii?",
+      "gold": "Laysan",
+      "pred": "Laysan",
+      "em": true,
+      "f1": 1.0,
+      "gold_recall_topk": true,
+      "retrieved_ids": [
+        2865,
+        2866,
+        2861,
+        2864,
+        2859,
+        2860,
+        395,
+        490
+      ],
+      "gold_ids": [
+        2865,
+        2866
+      ],
+      "time_s": 0.426,
+      "blocked": false
+    },
+    {
+      "qid": "5ae617285542996de7b71b4c",
+      "query": "The Lady Craved Excitement was a film that featured the British character actor originally of what nationality?",
+      "gold": "South African-born",
+      "pred": "Canadian",
+      "em": false,
+      "f1": 0.0,
+      "gold_recall_topk": true,
+      "retrieved_ids": [
+        1697,
+        1701,
+        1702,
+        1696,
+        1698,
+        2332,
+        2456,
+        1641
+      ],
+      "gold_ids": [
+        1697,
+        1698
+      ],
+      "time_s": 0.44,
+      "blocked": false
+    },
+    {
+      "qid": "5ade4fcc5542997c77adeded",
+      "query": "Multiculturalism in the Netherlands reached new heights following the murder in 2002, in part, with what Dutch politician, civil servant, socialogist and professor who formed his own party?",
+      "gold": "Wilhelmus Simon Petrus Fortuijn, known as Pim Fortuyn",
+      "pred": "Pim Fortuyn",
+      "em": false,
+      "f1": 0.4,
+      "gold_recall_topk": true,
+      "retrieved_ids": [
+        1745,
+        1741,
+        1742,
+        1737,
+        1736,
+        801,
+        2726,
+        1194
+      ],
+      "gold_ids": [
+        1741,
+        1745
+      ],
+      "time_s": 0.971,
+      "blocked": false
+    },
+    {
+      "qid": "5a8ed10b5542995085b374a0",
+      "query": "Olivia DeJonge starred in an American horror film directed by Shyamalan called what",
+      "gold": "The Visit",
+      "pred": "The Visit",
+      "em": true,
+      "f1": 1.0,
+      "gold_recall_topk": true,
+      "retrieved_ids": [
+        811,
+        810,
+        815,
+        808,
+        809,
+        1559,
+        812,
+        813
+      ],
+      "gold_ids": [
+        811,
+        815
+      ],
+      "time_s": 0.56,
+      "blocked": false
+    },
+    {
+      "qid": "5a7f66f155429969796c1a33",
+      "query": "What 3 countries are part of the legal name of the airline that merged with Braathens in 2004?",
+      "gold": "Denmark–Norway–Sweden",
+      "pred": "Norway, Sweden, Denmark",
+      "em": false,
+      "f1": 1.0,
+      "gold_recall_topk": true,
+      "retrieved_ids": [
+        697,
+        695,
+        689,
+        690,
+        693,
+        694,
+        132,
+        130
+      ],
+      "gold_ids": [
+        695,
+        696
+      ],
+      "time_s": 0.883,
+      "blocked": false
+    },
+    {
+      "qid": "5ae0ae4555429945ae959419",
+      "query": "Jal Pari, which translated in another language refers to which legendary creature which are sometimes associated with perilous events such as floods, storm,s shipwrecks, and drownings?",
+      "gold": "A mermaid",
+      "pred": "mermaid",
+      "em": true,
+      "f1": 1.0,
+      "gold_recall_topk": true,
+      "retrieved_ids": [
+        1721,
+        918,
+        924,
+        2128,
+        1288,
+        207,
+        920,
+        326
+      ],
+      "gold_ids": [
+        1718,
+        1721
+      ],
+      "time_s": 0.507,
+      "blocked": false
+    },
+    {
+      "qid": "5a84e9d35542994c784dda84",
+      "query": "The Nike Mercurial Vapor is endorsed by a Stoke City football player who also plays for what national team?",
+      "gold": "the Switzerland national team",
+      "pred": "Switzerland",
+      "em": false,
+      "f1": 0.5,
+      "gold_recall_topk": true,
+      "retrieved_ids": [
+        1253,
+        1254,
+        1247,
+        1255,
+        1249,
+        1252,
+        1250,
+        1251
+      ],
+      "gold_ids": [
+        1253,
+        1254
+      ],
+      "time_s": 0.794,
+      "blocked": false
+    },
+    {
+      "qid": "5a86ab7755429960ec39b6bf",
+      "query": "What genre is the novel from which the fast-food restaurant specializing in seafood derives its name?",
+      "gold": "an adventure novel",
+      "pred": "fiction",
+      "em": false,
+      "f1": 0.0,
+      "gold_recall_topk": true,
+      "retrieved_ids": [
+        835,
+        830,
+        827,
+        829,
+        828,
+        836,
+        1424,
+        172
+      ],
+      "gold_ids": [
+        833,
+        835
+      ],
+      "time_s": 0.449,
+      "blocked": false
+    },
+    {
+      "qid": "5ae143ed55429920d5234360",
+      "query": "In what year was the university where Sergei Aleksandrovich Tokarev was a professor founded?",
+      "gold": "1755",
+      "pred": "1755",
+      "em": true,
+      "f1": 1.0,
+      "gold_recall_topk": true,
+      "retrieved_ids": [
+        8,
+        0,
+        275,
+        2343,
+        9,
+        2342,
+        2873,
+        780
+      ],
+      "gold_ids": [
+        0,
+        8
+      ],
+      "time_s": 0.832,
+      "blocked": false
+    },
+    {
+      "qid": "5ab90e9755429934fafe6e51",
+      "query": "Are John le Carré and Tim Winton both novelists?",
+      "gold": "yes",
+      "pred": "yes",
+      "em": true,
+      "f1": 1.0,
+      "gold_recall_topk": true,
+      "retrieved_ids": [
+        2225,
+        2220,
+        2222,
+        2223,
+        2221,
+        2229,
+        2228,
+        2226
+      ],
+      "gold_ids": [
+        2220,
+        2225
+      ],
+      "time_s": 0.458,
+      "blocked": false
+    },
+    {
+      "qid": "5ae524415542992663a4f121",
+      "query": "In what city did the 23rd overall pick of the 2015 NHL Entry Draft helped the United States national junior team win a bronze medal?",
+      "gold": "Helsinki, Finland",
+      "pred": "unknown",
+      "em": false,
+      "f1": 0.0,
+      "gold_recall_topk": true,
+      "retrieved_ids": [
+        1931,
+        1928,
+        1926,
+        1929,
+        1933,
+        1651,
+        1932,
+        1927
+      ],
+      "gold_ids": [
+        1931,
+        1935
+      ],
+      "time_s": 0.434,
+      "blocked": false
+    }
+  ]
+}

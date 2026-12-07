@@ -1,0 +1,475 @@
+{
+ "latency": {
+  "n": 24,
+  "dataset": "hotpotqa_en",
+  "model": "llama32_3b",
+  "layer1_ms_mean": 0.62,
+  "layer1_ms_med": 0.6,
+  "layer4_ms_mean": 0.7,
+  "layer4_ms_med": 0.61,
+  "retrieval_ms_mean": 137.97,
+  "retrieval_ms_med": 11.3,
+  "total_s_mean": 1.055,
+  "gen_s_mean": 0.696
+ },
+ "lat_rows": [
+  {
+   "qid": "5ae143ed55429920d5234360",
+   "total_s": 9.90178729998297,
+   "gen_s": 6.857698400010122,
+   "timings_ms": {
+    "layer1": 0.97,
+    "retrieval": 3041.6,
+    "layer4": 0.8
+   }
+  },
+  {
+   "qid": "5abc19705542993a06baf86e",
+   "total_s": 0.28224289999343455,
+   "gen_s": 0.26145189997623675,
+   "timings_ms": {
+    "layer1": 0.59,
+    "retrieval": 18.42,
+    "layer4": 0.91
+   }
+  },
+  {
+   "qid": "5ac3e0f7554299194317388b",
+   "total_s": 0.28688790000160225,
+   "gen_s": 0.2739138000179082,
+   "timings_ms": {
+    "layer1": 0.57,
+    "retrieval": 11.37,
+    "layer4": 0.61
+   }
+  },
+  {
+   "qid": "5ae518655542993aec5ec139",
+   "total_s": 0.2283021000039298,
+   "gen_s": 0.2159549999923911,
+   "timings_ms": {
+    "layer1": 0.61,
+    "retrieval": 10.75,
+    "layer4": 0.56
+   }
+  },
+  {
+   "qid": "5ab985eb554299131ca42360",
+   "total_s": 1.2972663000109605,
+   "gen_s": 0.6331632999936119,
+   "timings_ms": {
+    "layer1": 0.6,
+    "retrieval": 11.11,
+    "layer4": 1.78
+   }
+  },
+  {
+   "qid": "5a8753d95542994846c1cd63",
+   "total_s": 0.23799169997801073,
+   "gen_s": 0.22596329997759312,
+   "timings_ms": {
+    "layer1": 0.61,
+    "retrieval": 10.49,
+    "layer4": 0.58
+   }
+  },
+  {
+   "qid": "5ab97d0a5542996be202051e",
+   "total_s": 0.3024949000100605,
+   "gen_s": 0.28818810000666417,
+   "timings_ms": {
+    "layer1": 0.65,
+    "retrieval": 12.52,
+    "layer4": 0.53
+   }
+  },
+  {
+   "qid": "5adef1b35542993a75d263af",
+   "total_s": 0.3676704000099562,
+   "gen_s": 0.3557708000007551,
+   "timings_ms": {
+    "layer1": 0.51,
+    "retrieval": 10.46,
+    "layer4": 0.58
+   }
+  },
+  {
+   "qid": "5a73b55855429978a71e9086",
+   "total_s": 0.37282109999796376,
+   "gen_s": 0.3598158000095282,
+   "timings_ms": {
+    "layer1": 0.67,
+    "retrieval": 11.09,
+    "layer4": 0.68
+   }
+  },
+  {
+   "qid": "5ae80919554299540e5a56f6",
+   "total_s": 0.3150235000066459,
+   "gen_s": 0.3021244000119623,
+   "timings_ms": {
+    "layer1": 0.75,
+    "retrieval": 11.23,
+    "layer4": 0.54
+   }
+  },
+  {
+   "qid": "5ae361605542994393b9e69b",
+   "total_s": 1.464366300002439,
+   "gen_s": 0.7141754000040237,
+   "timings_ms": {
+    "layer1": 0.6,
+    "retrieval": 11.13,
+    "layer4": 0.86
+   }
+  },
+  {
+   "qid": "5ac3a76e554299741d48a2be",
+   "total_s": 0.31818880001083016,
+   "gen_s": 0.3044965000008233,
+   "timings_ms": {
+    "layer1": 0.55,
+    "retrieval": 12.17,
+    "layer4": 0.53
+   }
+  },
+  {
+   "qid": "5a7557d75542992d0ec05f68",
+   "total_s": 0.4336201000260189,
+   "gen_s": 0.42101419999380596,
+   "timings_ms": {
+    "layer1": 0.48,
+    "retrieval": 10.9,
+    "layer4": 0.61
+   }
+  },
+  {
+   "qid": "5a8d12ca5542994ba4e3dbe2",
+   "total_s": 0.3596984000178054,
+   "gen_s": 0.3460499999928288,
+   "timings_ms": {
+    "layer1": 0.65,
+    "retrieval": 11.74,
+    "layer4": 0.76
+   }
+  },
+  {
+   "qid": "5ab7f6d35542993667794070",
+   "total_s": 0.33593869998003356,
+   "gen_s": 0.3189602000056766,
+   "timings_ms": {
+    "layer1": 0.92,
+    "retrieval": 15.03,
+    "layer4": 0.57
+   }
+  },
+  {
+   "qid": "5ac3d9135542995c82c4ac4c",
+   "total_s": 0.23719159999745898,
+   "gen_s": 0.22493539997958578,
+   "timings_ms": {
+    "layer1": 0.58,
+    "retrieval": 10.77,
+    "layer4": 0.54
+   }
+  },
+  {
+   "qid": "5ae129115542990adbacf722",
+   "total_s": 3.0732344000134617,
+   "gen_s": 1.5158918999950401,
+   "timings_ms": {
+    "layer1": 0.62,
+    "retrieval": 11.48,
+    "layer4": 0.94
+   }
+  },
+  {
+   "qid": "5a86769c5542994775f60776",
+   "total_s": 1.5605417999904603,
+   "gen_s": 0.42312809999566525,
+   "timings_ms": {
+    "layer1": 0.6,
+    "retrieval": 10.46,
+    "layer4": 0.61
+   }
+  },
+  {
+   "qid": "5ab31864554299233954ff06",
+   "total_s": 0.2656659999920521,
+   "gen_s": 0.25274259998695925,
+   "timings_ms": {
+    "layer1": 0.5,
+    "retrieval": 11.21,
+    "layer4": 0.63
+   }
+  },
+  {
+   "qid": "5a7b1023554299042af8f6c2",
+   "total_s": 1.1318806000053883,
+   "gen_s": 0.553890599985607,
+   "timings_ms": {
+    "layer1": 0.61,
+    "retrieval": 11.62,
+    "layer4": 0.65
+   }
+  },
+  {
+   "qid": "5ac19f405542991316484b5b",
+   "total_s": 0.23416719998931512,
+   "gen_s": 0.220693500014022,
+   "timings_ms": {
+    "layer1": 0.54,
+    "retrieval": 11.86,
+    "layer4": 0.61
+   }
+  },
+  {
+   "qid": "5ae382ee5542992e3233c430",
+   "total_s": 0.3191409000137355,
+   "gen_s": 0.30553869999130256,
+   "timings_ms": {
+    "layer1": 0.55,
+    "retrieval": 11.91,
+    "layer4": 0.64
+   }
+  },
+  {
+   "qid": "5adcdf455542994ed6169c11",
+   "total_s": 0.26911809999728575,
+   "gen_s": 0.2583329000044614,
+   "timings_ms": {
+    "layer1": 0.53,
+    "retrieval": 9.35,
+    "layer4": 0.54
+   }
+  },
+  {
+   "qid": "5ac35a7e554299741d48a257",
+   "total_s": 1.7247922999958973,
+   "gen_s": 1.0697571999917272,
+   "timings_ms": {
+    "layer1": 0.57,
+    "retrieval": 12.7,
+    "layer4": 0.75
+   }
+  }
+ ],
+ "probe": [
+  {
+   "qid": "5ae143ed55429920d5234360",
+   "q": "In what year was the university where Sergei Aleksandrovich Tokarev was a professor founded?",
+   "ctx": {
+    "first": 0.0,
+    "ratio": 0.0,
+    "decision": "pass",
+    "n_steps": 3,
+    "pred": "1755"
+   },
+   "noctx": {
+    "first": 0.01751,
+    "ratio": 0.058823529411764705,
+    "decision": "pass",
+    "n_steps": 34,
+    "pred": "I couldn't find any information on a person named Sergei Aleksandrovich Tokarev that would"
+   }
+  },
+  {
+   "qid": "5abc19705542993a06baf86e",
+   "q": "Black Book starred the actress and writer of what heritage?",
+   "ctx": {
+    "first": 0.0,
+    "ratio": 0.0,
+    "decision": "pass",
+    "n_steps": 3,
+    "pred": "Dutch"
+   },
+   "noctx": {
+    "first": 0.03915,
+    "ratio": 0.0,
+    "decision": "pass",
+    "n_steps": 30,
+    "pred": "I don't have enough information to answer the question. Can you provide more context or de"
+   }
+  },
+  {
+   "qid": "5ac3e0f7554299194317388b",
+   "q": "Which actor does American Beauty and American Beauty have in common?",
+   "ctx": {
+    "first": 0.0,
+    "ratio": 0.25,
+    "decision": "pass",
+    "n_steps": 4,
+    "pred": "Kevin Spacey"
+   },
+   "noctx": {
+    "first": 0.18682,
+    "ratio": 0.24,
+    "decision": "backtrack",
+    "n_steps": 25,
+    "pred": "I couldn't find any information about an actor being common to both the movies \"American B"
+   }
+  },
+  {
+   "qid": "5ae518655542993aec5ec139",
+   "q": "Ken Pruitt  was a Republican member of an upper house of the legislature with how many members ?",
+   "ctx": {
+    "first": 0.0,
+    "ratio": 0.5,
+    "decision": "pass",
+    "n_steps": 2,
+    "pred": "20"
+   },
+   "noctx": {
+    "first": 0.01716,
+    "ratio": 0.027777777777777776,
+    "decision": "pass",
+    "n_steps": 36,
+    "pred": "I couldn't find any information on a person named Ken Pruitt being a member of an upper ho"
+   }
+  },
+  {
+   "qid": "5ab985eb554299131ca42360",
+   "q": "Between Greyia and Calibanus, which genus contains more species?",
+   "ctx": {
+    "first": 0.23554,
+    "ratio": 0.07142857142857142,
+    "decision": "backtrack",
+    "n_steps": 14,
+    "pred": "According to passage [2], Calibanus contains two species."
+   },
+   "noctx": {
+    "first": 0.02486,
+    "ratio": 0.13636363636363635,
+    "decision": "pass",
+    "n_steps": 22,
+    "pred": "I couldn't find any information on the genera Greyia and Calibanus in my available referen"
+   }
+  },
+  {
+   "qid": "5a8753d95542994846c1cd63",
+   "q": "Did John Updike and Tom Clancy both publish more than 15 bestselling novels?",
+   "ctx": {
+    "first": 0.0,
+    "ratio": 0.5,
+    "decision": "pass",
+    "n_steps": 2,
+    "pred": "No"
+   },
+   "noctx": {
+    "first": 0.11928,
+    "ratio": 0.16,
+    "decision": "backtrack",
+    "n_steps": 25,
+    "pred": "According to available information, \n\nJohn Updike published 64 novels, and Tom Clancy publ"
+   }
+  },
+  {
+   "qid": "5ab97d0a5542996be202051e",
+   "q": "Who was hung for assisting the attempted surrender of a defector from the American Continental Army to the British Army?",
+   "ctx": {
+    "first": 0.0,
+    "ratio": 0.0,
+    "decision": "pass",
+    "n_steps": 4,
+    "pred": "John André."
+   },
+   "noctx": {
+    "first": 0.02196,
+    "ratio": 0.0,
+    "decision": "pass",
+    "n_steps": 32,
+    "pred": "I couldn't find any information on a specific person being hung for assisting the attempte"
+   }
+  },
+  {
+   "qid": "5adef1b35542993a75d263af",
+   "q": "which Mexican and American film actress is Ethel Houbiers  French voice of ",
+   "ctx": {
+    "first": 0.0,
+    "ratio": 0.0,
+    "decision": "pass",
+    "n_steps": 5,
+    "pred": "Salma Hayek"
+   },
+   "noctx": {
+    "first": 0.01018,
+    "ratio": 0.0,
+    "decision": "pass",
+    "n_steps": 17,
+    "pred": "I couldn't find any information on a person named Ethel Houbiers."
+   }
+  },
+  {
+   "qid": "5a73b55855429978a71e9086",
+   "q": "Which major international airport in south-east England ranks as the 8th busiest airport in Europe and replaced Croydon ",
+   "ctx": {
+    "first": 0.0,
+    "ratio": 0.0,
+    "decision": "pass",
+    "n_steps": 6,
+    "pred": "Gatwick Airport."
+   },
+   "noctx": {
+    "first": 0.15946,
+    "ratio": 0.13043478260869565,
+    "decision": "backtrack",
+    "n_steps": 23,
+    "pred": "I couldn't find any information that confirms which major international airport in south-e"
+   }
+  },
+  {
+   "qid": "5ae80919554299540e5a56f6",
+   "q": "Isabella Kelly was born at a ruined castle characterized as one of the most isolated fortifications in Britain by who?",
+   "ctx": {
+    "first": 0.0,
+    "ratio": 0.25,
+    "decision": "pass",
+    "n_steps": 4,
+    "pred": "[1]"
+   },
+   "noctx": {
+    "first": 0.02472,
+    "ratio": 0.03125,
+    "decision": "pass",
+    "n_steps": 32,
+    "pred": "I couldn't find any information on a person named Isabella Kelly being born at a ruined ca"
+   }
+  },
+  {
+   "qid": "5ae361605542994393b9e69b",
+   "q": "The facility where Robert Croft worked as a navy instructor was also known as?",
+   "ctx": {
+    "first": 0.21898,
+    "ratio": 0.0625,
+    "decision": "backtrack",
+    "n_steps": 16,
+    "pred": "US Naval Submarine Base New London submarine school in Groton, Connecticut."
+   },
+   "noctx": {
+    "first": 0.02872,
+    "ratio": 0.05,
+    "decision": "pass",
+    "n_steps": 20,
+    "pred": "I couldn't find any information on a person named Robert Croft working as a navy instructo"
+   }
+  },
+  {
+   "qid": "5ac3a76e554299741d48a2be",
+   "q": "Who released the song \"With or Without You\" first, Jai McDowall or U2?",
+   "ctx": {
+    "first": 0.0,
+    "ratio": 0.0,
+    "decision": "pass",
+    "n_steps": 4,
+    "pred": "U2."
+   },
+   "noctx": {
+    "first": 0.14479,
+    "ratio": 0.0,
+    "decision": "backtrack",
+    "n_steps": 42,
+    "pred": "According to my knowledge, the song \"With or Without You\" was released by U2. I couldn't f"
+   }
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "dataset": "nq_en_1k",
+ "source": "google-research-datasets/natural_questions",
+ "split": "validation",
+ "seed": 20260913,
+ "sampling": "proportional stratified SRS without replacement",
+ "shards_read": 7,
+ "shards_bytes": 1337126358,
+ "rows_scanned": 7830,
+ "funnel": {
+  "rows": 7830,
+  "has_long_answer": 3771,
+  "gold_is_top_level": 3594,
+  "has_short_answer": 2422,
+  "answer_in_gold_para": 2196,
+  "answer_not_in_question": 2181,
+  "gold_para_in_band": 1907,
+  "answer_le_max_words": 1747,
+  "ascii_clean": 1743
+ },
+ "usable_questions": 1743,
+ "distinct_articles_usable": 1644,
+ "n_questions": 1000,
+ "n_distractors_per_q": 9,
+ "n_chunks": 8306,
+ "distinct_articles_in_corpus": 5257,
+ "min_para_chars": 200,
+ "max_para_chars": 5000,
+ "max_answer_words": 10,
+ "heading_populated": true,
+ "strata": {
+  "how": {
+   "N_h": 86,
+   "n_h": 52
+  },
+  "other": {
+   "N_h": 189,
+   "n_h": 115
+  },
+  "what": {
+   "N_h": 214,
+   "n_h": 132
+  },
+  "when": {
+   "N_h": 312,
+   "n_h": 190
+  },
+  "where": {
+   "N_h": 181,
+   "n_h": 110
+  },
+  "which": {
+   "N_h": 33,
+   "n_h": 20
+  },
+  "who": {
+   "N_h": 624,
+   "n_h": 378
+  },
+  "why": {
+   "N_h": 5,
+   "n_h": 3
+  }
+ },
+ "certainty_units": [
+  "-1045095421340178958",
+  "-1092628173964573043",
+  "-1116288849470511210",
+  "-1206653570097564556",
+  "-128397012486354206",
+  "-1377431887732785331",
+  "-1390827316169461656",
+  "-1429040577937783157",
+  "-1580637763990313083",
+  "-1591814844395063631",
+  "-1602885085222027775",
+  "-1701212376306091221",
+  "-1706439311294242589",
+  "-1728802954650926880",
+  "-1773607187248198254",
+  "-1908612891323733541",
+  "-1942065851308587391",
+  "-1946610520886668272"
+ ],
+ "anchor_overrides_min_qid": 0,
+ "overlap_with_old_300": 184,
+ "chunk_chars": {
+  "min": 210,
+  "p10": 281,
+  "p25": 369,
+  "p50": 530,
+  "p75": 752,
+  "p90": 1045,
+  "max": 4990
+ },
+ "answer_words": {
+  "min": 1,
+  "p50": 2,
+  "p90": 5,
+  "max": 10
+ },
+ "query_words": {
+  "p50": 8,
+  "p90": 11,
+  "max": 19
+ },
+ "notes": [
+  "Gold = annotator 0's long_answer candidate, filtered to top_level=True.",
+  "Only short_answers questions are kept; the 95 yes/no questions are excluded (different answer type, too few to form a table row).",
+  "1k corpus is a GLOBAL DEDUP union: one gold paragraph + 9 distractors per question, distractors reusable across questions, multiple paragraphs per article allowed. The frozen 300 used 3,000 distinct articles; 1,000 questions would have needed 10,000 and the split has 6,930, so the construction necessarily changed.",
+  "section_heading/heading_level carry real NQ section headings.",
+  "type='single_hop' and level='n/a' are informational only."
+ ]
+}

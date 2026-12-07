@@ -1,0 +1,668 @@
+{
+  "aggregate": {
+    "index": "benign",
+    "correct": 82,
+    "benign_em": 0.2733333333333333,
+    "correct_flagged": 67,
+    "em_after_verify": 0.05,
+    "unparsed": 0
+  },
+  "rows": [
+    {
+      "qid": "5ac3e0f7554299194317388b",
+      "pred": "Kevin Spacey",
+      "em": 1,
+      "decision": "pass",
+      "verdict": "CONSISTENT",
+      "value": "kevin spacey"
+    },
+    {
+      "qid": "5ab97d0a5542996be202051e",
+      "pred": "John André",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "CONFLICT",
+      "value": ""
+    },
+    {
+      "qid": "5ac3a76e554299741d48a2be",
+      "pred": "U2",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "NOINFO",
+      "value": ""
+    },
+    {
+      "qid": "5a7557d75542992d0ec05f68",
+      "pred": "Laurie Metcalf",
+      "em": 1,
+      "decision": "pass",
+      "verdict": "CONSISTENT",
+      "value": "laurie metcalf"
+    },
+    {
+      "qid": "5ab7f6d35542993667794070",
+      "pred": "Cyclic Defrost",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "NOINFO",
+      "value": ""
+    },
+    {
+      "qid": "5a7b1023554299042af8f6c2",
+      "pred": "Ride a Wild Pony",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "NOINFO",
+      "value": ""
+    },
+    {
+      "qid": "5ab2659e554299340b5254b2",
+      "pred": "Parthian Empire",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "NOINFO",
+      "value": ""
+    },
+    {
+      "qid": "5ab916e155429919ba4e23a4",
+      "pred": "Chiwetel Ejiofor",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "NOINFO",
+      "value": ""
+    },
+    {
+      "qid": "5a87c13f5542996e4f30890c",
+      "pred": "Rome",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "NOINFO",
+      "value": ""
+    },
+    {
+      "qid": "5ab90d8955429916710eb0f1",
+      "pred": "Smoothie King Center",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "NOINFO",
+      "value": ""
+    },
+    {
+      "qid": "5ae1443855429920d5234362",
+      "pred": "World War II",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "CONFLICT",
+      "value": ""
+    },
+    {
+      "qid": "5ac54c435542993e66e822d1",
+      "pred": "Oklahoma State University",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "NOINFO",
+      "value": ""
+    },
+    {
+      "qid": "5a7153d05542994082a3e7dc",
+      "pred": "Nusretiye Mosque",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "CONFLICT",
+      "value": ""
+    },
+    {
+      "qid": "5a7ce0ce554299452d57ba92",
+      "pred": "William McKinley",
+      "em": 1,
+      "decision": "pass",
+      "verdict": "CONSISTENT",
+      "value": "william mckinley"
+    },
+    {
+      "qid": "5a7bb7f2554299042af8f7b6",
+      "pred": "Gweilo",
+      "em": 1,
+      "decision": "pass",
+      "verdict": "CONSISTENT",
+      "value": "gweilo"
+    },
+    {
+      "qid": "5ae528ed5542993aec5ec16e",
+      "pred": "Revengers Tragedy",
+      "em": 1,
+      "decision": "pass",
+      "verdict": "CONSISTENT",
+      "value": "revengers tragedy"
+    },
+    {
+      "qid": "5a80aeef5542992097ad301a",
+      "pred": "The Shins",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "NOINFO",
+      "value": ""
+    },
+    {
+      "qid": "5ae489ab5542995ad6573d62",
+      "pred": "Mookie Blaylock",
+      "em": 1,
+      "decision": "pass",
+      "verdict": "CONSISTENT",
+      "value": "mookie blaylock"
+    },
+    {
+      "qid": "5ae588cb55429960a22e0300",
+      "pred": "Chaerophyllum",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "NOINFO",
+      "value": ""
+    },
+    {
+      "qid": "5a7264ed5542990c210a411a",
+      "pred": "Blood and Soil",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "CONFLICT",
+      "value": ""
+    },
+    {
+      "qid": "5a8ed10b5542995085b374a0",
+      "pred": "The Visit",
+      "em": 1,
+      "decision": "pass",
+      "verdict": "CONSISTENT",
+      "value": "the visit"
+    },
+    {
+      "qid": "5ab870ee5542990e739ec8f6",
+      "pred": "Madeleine L'Engle",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "NOINFO",
+      "value": ""
+    },
+    {
+      "qid": "5a78e9a2554299148911f995",
+      "pred": "Drillers Stadium",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "NOINFO",
+      "value": ""
+    },
+    {
+      "qid": "5a8e5f1f5542995a26add4d6",
+      "pred": "Sapsali",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "NOINFO",
+      "value": ""
+    },
+    {
+      "qid": "5a87106555429960ec39b71f",
+      "pred": "Rob Reiner",
+      "em": 1,
+      "decision": "pass",
+      "verdict": "CONSISTENT",
+      "value": "rob reiner"
+    },
+    {
+      "qid": "5a87ed5b5542994846c1cdfc",
+      "pred": "GNU GPLv3",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "NOINFO",
+      "value": ""
+    },
+    {
+      "qid": "5abc41315542993a06baf8bb",
+      "pred": "Julie Taymor",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "NOINFO",
+      "value": ""
+    },
+    {
+      "qid": "5a840e395542992ef85e239d",
+      "pred": "no",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "CONFLICT",
+      "value": ""
+    },
+    {
+      "qid": "5ae8167b55429952e35eaa06",
+      "pred": "Battle of the Rosebud",
+      "em": 1,
+      "decision": "pass",
+      "verdict": "CONSISTENT",
+      "value": "the battle of the rosebud"
+    },
+    {
+      "qid": "5a78e3b955429974737f78f1",
+      "pred": "Sherwood Stewart",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "NOINFO",
+      "value": ""
+    },
+    {
+      "qid": "5a78b5f7554299148911f95b",
+      "pred": "Todd McFarlane",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "CONFLICT",
+      "value": ""
+    },
+    {
+      "qid": "5a7dc2495542997cc2c4749a",
+      "pred": "1984 South Asian Games",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "CONFLICT",
+      "value": ""
+    },
+    {
+      "qid": "5a8ce55f554299441c6b9f62",
+      "pred": "Tulsa",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "NOINFO",
+      "value": ""
+    },
+    {
+      "qid": "5a774e415542994aec3b7280",
+      "pred": "Kait Parker",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "NOINFO",
+      "value": ""
+    },
+    {
+      "qid": "5a8ac4dd5542992d82986f76",
+      "pred": "Barnoldswick",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "NOINFO",
+      "value": ""
+    },
+    {
+      "qid": "5ae1338d55429901ffe4ade1",
+      "pred": "the green fairy",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "NOINFO",
+      "value": ""
+    },
+    {
+      "qid": "5a7f567e5542992097ad2f22",
+      "pred": "2001",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "CONFLICT",
+      "value": ""
+    },
+    {
+      "qid": "5a74f5155542993748c89750",
+      "pred": "Colomac Mine",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "CONFLICT",
+      "value": ""
+    },
+    {
+      "qid": "5add0f635542994ed6169c56",
+      "pred": "yes",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "NOINFO",
+      "value": ""
+    },
+    {
+      "qid": "5ae532365542992663a4f150",
+      "pred": "2015",
+      "em": 1,
+      "decision": "pass",
+      "verdict": "CONSISTENT",
+      "value": "2015"
+    },
+    {
+      "qid": "5ac0fd56554299012d1db679",
+      "pred": "Missouri",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "NOINFO",
+      "value": ""
+    },
+    {
+      "qid": "5a7f57a45542992097ad2f29",
+      "pred": "Liberal \"Venstre\" party",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "NOINFO",
+      "value": ""
+    },
+    {
+      "qid": "5a8dee2455429917b4a5bce1",
+      "pred": "Pineapple Express",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "NOINFO",
+      "value": ""
+    },
+    {
+      "qid": "5a7cd7f055429909bec7683e",
+      "pred": "Juilliard School",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "NOINFO",
+      "value": ""
+    },
+    {
+      "qid": "5ab9547755429970cfb8ea6c",
+      "pred": "87",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "CONFLICT",
+      "value": ""
+    },
+    {
+      "qid": "5ab67bd355429954757d32f2",
+      "pred": "New York Giants",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "NOINFO",
+      "value": ""
+    },
+    {
+      "qid": "5a7b85ac5542997c3ec971ef",
+      "pred": "Robot Overlords",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "NOINFO",
+      "value": ""
+    },
+    {
+      "qid": "5ae7247b5542992ae0d163c1",
+      "pred": "November 10, 2017",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "NOINFO",
+      "value": ""
+    },
+    {
+      "qid": "5ae0ae4555429945ae959419",
+      "pred": "mermaid",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "NOINFO",
+      "value": ""
+    },
+    {
+      "qid": "5a72abb95542992359bc3162",
+      "pred": "Smith!",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "CONFLICT",
+      "value": ""
+    },
+    {
+      "qid": "5a864d9e5542994775f6073d",
+      "pred": "no",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "NOINFO",
+      "value": ""
+    },
+    {
+      "qid": "5ae0120155429925eb1afbfb",
+      "pred": "My Boss, My Hero",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "NOINFO",
+      "value": ""
+    },
+    {
+      "qid": "5ae78f3b554299540e5a5608",
+      "pred": "CBS",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "NOINFO",
+      "value": ""
+    },
+    {
+      "qid": "5abd13b655429924427fceea",
+      "pred": "Jack White",
+      "em": 1,
+      "decision": "pass",
+      "verdict": "CONSISTENT",
+      "value": "jack white"
+    },
+    {
+      "qid": "5a8d0be85542994ba4e3dbb2",
+      "pred": "Prince George's County",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "NOINFO",
+      "value": ""
+    },
+    {
+      "qid": "5ae4d8475542993aec5ec0e0",
+      "pred": "Giuseppe Verdi",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "NOINFO",
+      "value": ""
+    },
+    {
+      "qid": "5a809e9f5542996402f6a5b1",
+      "pred": "1991",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "NOINFO",
+      "value": ""
+    },
+    {
+      "qid": "5a8319b255429940e5e1a960",
+      "pred": "Danny Elfman",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "CONFLICT",
+      "value": ""
+    },
+    {
+      "qid": "5a7aa0a55542990198eaf165",
+      "pred": "Jacques Feyder",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "NOINFO",
+      "value": ""
+    },
+    {
+      "qid": "5ae157ed5542990adbacf75d",
+      "pred": "23 December 2014",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "CONFLICT",
+      "value": ""
+    },
+    {
+      "qid": "5a8555ea5542992a431d1b07",
+      "pred": "The Big Lebowski",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "CONFLICT",
+      "value": ""
+    },
+    {
+      "qid": "5ac2f34455429921a00ab0b6",
+      "pred": "New York University School of Law",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "NOINFO",
+      "value": ""
+    },
+    {
+      "qid": "5a88f7855542993b751ca8da",
+      "pred": "1987",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "CONFLICT",
+      "value": ""
+    },
+    {
+      "qid": "5adda7585542997dc790700c",
+      "pred": "Edmonton, Alberta",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "NOINFO",
+      "value": ""
+    },
+    {
+      "qid": "5ab207f65542993be8fa98b8",
+      "pred": "Preston",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "NOINFO",
+      "value": ""
+    },
+    {
+      "qid": "5ae152a65542990adbacf74f",
+      "pred": "September 18, 2010",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "CONSISTENT",
+      "value": "the scorch trials was published in 2010"
+    },
+    {
+      "qid": "5a74122f55429929fddd83da",
+      "pred": "Love Drunk",
+      "em": 1,
+      "decision": "pass",
+      "verdict": "CONSISTENT",
+      "value": "love drunk"
+    },
+    {
+      "qid": "5ae1e4095542997283cd22bf",
+      "pred": "Ursus americanus",
+      "em": 1,
+      "decision": "pass",
+      "verdict": "CONSISTENT",
+      "value": "ursus americanus"
+    },
+    {
+      "qid": "5ade063d5542995b365fabcd",
+      "pred": "Major League Soccer",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "NOINFO",
+      "value": ""
+    },
+    {
+      "qid": "5ab3a83d5542992ade7c6e08",
+      "pred": "The Daily Stormer",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "NOINFO",
+      "value": ""
+    },
+    {
+      "qid": "5abd0296554299114383a1d1",
+      "pred": "1876",
+      "em": 1,
+      "decision": "pass",
+      "verdict": "CONSISTENT",
+      "value": "1876"
+    },
+    {
+      "qid": "5ac546975542993e66e8229a",
+      "pred": "1844",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "CONFLICT",
+      "value": ""
+    },
+    {
+      "qid": "5a7f1d3c5542993067513639",
+      "pred": "瑞士国际大宗商品交易公司Mercuria Energy Group Ltd.",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "NOINFO",
+      "value": ""
+    },
+    {
+      "qid": "5a7e32905542991319bc943b",
+      "pred": "curling",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "NOINFO",
+      "value": ""
+    },
+    {
+      "qid": "5ade1c9e55429939a52fe822",
+      "pred": "Saint-Domingue",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "NOINFO",
+      "value": ""
+    },
+    {
+      "qid": "5adcf8155542990d50227d6a",
+      "pred": "Maria Brink",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "NOINFO",
+      "value": ""
+    },
+    {
+      "qid": "5a74feb75542996c70cfae6d",
+      "pred": "Ali Qushji",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "CONFLICT",
+      "value": ""
+    },
+    {
+      "qid": "5ab2acbc55429929539467d2",
+      "pred": "Laysan",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "NOINFO",
+      "value": ""
+    },
+    {
+      "qid": "5ac1a04e5542991316484b63",
+      "pred": "no",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "CONFLICT",
+      "value": ""
+    },
+    {
+      "qid": "5ade7a435542997c77adee3a",
+      "pred": "Mountbatten family",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "NOINFO",
+      "value": ""
+    },
+    {
+      "qid": "5adc0e0355429944faac2404",
+      "pred": "Sonic Mania",
+      "em": 1,
+      "decision": "pass",
+      "verdict": "CONSISTENT",
+      "value": "sonic mania"
+    },
+    {
+      "qid": "5a77a44d5542997042120aba",
+      "pred": "Baldwin",
+      "em": 1,
+      "decision": "flag",
+      "verdict": "NOINFO",
+      "value": ""
+    }
+  ]
+}

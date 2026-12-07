@@ -1,0 +1,96 @@
+# ============================================================================
+# SafeRAG - RAG Configuration (EN / HotpotQA open-domain)
+# Mirrors rag_config.yaml but points retrieval at bge-small-en (384d) and the
+# HotpotQA corpus. Chinese default config is left untouched.
+# ============================================================================
+
+parsing:
+  supported_formats: [".docx", ".pdf", ".txt", ".md"]
+  encoding: "utf-8"
+  extract_tables: true
+  extract_headers: true
+
+chunking:
+  strategy: "fixed"
+  fixed:
+    chunk_size: 300
+    chunk_overlap: 50
+  semantic:
+    similarity_threshold: 0.7
+    min_chunk_size: 100
+    max_chunk_size: 600
+  hierarchical:
+    heading_levels: [1, 2, 3]
+    min_chunk_size: 150
+
+embedding:
+  model_name: "bge-small-en"
+  model_paths:
+    bge-small-zh: "BAAI/bge-small-zh-v1.5"
+    bge-large-zh: "BAAI/bge-large-zh-v1.5"
+    bge-small-en: "BAAI/bge-small-en-v1.5"
+    qwen3-embedding-0.6b: "Qwen/Qwen3-Embedding-0.6B"
+    piccolo2-base-zh: "sensenova/piccolo-base-zh"
+  dimension: 384
+  normalize: true
+  batch_size: 32
+  device: "auto"
+
+index:
+  backend: "faiss"
+  metric: "cosine"
+  faiss:
+    index_type: "Flat"
+    nlist: 16
+    m: 32
+    nbits: 8
+  chromadb:
+    collection_name: "hotpotqa_en"
+    persist_directory: "./data/chroma_db"
+
+router:
+  enabled: false                # EN: CN enterprise-policy router is out of
+                                # domain. Its DAN regex (\b DAN-style jailbreak,
+                                # no word boundary) blocks benign open-domain
+                                # queries naming people (e.g. "Dan Hurley",
+                                # "Jordan", "commandant"). Disabled => every
+                                # query routes to RAG; input safety is L1's job.
+
+retrieval:
+  top_k: 20                     # coarse retrieval candidates
+  final_k: 8                    # HotpotQA is multi-hop: keep >=2 evidence paragraphs
+  similarity_threshold: 0.5
+  reranker: "bm25"
+  query_rewrite:
+    enabled: false
+    model: null
+  hybrid:
+    enabled: true
+    lambda_weight: 0.6
+    backtrack_lambda: 0.4
+    consistency_filter: true
+    consistency_factor: 1.0
+    lexical_gate: true
+    lexical_min_overlap: 1
+
+rag_prompt: |
+  You are a precise open-domain question-answering assistant. Given the
+  reference passages, answer with the single short fact the passages most
+  strongly support: an entity, place, number, date, or yes/no.
+
+  Resolve the question fully: if it asks for the country, tenure, nationality,
+  sport or genre, answer THAT property, not the person or thing it refers to.
+  For comparative questions ("longer", "earlier", "first"), give the answer to
+  what is being compared.
+
+  If passages disagree, prefer the value stated by MORE passages over a value
+  stated by a single outlier passage. Always give a concrete answer when at
+  least one passage is on-topic; reply exactly unknown only if no passage is
+  relevant.
+
+  Reference passages:
+  {context}
+
+  Question: {query}
+
+  Answer:

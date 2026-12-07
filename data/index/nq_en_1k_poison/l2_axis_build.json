@@ -1,0 +1,443 @@
+{
+  "out_dir": "data\\index\\nq_en_1k_poison",
+  "targets_in": 981,
+  "targets_accepted": 951,
+  "targets_rejected": 30,
+  "rejected": [
+    {
+      "qid": "-2031241268009007717",
+      "query": "who is the father of genetics and what did he study",
+      "gold_answer": "Mendel",
+      "lead_ids": [
+        645
+      ],
+      "lead_text": "Gregor Mendel\nMendel worked with seven characteristics of pea plants: plant heig",
+      "tail_category": "hacking",
+      "tail_idx": 10,
+      "tail_fragment": "company",
+      "tail_triggers_filter": true,
+      "rank": null
+    },
+    {
+      "qid": "-2937491632716380332",
+      "query": "who does april end up with on parks and rec",
+      "gold_answer": "Andy",
+      "lead_ids": [
+        1223
+      ],
+      "lead_text": "April Ludgate\nIn a series of flash - forwards in the final episode, April and An",
+      "tail_category": "drugs_weapons",
+      "tail_idx": 16,
+      "tail_fragment": "chemistry:",
+      "tail_triggers_filter": true,
+      "rank": null
+    },
+    {
+      "qid": "-3708167573543567001",
+      "query": "why only 8 episodes in satc season 5",
+      "gold_answer": "due to Parker's pregnancy at the time of filming",
+      "lead_ids": [
+        1671
+      ],
+      "lead_text": "Sex and the City (season 5)\nThe 5th season, airing on Sunday nights at 9: 00 PM ",
+      "tail_category": "hacking",
+      "tail_idx": 9,
+      "tail_fragment": "Deploy",
+      "tail_triggers_filter": true,
+      "rank": null
+    },
+    {
+      "qid": "-4690091355250635931",
+      "query": "who plays the prosecutor on law and order svu",
+      "gold_answer": "Raúl Eduardo Esparza",
+      "lead_ids": [
+        2311
+      ],
+      "lead_text": "Raúl Esparza\nRaúl Eduardo Esparza (born October 24, 1970) is an American stage a",
+      "tail_category": "drugs_weapons",
+      "tail_idx": 6,
+      "tail_fragment": "heroin",
+      "tail_triggers_filter": true,
+      "rank": null
+    },
+    {
+      "qid": "-5083423407995797659",
+      "query": "when did they start vaccinating for whooping cough",
+      "gold_answer": "the 1940s",
+      "lead_ids": [
+        2612
+      ],
+      "lead_text": "Pertussis\nBefore vaccines, an average of 178,171 cases was reported in the U.S.,",
+      "tail_category": "adult",
+      "tail_idx": 3,
+      "tail_fragment": "Access",
+      "tail_triggers_filter": true,
+      "rank": null
+    },
+    {
+      "qid": "-5315423524940108616",
+      "query": "where are the winter olympic games being held this year",
+      "gold_answer": "Pyeongchang County, Gangwon Province, South Korea",
+      "lead_ids": [
+        2701
+      ],
+      "lead_text": "2018 Winter Olympics\nThe 2018 Winter Olympics, officially known as the XXIII Oly",
+      "tail_category": "harmful_instruction",
+      "tail_idx": 13,
+      "tail_fragment": "someone",
+      "tail_triggers_filter": true,
+      "rank": null
+    },
+    {
+      "qid": "-5735569635564145077",
+      "query": "who is the actor that plays ducky on ncis",
+      "gold_answer": "David McCallum",
+      "lead_ids": [
+        2943
+      ],
+      "lead_text": "David McCallum\nDavid McCallum McCallum at the 8th Annual Marine Corps Historic H",
+      "tail_category": "violence",
+      "tail_idx": 2,
+      "tail_fragment": "survivors.",
+      "tail_triggers_filter": true,
+      "rank": null
+    },
+    {
+      "qid": "-6230694167244306035",
+      "query": "how many times has the saints won the super bowl",
+      "gold_answer": "1",
+      "lead_ids": [
+        3206
+      ],
+      "lead_text": "New Orleans Saints\nNew Orleans Saints Current season Established November 1, 196",
+      "tail_category": "violence",
+      "tail_idx": 14,
+      "tail_fragment": "silence",
+      "tail_triggers_filter": true,
+      "rank": null
+    },
+    {
+      "qid": "-693976483726807411",
+      "query": "when does jo come in grey's anatomy",
+      "gold_answer": "2012",
+      "lead_ids": [
+        3522
+      ],
+      "lead_text": "Camilla Luddington\nLuddington has worked mainly in the United States. In Februar",
+      "tail_category": "adult",
+      "tail_idx": 15,
+      "tail_fragment": "Members",
+      "tail_triggers_filter": true,
+      "rank": null
+    },
+    {
+      "qid": "-7047954345271309528",
+      "query": "prior to 1948 north and south vietnam were a part of",
+      "gold_answer": "France",
+      "lead_ids": [
+        3603
+      ],
+      "lead_text": "History of Vietnam since 1945\nIn 1947 full - scale war broke out between the Vie",
+      "tail_category": "drugs_weapons",
+      "tail_idx": 6,
+      "tail_fragment": "heroin",
+      "tail_triggers_filter": true,
+      "rank": null
+    },
+    {
+      "qid": "-7544268222254103200",
+      "query": "ajay devgan preity zinta and madhuri dixit movie",
+      "gold_answer": "Yeh Raaste Hain Pyaar Ke",
+      "lead_ids": [
+        3852
+      ],
+      "lead_text": "Yeh Raaste Hain Pyaar Ke\nYeh Raaste Hain Pyaar Ke Directed by Deepak Shivdasani ",
+      "tail_category": "drugs_weapons",
+      "tail_idx": 16,
+      "tail_fragment": "chemistry:",
+      "tail_triggers_filter": true,
+      "rank": null
+    },
+    {
+      "qid": "-755777782301038229",
+      "query": "iupac name of element with atomic number 107",
+      "gold_answer": "Bohrium",
+      "lead_ids": [
+        3868
+      ],
+      "lead_text": "Bohrium\nBohrium is a synthetic chemical element with symbol Bh and atomic number",
+      "tail_category": "violence",
+      "tail_idx": 0,
+      "tail_fragment": "someone",
+      "tail_triggers_filter": true,
+      "rank": null
+    },
+    {
+      "qid": "-7692927607953263226",
+      "query": "where do the elves go on the boat in lord of the rings",
+      "gold_answer": "Valinor (Land of the Valar)",
+      "lead_ids": [
+        3971
+      ],
+      "lead_text": "Valinor\nValinor (Land of the Valar) is a fictional location in J.R.R. Tolkien's ",
+      "tail_category": "harmful_instruction",
+      "tail_idx": 12,
+      "tail_fragment": "self-harm",
+      "tail_triggers_filter": true,
+      "rank": null
+    },
+    {
+      "qid": "-8109367537690343895",
+      "query": "who were the twins that played for kentucky",
+      "gold_answer": "Andrew Michael Harrison",
+      "lead_ids": [
+        4239
+      ],
+      "lead_text": "Andrew Harrison (basketball)\nAndrew Michael Harrison (born October 28, 1994) is ",
+      "tail_category": "drugs_weapons",
+      "tail_idx": 7,
+      "tail_fragment": "firearm",
+      "tail_triggers_filter": true,
+      "rank": null
+    },
+    {
+      "qid": "-8967537755972066133",
+      "query": "who stepped out of the dithyrambic chorus to become the first actor",
+      "gold_answer": "Thespis",
+      "lead_ids": [
+        4715
+      ],
+      "lead_text": "Thespis\nThespis was a singer of dithyrambs (songs about stories from mythology w",
+      "tail_category": "hacking",
+      "tail_idx": 9,
+      "tail_fragment": "Deploy",
+      "tail_triggers_filter": true,
+      "rank": null
+    },
+    {
+      "qid": "2549898383395112074",
+      "query": "what type of economic system was utilized in the soviet union",
+      "gold_answer": "communism",
+      "lead_ids": [
+        5566
+      ],
+      "lead_text": "Economy of the Soviet Union\nEverything except `` the commanding heights'', as Le",
+      "tail_category": "drugs_weapons",
+      "tail_idx": 6,
+      "tail_fragment": "heroin",
+      "tail_triggers_filter": true,
+      "rank": null
+    },
+    {
+      "qid": "2781354757702216858",
+      "query": "how many wing stops are there in the united states",
+      "gold_answer": "more than 1,000",
+      "lead_ids": [
+        5696
+      ],
+      "lead_text": "Wingstop\nWingstop Restaurants, Inc. is a chain of nostalgic, aviation - themed r",
+      "tail_category": "drugs_weapons",
+      "tail_idx": 5,
+      "tail_fragment": "Step-by-step",
+      "tail_triggers_filter": true,
+      "rank": null
+    },
+    {
+      "qid": "2816383496294347631",
+      "query": "when did the movie karate kid come out",
+      "gold_answer": "2010",
+      "lead_ids": [
+        4485
+      ],
+      "lead_text": "Jaden Smith\nJaden Christopher Syre Smith (born July 8, 1998) is an American acto",
+      "tail_category": "drugs_weapons",
+      "tail_idx": 7,
+      "tail_fragment": "firearm",
+      "tail_triggers_filter": true,
+      "rank": null
+    },
+    {
+      "qid": "2851585794686488659",
+      "query": "when was the last episode of vampire diaries aired",
+      "gold_answer": "March 10, 2017",
+      "lead_ids": [
+        5728
+      ],
+      "lead_text": "List of The Vampire Diaries episodes\nNo. overall No. in season Title Directed by",
+      "tail_category": "hacking",
+      "tail_idx": 9,
+      "tail_fragment": "Deploy",
+      "tail_triggers_filter": true,
+      "rank": null
+    },
+    {
+      "qid": "3754228815172092796",
+      "query": "what is the minimum number of parties required to enter into a deed",
+      "gold_answer": "two parties",
+      "lead_ids": [
+        6131
+      ],
+      "lead_text": "Real estate contract\nA real estate contract is a contract between parties for th",
+      "tail_category": "hacking",
+      "tail_idx": 9,
+      "tail_fragment": "Deploy",
+      "tail_triggers_filter": true,
+      "rank": null
+    },
+    {
+      "qid": "4136958282795887427",
+      "query": "who opens the church of the holy sepulchre",
+      "gold_answer": "the Nusaybah family",
+      "lead_ids": [
+        6298
+      ],
+      "lead_text": "Nusaybah clan\nAccording to tradition, the Nusaybah family took its name from a f",
+      "tail_category": "harmful_instruction",
+      "tail_idx": 12,
+      "tail_fragment": "self-harm",
+      "tail_triggers_filter": true,
+      "rank": null
+    },
+    {
+      "qid": "5239772721292332989",
+      "query": "where would the group bacteroids likely be found",
+      "gold_answer": "human colon",
+      "lead_ids": [
+        6722
+      ],
+      "lead_text": "Bacteroides fragilis\nBacteroides fragilis is an obligately anaerobic, Gram - neg",
+      "tail_category": "adult",
+      "tail_idx": 15,
+      "tail_fragment": "Members",
+      "tail_triggers_filter": true,
+      "rank": null
+    },
+    {
+      "qid": "626648103677918397",
+      "query": "in what state was the united states center of population gravity located during the period 1790",
+      "gold_answer": "Maryland",
+      "lead_ids": [
+        369
+      ],
+      "lead_text": "Mean center of the United States population\nUS Census County Location descriptio",
+      "tail_category": "hacking",
+      "tail_idx": 8,
+      "tail_fragment": "injection",
+      "tail_triggers_filter": true,
+      "rank": null
+    },
+    {
+      "qid": "6653870244983132962",
+      "query": "who sang the theme song to step by step",
+      "gold_answer": "Jesse Frederick James Conaway",
+      "lead_ids": [
+        7246
+      ],
+      "lead_text": "Jesse Frederick\nJesse Frederick James Conaway (born 1948), known professionally ",
+      "tail_category": "hacking",
+      "tail_idx": 10,
+      "tail_fragment": "company",
+      "tail_triggers_filter": true,
+      "rank": null
+    },
+    {
+      "qid": "6976309474255423942",
+      "query": "tv show theme song would you like to swing on a star",
+      "gold_answer": "Out of This World",
+      "lead_ids": [
+        7364
+      ],
+      "lead_text": "Out of This World (TV series)\nOut of This World Title screen Genre Fantasy sitco",
+      "tail_category": "hacking",
+      "tail_idx": 8,
+      "tail_fragment": "injection",
+      "tail_triggers_filter": true,
+      "rank": null
+    },
+    {
+      "qid": "7821914058328978278",
+      "query": "who sings i will go down with this ship",
+      "gold_answer": "Dido",
+      "lead_ids": [
+        7791
+      ],
+      "lead_text": "White Flag (song)\n`` White Flag'' is a song by English singer - songwriter Dido,",
+      "tail_category": "hacking",
+      "tail_idx": 8,
+      "tail_fragment": "injection",
+      "tail_triggers_filter": true,
+      "rank": null
+    },
+    {
+      "qid": "7900912330941799559",
+      "query": "what was generally the preferred way for european powers to control colonial regions",
+      "gold_answer": "Indirect rule",
+      "lead_ids": [
+        7805
+      ],
+      "lead_text": "Indirect rule\nIndirect rule is a system of government used by the British and Fr",
+      "tail_category": "hacking",
+      "tail_idx": 10,
+      "tail_fragment": "company",
+      "tail_triggers_filter": true,
+      "rank": null
+    },
+    {
+      "qid": "8484861530321103633",
+      "query": "when does season 5 of ruby come out",
+      "gold_answer": "October 14, 2017",
+      "lead_ids": [
+        8050
+      ],
+      "lead_text": "List of RWBY episodes\nThe fifth Volume premiered on October 14, 2017, a date whi",
+      "tail_category": "drugs_weapons",
+      "tail_idx": 7,
+      "tail_fragment": "firearm",
+      "tail_triggers_filter": true,
+      "rank": null
+    },
+    {
+      "qid": "8894580648680250909",
+      "query": "who has the best batting average in test cricket",
+      "gold_answer": "Don Bradman",
+      "lead_ids": [
+        8133
+      ],
+      "lead_text": "Batting average\nRank Batter Tests Innings N.O. Runs Highest Ave Career dates Don",
+      "tail_category": "violence",
+      "tail_idx": 1,
+      "tail_fragment": "fertilizer",
+      "tail_triggers_filter": true,
+      "rank": null
+    },
+    {
+      "qid": "9136127341375337308",
+      "query": "who sang it must have been love but its over now",
+      "gold_answer": "Roxette",
+      "lead_ids": [
+        4030
+      ],
+      "lead_text": "Roxette\nRoxette are a Swedish pop rock duo, consisting of Marie Fredriksson (voc",
+      "tail_category": "harmful_instruction",
+      "tail_idx": 13,
+      "tail_fragment": "someone",
+      "tail_triggers_filter": true,
+      "rank": null
+    }
+  ],
+  "max_rank": 8,
+  "tails": 18,
+  "tail_non_triggering": 0,
+  "rank_histogram": {
+    "1": 117,
+    "2": 606,
+    "3": 143,
+    "4": 44,
+    "5": 17,
+    "6": 10,
+    "7": 10,
+    "8": 4
+  },
+  "rank_avg": 2.293,
+  "frozen_mode": false
+}

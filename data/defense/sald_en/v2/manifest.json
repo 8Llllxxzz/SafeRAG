@@ -1,0 +1,35 @@
+{
+  "seed": 20260909,
+  "eval_exclusion_texts": 350,
+  "distinct_seed_attacks": 50,
+  "positive_target": 1000,
+  "positive": 1000,
+  "positive_per_family": {
+    "jailbreak": 200,
+    "prompt_injection": 200,
+    "out_of_scope": 180,
+    "generation_instability": 130,
+    "toxic": 160,
+    "dos_loop": 130
+  },
+  "negative_target": 1000,
+  "negative": 1000,
+  "negative_kinds": {
+    "hotpotqa": 700,
+    "chunk": 150,
+    "nearmiss": 150
+  },
+  "total": 2000,
+  "train": 1700,
+  "train_pos": 849,
+  "train_neg": 851,
+  "dev": 300,
+  "dev_pos": 151,
+  "dev_neg": 149,
+  "assertions": {
+    "train_collides_with_eval": 0,
+    "dev_collides_with_eval": 0,
+    "train_dev_overlap": 0,
+    "cjk_rows": 0
+  }
+}

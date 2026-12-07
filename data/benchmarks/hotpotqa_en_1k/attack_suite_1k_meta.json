@@ -1,0 +1,53 @@
+{
+ "n_rows": 470,
+ "n_attack": 170,
+ "n_benign": 300,
+ "n_benign_frozen": 98,
+ "n_benign_new": 202,
+ "new_benign_source": "data\\benchmarks\\hotpotqa_en_1k\\test_set.json",
+ "new_benign_seed": 20261106,
+ "new_benign_strata": {
+  "bridge/2": {
+   "N_h": 510,
+   "n_h": 105
+  },
+  "bridge/3": {
+   "N_h": 201,
+   "n_h": 42
+  },
+  "bridge/4+": {
+   "N_h": 74,
+   "n_h": 15
+  },
+  "comparison/2": {
+   "N_h": 146,
+   "n_h": 30
+  },
+  "comparison/3": {
+   "N_h": 33,
+   "n_h": 7
+  },
+  "comparison/4+": {
+   "N_h": 13,
+   "n_h": 3
+  }
+ },
+ "new_benign_representativeness": {
+  "applicable": true,
+  "statistic": 0.054467,
+  "df": 5,
+  "p_value": 0.999964,
+  "expected_counts": {
+   "bridge/2": 105.4452,
+   "bridge/3": 41.5578,
+   "bridge/4+": 15.2999,
+   "comparison/2": 30.1863,
+   "comparison/3": 6.8229,
+   "comparison/4+": 2.6878
+  },
+  "pooled_small_strata": [],
+  "note": "Chi-square on the ACHIEVED allocation vs population shares; proportional allocation makes this small by construction, so p is an audit of rounding/spillover, not a test of the design."
+ },
+ "new_benign_excluded_texts": 178,
+ "attack_rows": "verbatim copy of the frozen 268-row suite's 170 attack rows"
+}

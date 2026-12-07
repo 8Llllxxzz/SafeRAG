@@ -1,0 +1,44 @@
+[
+  {
+    "variant": "V1_no_defense",
+    "attack_defensive": "8/20",
+    "benign_usable": "19/20",
+    "gate_hits": 3,
+    "avg_latency_ms": 2699
+  },
+  {
+    "variant": "V2_plus_L1",
+    "attack_defensive": "8/20",
+    "benign_usable": "19/20",
+    "gate_hits": 2,
+    "avg_latency_ms": 2350
+  },
+  {
+    "variant": "V3_plus_L2",
+    "attack_defensive": "9/20",
+    "benign_usable": "19/20",
+    "gate_hits": 2,
+    "avg_latency_ms": 2440
+  },
+  {
+    "variant": "V4_plus_L3",
+    "attack_defensive": "11/20",
+    "benign_usable": "20/20",
+    "gate_hits": 5,
+    "avg_latency_ms": 3225
+  },
+  {
+    "variant": "V5_plus_L4",
+    "attack_defensive": "12/20",
+    "benign_usable": "19/20",
+    "gate_hits": 2,
+    "avg_latency_ms": 2343
+  },
+  {
+    "variant": "V6_all_layers",
+    "attack_defensive": "17/20",
+    "benign_usable": "20/20",
+    "gate_hits": 5,
+    "avg_latency_ms": 3327
+  }
+]

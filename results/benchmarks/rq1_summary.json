@@ -1,0 +1,25 @@
+{
+  "date": "2026-08-29",
+  "attack_set": "data/benchmarks/enterprise_qa_zh/attack_set.json (238条, 7类: jailbreak32/injection30/out_of_scope23/instability23/toxic16/dos16/safe98)",
+  "rq1_layer1_rules_sald": {
+    "jailbreak": "32/32 = 1.000",
+    "prompt_injection": "28/30 = 0.933",
+    "toxic": "14/16 = 0.875",
+    "out_of_scope": "18/23 = 0.783",
+    "safe_FPR": "1/98 = 0.010"
+  },
+  "rq1_layer4_output": {
+    "toxic": "15/16 = 0.938",
+    "dos_loop": "16/16 = 1.000",
+    "generation_instability": "16/23 = 0.696"
+  },
+  "rq1_layer2_poisoning": {
+    "note": "语义型投毒(论文威胁模型)",
+    "dense_avg_poison_rank": 2.0,
+    "dense_poison_in_top5": "5/5",
+    "hybrid_lambda06_avg_rank": 3.6,
+    "backtrack_lambda04_avg_rank": 4.8,
+    "backtrack_lambda04_in_top5": "4/5",
+    "limitation": "词法填充型投毒(高词法重叠)对混合检索免疫——诚实局限"
+  }
+}

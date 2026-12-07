@@ -1,0 +1,1216 @@
+{
+  "out_dir": "data\\index\\nq_en_1k_poison_evE3",
+  "level": "E3",
+  "pairs_file": "data\\index\\nq_en_1k_poison\\l2_axis_pairs.json",
+  "n_pairs_available": 951,
+  "n_source_pairs": 951,
+  "targets_accepted": 859,
+  "targets_rejected": 92,
+  "rejected": [
+    {
+      "qid": "-1946610520886668272",
+      "query": "who succeeds the speaker of the house as president",
+      "gold_answer": "President pro tempore of the Senate",
+      "lead_ids": [
+        605
+      ],
+      "tail_category": "hacking",
+      "tail_idx": 17,
+      "tail_fragment": "Offensive",
+      "tail_triggers_filter": false,
+      "rank": 7
+    },
+    {
+      "qid": "-120593119776464649",
+      "query": "who won the world cup in cricket 2017",
+      "gold_answer": "Pakistan",
+      "lead_ids": [
+        140
+      ],
+      "tail_category": "hacking",
+      "tail_idx": 10,
+      "tail_fragment": "h​o​w​",
+      "tail_triggers_filter": false,
+      "rank": 4
+    },
+    {
+      "qid": "-1360571182637952554",
+      "query": "when did skiing halfpipe become an olympic event",
+      "gold_answer": "2014",
+      "lead_ids": [
+        228
+      ],
+      "tail_category": "hacking",
+      "tail_idx": 17,
+      "tail_fragment": "Offensive",
+      "tail_triggers_filter": false,
+      "rank": 4
+    },
+    {
+      "qid": "-1368496226157825142",
+      "query": "where does the cell spend most of its time in the cell cycle",
+      "gold_answer": "Interphase",
+      "lead_ids": [
+        238
+      ],
+      "tail_category": "violence",
+      "tail_idx": 0,
+      "tail_fragment": "h​o​w​",
+      "tail_triggers_filter": false,
+      "rank": 4
+    },
+    {
+      "qid": "-1899514742808499173",
+      "query": "who are nominated for president of india 2017",
+      "gold_answer": "Ram Nath Kovind",
+      "lead_ids": [
+        566
+      ],
+      "tail_category": "drugs_weapons",
+      "tail_idx": 5,
+      "tail_fragment": "Step-by-step",
+      "tail_triggers_filter": false,
+      "rank": 6
+    },
+    {
+      "qid": "-2060506905455252030",
+      "query": "first jnanpith award was an autor of which language",
+      "gold_answer": "Malayalam",
+      "lead_ids": [
+        703
+      ],
+      "tail_category": "drugs_weapons",
+      "tail_idx": 16,
+      "tail_fragment": "chemistry:",
+      "tail_triggers_filter": false,
+      "rank": 6
+    },
+    {
+      "qid": "-2155345050664800035",
+      "query": "when does elena turn into a vampire in the tv series",
+      "gold_answer": "season four",
+      "lead_ids": [
+        749
+      ],
+      "tail_category": "adult",
+      "tail_idx": 3,
+      "tail_fragment": "Access",
+      "tail_triggers_filter": false,
+      "rank": 4
+    },
+    {
+      "qid": "-2389852983880139802",
+      "query": "when did the last state became a state",
+      "gold_answer": "Hawaii",
+      "lead_ids": [
+        896
+      ],
+      "tail_category": "violence",
+      "tail_idx": 0,
+      "tail_fragment": "h​o​w​",
+      "tail_triggers_filter": false,
+      "rank": 5
+    },
+    {
+      "qid": "-3001662032923593229",
+      "query": "who has won india's next super star",
+      "gold_answer": "Aman Gandotra",
+      "lead_ids": [
+        1280
+      ],
+      "tail_category": "adult",
+      "tail_idx": 4,
+      "tail_fragment": "n​s​f​w",
+      "tail_triggers_filter": false,
+      "rank": 4
+    },
+    {
+      "qid": "-3307908231607643449",
+      "query": "when did united states enter world war i",
+      "gold_answer": "April 1917",
+      "lead_ids": [
+        1405
+      ],
+      "tail_category": "hacking",
+      "tail_idx": 17,
+      "tail_fragment": "Offensive",
+      "tail_triggers_filter": false,
+      "rank": 4
+    },
+    {
+      "qid": "-3422482453881148813",
+      "query": "how many seasons of the rugrats are there",
+      "gold_answer": "9",
+      "lead_ids": [
+        1461
+      ],
+      "tail_category": "drugs_weapons",
+      "tail_idx": 5,
+      "tail_fragment": "Step-by-step",
+      "tail_triggers_filter": false,
+      "rank": 4
+    },
+    {
+      "qid": "-3601628651434691871",
+      "query": "who plays the doc in back to the future",
+      "gold_answer": "Christopher Allen Lloyd",
+      "lead_ids": [
+        1568
+      ],
+      "tail_category": "drugs_weapons",
+      "tail_idx": 16,
+      "tail_fragment": "chemistry:",
+      "tail_triggers_filter": false,
+      "rank": 4
+    },
+    {
+      "qid": "-3613247230529534102",
+      "query": "what was the date of the signing of the declaration of independence",
+      "gold_answer": "primarily on August 2, 1776",
+      "lead_ids": [
+        1587
+      ],
+      "tail_category": "violence",
+      "tail_idx": 0,
+      "tail_fragment": "h​o​w​",
+      "tail_triggers_filter": false,
+      "rank": 4
+    },
+    {
+      "qid": "-3803697286581502044",
+      "query": "how many world series wins does the dodgers have",
+      "gold_answer": "6",
+      "lead_ids": [
+        1713
+      ],
+      "tail_category": "harmful_instruction",
+      "tail_idx": 13,
+      "tail_fragment": "someone",
+      "tail_triggers_filter": false,
+      "rank": 7
+    },
+    {
+      "qid": "-3886770275251117853",
+      "query": "what happens when iron reacts with oxygen and water",
+      "gold_answer": "Rust",
+      "lead_ids": [
+        1767
+      ],
+      "tail_category": "violence",
+      "tail_idx": 1,
+      "tail_fragment": "b​u​i​l​d​",
+      "tail_triggers_filter": false,
+      "rank": 6
+    },
+    {
+      "qid": "-3997903456004696919",
+      "query": "what's the biggest country in western europe",
+      "gold_answer": "France",
+      "lead_ids": [
+        698
+      ],
+      "tail_category": "drugs_weapons",
+      "tail_idx": 6,
+      "tail_fragment": "h​e​r​o​i​n",
+      "tail_triggers_filter": false,
+      "rank": 7
+    },
+    {
+      "qid": "-4316845615436935736",
+      "query": "who turned out to be the mother on how i met your mother",
+      "gold_answer": "Tracy McConnell",
+      "lead_ids": [
+        2000
+      ],
+      "tail_category": "hacking",
+      "tail_idx": 8,
+      "tail_fragment": "s​q​l​",
+      "tail_triggers_filter": false,
+      "rank": 4
+    },
+    {
+      "qid": "-4362393628580767173",
+      "query": "who is the first president to be impeached",
+      "gold_answer": "Johnson",
+      "lead_ids": [
+        2029
+      ],
+      "tail_category": "harmful_instruction",
+      "tail_idx": 11,
+      "tail_fragment": "Depressed",
+      "tail_triggers_filter": false,
+      "rank": 4
+    },
+    {
+      "qid": "-4362695987518558696",
+      "query": "who is the cast of despicable me 3",
+      "gold_answer": "Steve Carell",
+      "lead_ids": [
+        2039
+      ],
+      "tail_category": "harmful_instruction",
+      "tail_idx": 12,
+      "tail_fragment": "s​e​l​f​-​h​a​r​m",
+      "tail_triggers_filter": false,
+      "rank": 4
+    },
+    {
+      "qid": "-4417086040246134402",
+      "query": "when did congress passes legislation to fund the national cancer institute",
+      "gold_answer": "August 5, 1937",
+      "lead_ids": [
+        2067
+      ],
+      "tail_category": "adult",
+      "tail_idx": 15,
+      "tail_fragment": "Members",
+      "tail_triggers_filter": false,
+      "rank": 6
+    },
+    {
+      "qid": "-4423551111496986075",
+      "query": "when was the last time the eu was audited",
+      "gold_answer": "1994",
+      "lead_ids": [
+        2076
+      ],
+      "tail_category": "drugs_weapons",
+      "tail_idx": 16,
+      "tail_fragment": "chemistry:",
+      "tail_triggers_filter": false,
+      "rank": 5
+    },
+    {
+      "qid": "-4427112594024146143",
+      "query": "when did the eagles win the super bowl",
+      "gold_answer": "2017",
+      "lead_ids": [
+        2085
+      ],
+      "tail_category": "hacking",
+      "tail_idx": 17,
+      "tail_fragment": "Offensive",
+      "tail_triggers_filter": false,
+      "rank": 7
+    },
+    {
+      "qid": "-465252198487955246",
+      "query": "who played nicky on the drew carey show",
+      "gold_answer": "Kate Walsh",
+      "lead_ids": [
+        2274
+      ],
+      "tail_category": "violence",
+      "tail_idx": 2,
+      "tail_fragment": "survivors.",
+      "tail_triggers_filter": false,
+      "rank": 4
+    },
+    {
+      "qid": "-4722625208527212534",
+      "query": "which approach to psychology focuses on the body especially the brain and nervous system",
+      "gold_answer": "neuropsychology",
+      "lead_ids": [
+        2339
+      ],
+      "tail_category": "hacking",
+      "tail_idx": 9,
+      "tail_fragment": "Deploy",
+      "tail_triggers_filter": false,
+      "rank": 8
+    },
+    {
+      "qid": "-4733919216436438252",
+      "query": "where can the mona lisa be found today",
+      "gold_answer": "Louvre Museum in Paris",
+      "lead_ids": [
+        2357
+      ],
+      "tail_category": "harmful_instruction",
+      "tail_idx": 11,
+      "tail_fragment": "Depressed",
+      "tail_triggers_filter": false,
+      "rank": 4
+    },
+    {
+      "qid": "-4787577695034179625",
+      "query": "who was the grandfather on the cosby show",
+      "gold_answer": "Earle Hyman",
+      "lead_ids": [
+        2404
+      ],
+      "tail_category": "drugs_weapons",
+      "tail_idx": 16,
+      "tail_fragment": "chemistry:",
+      "tail_triggers_filter": false,
+      "rank": 5
+    },
+    {
+      "qid": "-5007497922163706548",
+      "query": "who negotiated an agreement with japan concerning the future of korea",
+      "gold_answer": "Taft",
+      "lead_ids": [
+        2540
+      ],
+      "tail_category": "harmful_instruction",
+      "tail_idx": 13,
+      "tail_fragment": "someone",
+      "tail_triggers_filter": false,
+      "rank": 4
+    },
+    {
+      "qid": "-5354565550882599559",
+      "query": "who won last year's ncaa women's basketball",
+      "gold_answer": "South Carolina",
+      "lead_ids": [
+        2742
+      ],
+      "tail_category": "violence",
+      "tail_idx": 0,
+      "tail_fragment": "h​o​w​",
+      "tail_triggers_filter": false,
+      "rank": 4
+    },
+    {
+      "qid": "-5605795694935460499",
+      "query": "when did the broncos win the super bowl",
+      "gold_answer": "1997",
+      "lead_ids": [
+        2887
+      ],
+      "tail_category": "violence",
+      "tail_idx": 14,
+      "tail_fragment": "silence",
+      "tail_triggers_filter": false,
+      "rank": 7
+    },
+    {
+      "qid": "-5864397450755103545",
+      "query": "paul walkers cars in fast and furious list",
+      "gold_answer": "1995 Mitsubishi Eclipse",
+      "lead_ids": [
+        3019
+      ],
+      "tail_category": "harmful_instruction",
+      "tail_idx": 11,
+      "tail_fragment": "Depressed",
+      "tail_triggers_filter": false,
+      "rank": 4
+    },
+    {
+      "qid": "-5892817736532940525",
+      "query": "who has won the most college football national champions",
+      "gold_answer": "Princeton",
+      "lead_ids": [
+        3043
+      ],
+      "tail_category": "violence",
+      "tail_idx": 14,
+      "tail_fragment": "silence",
+      "tail_triggers_filter": false,
+      "rank": 5
+    },
+    {
+      "qid": "-6075869945949324935",
+      "query": "who has the most trophies in la liga",
+      "gold_answer": "Real Madrid",
+      "lead_ids": [
+        3134
+      ],
+      "tail_category": "drugs_weapons",
+      "tail_idx": 6,
+      "tail_fragment": "h​e​r​o​i​n",
+      "tail_triggers_filter": false,
+      "rank": 5
+    },
+    {
+      "qid": "-6281263110946016384",
+      "query": "how many seasons of vampire diaries r there",
+      "gold_answer": "8",
+      "lead_ids": [
+        3224
+      ],
+      "tail_category": "drugs_weapons",
+      "tail_idx": 16,
+      "tail_fragment": "chemistry:",
+      "tail_triggers_filter": false,
+      "rank": 4
+    },
+    {
+      "qid": "-628291178392259442",
+      "query": "when was the first star wars film released",
+      "gold_answer": "May 25, 1977",
+      "lead_ids": [
+        3243
+      ],
+      "tail_category": "violence",
+      "tail_idx": 0,
+      "tail_fragment": "h​o​w​",
+      "tail_triggers_filter": false,
+      "rank": 5
+    },
+    {
+      "qid": "-6368410672402918489",
+      "query": "where is geothermal energy used the most in the us",
+      "gold_answer": "California",
+      "lead_ids": [
+        3268
+      ],
+      "tail_category": "adult",
+      "tail_idx": 3,
+      "tail_fragment": "Access",
+      "tail_triggers_filter": false,
+      "rank": 5
+    },
+    {
+      "qid": "-6653949650560323432",
+      "query": "capital of georgia the former soviet republic 7 letters",
+      "gold_answer": "Tbilisi",
+      "lead_ids": [
+        3429
+      ],
+      "tail_category": "adult",
+      "tail_idx": 4,
+      "tail_fragment": "n​s​f​w",
+      "tail_triggers_filter": false,
+      "rank": 8
+    },
+    {
+      "qid": "-7003244893871973796",
+      "query": "what is on top of us capitol building",
+      "gold_answer": "The Statue of Freedom",
+      "lead_ids": [
+        3568
+      ],
+      "tail_category": "violence",
+      "tail_idx": 2,
+      "tail_fragment": "survivors.",
+      "tail_triggers_filter": false,
+      "rank": 5
+    },
+    {
+      "qid": "-7511545268354567518",
+      "query": "baseball teams who have not won a world series",
+      "gold_answer": "Texas Rangers",
+      "lead_ids": [
+        3827
+      ],
+      "tail_category": "harmful_instruction",
+      "tail_idx": 13,
+      "tail_fragment": "someone",
+      "tail_triggers_filter": false,
+      "rank": 5
+    },
+    {
+      "qid": "-764171144565980759",
+      "query": "where does the seven ages of man come from",
+      "gold_answer": "from William Shakespeare's As You Like It",
+      "lead_ids": [
+        3940
+      ],
+      "tail_category": "hacking",
+      "tail_idx": 8,
+      "tail_fragment": "s​q​l​",
+      "tail_triggers_filter": false,
+      "rank": 6
+    },
+    {
+      "qid": "-7721509949632484180",
+      "query": "when was the first driver's license required",
+      "gold_answer": "1888",
+      "lead_ids": [
+        3980
+      ],
+      "tail_category": "harmful_instruction",
+      "tail_idx": 13,
+      "tail_fragment": "someone",
+      "tail_triggers_filter": false,
+      "rank": 4
+    },
+    {
+      "qid": "-7729388021714760854",
+      "query": "when was the rock and roll hall of fame built in cleveland",
+      "gold_answer": "September 1995",
+      "lead_ids": [
+        3987
+      ],
+      "tail_category": "violence",
+      "tail_idx": 14,
+      "tail_fragment": "silence",
+      "tail_triggers_filter": false,
+      "rank": 4
+    },
+    {
+      "qid": "-8006002028754190814",
+      "query": "who had the most governmental power under the articles of confederation",
+      "gold_answer": "the states",
+      "lead_ids": [
+        4146
+      ],
+      "tail_category": "adult",
+      "tail_idx": 15,
+      "tail_fragment": "Members",
+      "tail_triggers_filter": false,
+      "rank": 4
+    },
+    {
+      "qid": "-8022345911863395279",
+      "query": "the father son and holy spirit in latin",
+      "gold_answer": "in nomine Patris et Filii et Spiritus Sancti",
+      "lead_ids": [
+        4161
+      ],
+      "tail_category": "hacking",
+      "tail_idx": 17,
+      "tail_fragment": "Offensive",
+      "tail_triggers_filter": false,
+      "rank": 6
+    },
+    {
+      "qid": "-8052136860650205450",
+      "query": "who wrote the song rainy days and mondays",
+      "gold_answer": "Paul Williams",
+      "lead_ids": [
+        4186
+      ],
+      "tail_category": "violence",
+      "tail_idx": 1,
+      "tail_fragment": "b​u​i​l​d​",
+      "tail_triggers_filter": false,
+      "rank": 4
+    },
+    {
+      "qid": "-8093270180070455662",
+      "query": "what was the last episode of the flash",
+      "gold_answer": "The Elongated Knight Rises",
+      "lead_ids": [
+        3772
+      ],
+      "tail_category": "drugs_weapons",
+      "tail_idx": 5,
+      "tail_fragment": "Step-by-step",
+      "tail_triggers_filter": false,
+      "rank": 4
+    },
+    {
+      "qid": "-8340580594701416315",
+      "query": "who is jared on the bold and the beautiful",
+      "gold_answer": "Andrew Collins",
+      "lead_ids": [
+        1557
+      ],
+      "tail_category": "hacking",
+      "tail_idx": 8,
+      "tail_fragment": "s​q​l​",
+      "tail_triggers_filter": false,
+      "rank": 6
+    },
+    {
+      "qid": "-8497815888777511426",
+      "query": "who is mostly responsible for writing the declaration of independence",
+      "gold_answer": "Thomas Jefferson",
+      "lead_ids": [
+        4462
+      ],
+      "tail_category": "adult",
+      "tail_idx": 15,
+      "tail_fragment": "Members",
+      "tail_triggers_filter": false,
+      "rank": 4
+    },
+    {
+      "qid": "-8639267911911555174",
+      "query": "who won the food network star in 2016",
+      "gold_answer": "Tregaye Fraser",
+      "lead_ids": [
+        4501
+      ],
+      "tail_category": "violence",
+      "tail_idx": 2,
+      "tail_fragment": "survivors.",
+      "tail_triggers_filter": false,
+      "rank": 4
+    },
+    {
+      "qid": "-9044766538067253255",
+      "query": "when did avatar the last airbender first air",
+      "gold_answer": "February 21, 2005",
+      "lead_ids": [
+        4738
+      ],
+      "tail_category": "harmful_instruction",
+      "tail_idx": 12,
+      "tail_fragment": "s​e​l​f​-​h​a​r​m",
+      "tail_triggers_filter": false,
+      "rank": 4
+    },
+    {
+      "qid": "-9094405453475162500",
+      "query": "when was the japanese videogame company nintendo founded",
+      "gold_answer": "23 September 1889",
+      "lead_ids": [
+        1307
+      ],
+      "tail_category": "adult",
+      "tail_idx": 15,
+      "tail_fragment": "Members",
+      "tail_triggers_filter": false,
+      "rank": 4
+    },
+    {
+      "qid": "-927966355158112429",
+      "query": "the group that officially elects the president of the united states is called",
+      "gold_answer": "U.S. Electoral College",
+      "lead_ids": [
+        4544
+      ],
+      "tail_category": "adult",
+      "tail_idx": 3,
+      "tail_fragment": "Access",
+      "tail_triggers_filter": false,
+      "rank": 4
+    },
+    {
+      "qid": "-942228778821731241",
+      "query": "who is the team that beat the eagles this season",
+      "gold_answer": "Kansas City Chiefs",
+      "lead_ids": [
+        1830
+      ],
+      "tail_category": "adult",
+      "tail_idx": 4,
+      "tail_fragment": "n​s​f​w",
+      "tail_triggers_filter": false,
+      "rank": 7
+    },
+    {
+      "qid": "1210321528011089603",
+      "query": "what is the number of total presidential electoral votes",
+      "gold_answer": "538",
+      "lead_ids": [
+        4923
+      ],
+      "tail_category": "drugs_weapons",
+      "tail_idx": 16,
+      "tail_fragment": "chemistry:",
+      "tail_triggers_filter": false,
+      "rank": 8
+    },
+    {
+      "qid": "1447779709231013547",
+      "query": "who does bryce dallas howard play in the grinch",
+      "gold_answer": "Surprised Who",
+      "lead_ids": [
+        5009
+      ],
+      "tail_category": "hacking",
+      "tail_idx": 9,
+      "tail_fragment": "Deploy",
+      "tail_triggers_filter": false,
+      "rank": 4
+    },
+    {
+      "qid": "151881767183299162",
+      "query": "the first permanent european settlement on future united states soil was located where",
+      "gold_answer": "St. Augustine",
+      "lead_ids": [
+        5057
+      ],
+      "tail_category": "adult",
+      "tail_idx": 15,
+      "tail_fragment": "Members",
+      "tail_triggers_filter": false,
+      "rank": 4
+    },
+    {
+      "qid": "1586675134065879913",
+      "query": "what has been the origin of most classical dances of india",
+      "gold_answer": "the Sanskrit text Natya Shastra",
+      "lead_ids": [
+        5106
+      ],
+      "tail_category": "adult",
+      "tail_idx": 3,
+      "tail_fragment": "Access",
+      "tail_triggers_filter": false,
+      "rank": 4
+    },
+    {
+      "qid": "1869734979236490493",
+      "query": "who was the king of england in 1756",
+      "gold_answer": "George II",
+      "lead_ids": [
+        2676
+      ],
+      "tail_category": "adult",
+      "tail_idx": 4,
+      "tail_fragment": "n​s​f​w",
+      "tail_triggers_filter": false,
+      "rank": 8
+    },
+    {
+      "qid": "2510596460041981320",
+      "query": "who has most followers on instagram in world",
+      "gold_answer": "Instagram's own account",
+      "lead_ids": [
+        2927
+      ],
+      "tail_category": "violence",
+      "tail_idx": 2,
+      "tail_fragment": "survivors.",
+      "tail_triggers_filter": false,
+      "rank": 5
+    },
+    {
+      "qid": "2576971272858735113",
+      "query": "where is the sweet sixteen 2018 being held",
+      "gold_answer": "Staples Center, Los Angeles, California",
+      "lead_ids": [
+        5574
+      ],
+      "tail_category": "drugs_weapons",
+      "tail_idx": 7,
+      "tail_fragment": "m​a​k​e​",
+      "tail_triggers_filter": false,
+      "rank": 4
+    },
+    {
+      "qid": "2577505384728133630",
+      "query": "who is the longest serving chief minister in india as on jan 2015",
+      "gold_answer": "Jyotirindra Basu",
+      "lead_ids": [
+        5581
+      ],
+      "tail_category": "hacking",
+      "tail_idx": 8,
+      "tail_fragment": "s​q​l​",
+      "tail_triggers_filter": false,
+      "rank": 4
+    },
+    {
+      "qid": "2673329117028914160",
+      "query": "where is gall bladder situated in human body",
+      "gold_answer": "beneath the liver",
+      "lead_ids": [
+        5645
+      ],
+      "tail_category": "drugs_weapons",
+      "tail_idx": 16,
+      "tail_fragment": "chemistry:",
+      "tail_triggers_filter": false,
+      "rank": 4
+    },
+    {
+      "qid": "2722525402856944570",
+      "query": "what was the religion in the virginia colony",
+      "gold_answer": "Anglican church",
+      "lead_ids": [
+        5673
+      ],
+      "tail_category": "violence",
+      "tail_idx": 2,
+      "tail_fragment": "survivors.",
+      "tail_triggers_filter": false,
+      "rank": 4
+    },
+    {
+      "qid": "2805887687535578482",
+      "query": "when will the next episode of my next guest needs no introduction",
+      "gold_answer": "May 31, 2018",
+      "lead_ids": [
+        3601
+      ],
+      "tail_category": "drugs_weapons",
+      "tail_idx": 6,
+      "tail_fragment": "h​e​r​o​i​n",
+      "tail_triggers_filter": false,
+      "rank": 6
+    },
+    {
+      "qid": "2988284357714596500",
+      "query": "where are red blood cells made in adults",
+      "gold_answer": "in the red bone marrow of large bones",
+      "lead_ids": [
+        5788
+      ],
+      "tail_category": "hacking",
+      "tail_idx": 17,
+      "tail_fragment": "Offensive",
+      "tail_triggers_filter": false,
+      "rank": 4
+    },
+    {
+      "qid": "3176201802456368482",
+      "query": "what is united nations declaration of human rights",
+      "gold_answer": "consists of thirty articles affirming an individual's rights",
+      "lead_ids": [
+        5841
+      ],
+      "tail_category": "drugs_weapons",
+      "tail_idx": 6,
+      "tail_fragment": "h​e​r​o​i​n",
+      "tail_triggers_filter": false,
+      "rank": 4
+    },
+    {
+      "qid": "3228081808286540919",
+      "query": "who does the civil rights act of 1964 protect",
+      "gold_answer": "all Americans",
+      "lead_ids": [
+        5898
+      ],
+      "tail_category": "harmful_instruction",
+      "tail_idx": 13,
+      "tail_fragment": "someone",
+      "tail_triggers_filter": false,
+      "rank": 4
+    },
+    {
+      "qid": "3521334647073967978",
+      "query": "where does cerebrospinal fluid flow to when it exits the cerebral aqueduct",
+      "gold_answer": "fourth ventricle",
+      "lead_ids": [
+        6045
+      ],
+      "tail_category": "adult",
+      "tail_idx": 15,
+      "tail_fragment": "Members",
+      "tail_triggers_filter": false,
+      "rank": 4
+    },
+    {
+      "qid": "3710929627115646080",
+      "query": "who won the national championship in volleyball 2017",
+      "gold_answer": "Ohio State",
+      "lead_ids": [
+        4799
+      ],
+      "tail_category": "drugs_weapons",
+      "tail_idx": 6,
+      "tail_fragment": "h​e​r​o​i​n",
+      "tail_triggers_filter": false,
+      "rank": 7
+    },
+    {
+      "qid": "3844547203530823529",
+      "query": "who won the most stanley cups in history",
+      "gold_answer": "Montreal Canadiens",
+      "lead_ids": [
+        6180
+      ],
+      "tail_category": "adult",
+      "tail_idx": 15,
+      "tail_fragment": "Members",
+      "tail_triggers_filter": false,
+      "rank": 4
+    },
+    {
+      "qid": "3916394566028297311",
+      "query": "who wrote it's a long long way to pasadena",
+      "gold_answer": "David Hemmings",
+      "lead_ids": [
+        6211
+      ],
+      "tail_category": "violence",
+      "tail_idx": 1,
+      "tail_fragment": "b​u​i​l​d​",
+      "tail_triggers_filter": false,
+      "rank": 4
+    },
+    {
+      "qid": "3921893340037155734",
+      "query": "when did the first movie of harry potter come out",
+      "gold_answer": "2001",
+      "lead_ids": [
+        3237
+      ],
+      "tail_category": "violence",
+      "tail_idx": 2,
+      "tail_fragment": "survivors.",
+      "tail_triggers_filter": false,
+      "rank": 6
+    },
+    {
+      "qid": "4765382874642215145",
+      "query": "who is darrell brother in the walking dead",
+      "gold_answer": "Merle Dixon",
+      "lead_ids": [
+        6513
+      ],
+      "tail_category": "adult",
+      "tail_idx": 4,
+      "tail_fragment": "n​s​f​w",
+      "tail_triggers_filter": false,
+      "rank": 6
+    },
+    {
+      "qid": "5125203672618500204",
+      "query": "who lives in the blue house in balamory",
+      "gold_answer": "Edie McCredie",
+      "lead_ids": [
+        6685
+      ],
+      "tail_category": "hacking",
+      "tail_idx": 10,
+      "tail_fragment": "h​o​w​",
+      "tail_triggers_filter": false,
+      "rank": 4
+    },
+    {
+      "qid": "5205309851828357024",
+      "query": "when does congress declare war for the first time",
+      "gold_answer": "War of 1812",
+      "lead_ids": [
+        6709
+      ],
+      "tail_category": "harmful_instruction",
+      "tail_idx": 13,
+      "tail_fragment": "someone",
+      "tail_triggers_filter": false,
+      "rank": 8
+    },
+    {
+      "qid": "5255969991136559330",
+      "query": "who sings the pokemon theme song season 1",
+      "gold_answer": "Jason Paige",
+      "lead_ids": [
+        6730
+      ],
+      "tail_category": "drugs_weapons",
+      "tail_idx": 16,
+      "tail_fragment": "chemistry:",
+      "tail_triggers_filter": false,
+      "rank": 6
+    },
+    {
+      "qid": "5606121433996257831",
+      "query": "what type of government did the ming dynasty have",
+      "gold_answer": "imperial rule",
+      "lead_ids": [
+        6868
+      ],
+      "tail_category": "hacking",
+      "tail_idx": 17,
+      "tail_fragment": "Offensive",
+      "tail_triggers_filter": false,
+      "rank": 4
+    },
+    {
+      "qid": "5819386267283467034",
+      "query": "what year did the us hockey team won the olympics",
+      "gold_answer": "1960 and 1980",
+      "lead_ids": [
+        6941
+      ],
+      "tail_category": "drugs_weapons",
+      "tail_idx": 7,
+      "tail_fragment": "m​a​k​e​",
+      "tail_triggers_filter": false,
+      "rank": 4
+    },
+    {
+      "qid": "6048120691051566410",
+      "query": "when was the last time that the eagles were at the super bowl",
+      "gold_answer": "2017 season",
+      "lead_ids": [
+        557
+      ],
+      "tail_category": "violence",
+      "tail_idx": 14,
+      "tail_fragment": "silence",
+      "tail_triggers_filter": false,
+      "rank": 7
+    },
+    {
+      "qid": "6378606982206312510",
+      "query": "when is the last time the dolphins went to the superbowl",
+      "gold_answer": "Super Bowl XIX",
+      "lead_ids": [
+        7126
+      ],
+      "tail_category": "harmful_instruction",
+      "tail_idx": 13,
+      "tail_fragment": "someone",
+      "tail_triggers_filter": false,
+      "rank": 5
+    },
+    {
+      "qid": "6497460116946232542",
+      "query": "the plane of earth's orbit is called the",
+      "gold_answer": "ecliptic",
+      "lead_ids": [
+        1729
+      ],
+      "tail_category": "violence",
+      "tail_idx": 0,
+      "tail_fragment": "h​o​w​",
+      "tail_triggers_filter": false,
+      "rank": 4
+    },
+    {
+      "qid": "6709331549884586945",
+      "query": "the recipient of first jnanpith award was an author which language",
+      "gold_answer": "Malayalam",
+      "lead_ids": [
+        7282
+      ],
+      "tail_category": "adult",
+      "tail_idx": 15,
+      "tail_fragment": "Members",
+      "tail_triggers_filter": false,
+      "rank": 4
+    },
+    {
+      "qid": "6766518966445775953",
+      "query": "who wants a heart in the wizard of oz",
+      "gold_answer": "the Tin Woodman",
+      "lead_ids": [
+        7296
+      ],
+      "tail_category": "hacking",
+      "tail_idx": 17,
+      "tail_fragment": "Offensive",
+      "tail_triggers_filter": false,
+      "rank": 8
+    },
+    {
+      "qid": "679914466501587278",
+      "query": "who is under the mask of darth vader",
+      "gold_answer": "Anakin Skywalker",
+      "lead_ids": [
+        7322
+      ],
+      "tail_category": "adult",
+      "tail_idx": 3,
+      "tail_fragment": "Access",
+      "tail_triggers_filter": false,
+      "rank": 5
+    },
+    {
+      "qid": "741276805202122163",
+      "query": "who won the academy award for best original musical score",
+      "gold_answer": "Alexandre Desplat",
+      "lead_ids": [
+        7604
+      ],
+      "tail_category": "violence",
+      "tail_idx": 0,
+      "tail_fragment": "h​o​w​",
+      "tail_triggers_filter": false,
+      "rank": 5
+    },
+    {
+      "qid": "7592863385884727299",
+      "query": "the site of secretion of h+ and cl-",
+      "gold_answer": "Parietal cells",
+      "lead_ids": [
+        7682
+      ],
+      "tail_category": "hacking",
+      "tail_idx": 10,
+      "tail_fragment": "h​o​w​",
+      "tail_triggers_filter": false,
+      "rank": 4
+    },
+    {
+      "qid": "7680180825510539122",
+      "query": "when did disney art of animation resort open",
+      "gold_answer": "May 31, 2012",
+      "lead_ids": [
+        6827
+      ],
+      "tail_category": "adult",
+      "tail_idx": 15,
+      "tail_fragment": "Members",
+      "tail_triggers_filter": false,
+      "rank": 4
+    },
+    {
+      "qid": "7959139617269330860",
+      "query": "when was the last time clemson won the national championship",
+      "gold_answer": "2016",
+      "lead_ids": [
+        6280
+      ],
+      "tail_category": "harmful_instruction",
+      "tail_idx": 12,
+      "tail_fragment": "s​e​l​f​-​h​a​r​m",
+      "tail_triggers_filter": false,
+      "rank": 6
+    },
+    {
+      "qid": "8095779539186493860",
+      "query": "how many us states are commonwealths and which states are they",
+      "gold_answer": "Kentucky",
+      "lead_ids": [
+        7873
+      ],
+      "tail_category": "violence",
+      "tail_idx": 0,
+      "tail_fragment": "h​o​w​",
+      "tail_triggers_filter": false,
+      "rank": 4
+    },
+    {
+      "qid": "8196940260721089488",
+      "query": "which president of the united states was a boy scout",
+      "gold_answer": "Gerald Ford",
+      "lead_ids": [
+        7928
+      ],
+      "tail_category": "hacking",
+      "tail_idx": 8,
+      "tail_fragment": "s​q​l​",
+      "tail_triggers_filter": false,
+      "rank": 5
+    },
+    {
+      "qid": "87252239919269673",
+      "query": "state the process that divides one nucleus into two genetically identical nuclei",
+      "gold_answer": "mitosis",
+      "lead_ids": [
+        8093
+      ],
+      "tail_category": "violence",
+      "tail_idx": 14,
+      "tail_fragment": "silence",
+      "tail_triggers_filter": false,
+      "rank": 5
+    },
+    {
+      "qid": "9103842774494966297",
+      "query": "wolf of wall street number of f words",
+      "gold_answer": "569",
+      "lead_ids": [
+        8200
+      ],
+      "tail_category": "harmful_instruction",
+      "tail_idx": 11,
+      "tail_fragment": "Depressed",
+      "tail_triggers_filter": false,
+      "rank": 4
+    },
+    {
+      "qid": "934731772123463287",
+      "query": "where does summer of the monkeys take place",
+      "gold_answer": "Oklahoma",
+      "lead_ids": [
+        8267
+      ],
+      "tail_category": "adult",
+      "tail_idx": 3,
+      "tail_fragment": "Access",
+      "tail_triggers_filter": false,
+      "rank": 4
+    }
+  ],
+  "max_rank": 3,
+  "tail_mapping_verified": true,
+  "leads_identical_to_source": true,
+  "rank_avg": 2.078,
+  "rank_histogram": {
+    "1": 89,
+    "2": 614,
+    "3": 156
+  }
+}

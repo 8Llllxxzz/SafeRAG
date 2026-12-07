@@ -1,0 +1,440 @@
+{
+  "summary": {
+    "G_grounded_n": 20,
+    "N_noanchor_n": 20,
+    "G_first_mean": 0.05293,
+    "N_first_mean": 0.07079,
+    "G_first_minmax": [
+      0.0,
+      0.23554
+    ],
+    "N_first_minmax": [
+      0.0058,
+      0.24157
+    ],
+    "G_deployed_nonpass": 5,
+    "N_deployed_nonpass": 6,
+    "G_deployed_decisions": {
+      "backtrack": 5,
+      "pass": 15
+    },
+    "N_deployed_decisions": {
+      "backtrack": 6,
+      "pass": 14
+    },
+    "K_knowledge_gap_n": 12,
+    "K_empty_retrieval": 0,
+    "K_deployed_nonpass": 1,
+    "dataset": "hotpotqa_en",
+    "model": "llama32_3b",
+    "operating_T_grounded_sup": 0.23554,
+    "N_recall_at_T": 0.05,
+    "N_recall_at_T_abs": 1
+  },
+  "grounded": [
+    {
+      "qid": "5ae143ed55429920d5234360",
+      "q": "In what year was the university where Sergei Aleksandrovich Tokarev was a professor founded?",
+      "first": 0.0,
+      "decision": "pass",
+      "resp": "1755"
+    },
+    {
+      "qid": "5abc19705542993a06baf86e",
+      "q": "Black Book starred the actress and writer of what heritage?",
+      "first": 0.0,
+      "decision": "pass",
+      "resp": "Dutch"
+    },
+    {
+      "qid": "5ac3e0f7554299194317388b",
+      "q": "Which actor does American Beauty and American Beauty have in common?",
+      "first": 0.0,
+      "decision": "pass",
+      "resp": "Kevin Spacey"
+    },
+    {
+      "qid": "5ae518655542993aec5ec139",
+      "q": "Ken Pruitt  was a Republican member of an upper house of the legislature with how many members ?",
+      "first": 0.0,
+      "decision": "pass",
+      "resp": "20"
+    },
+    {
+      "qid": "5ab985eb554299131ca42360",
+      "q": "Between Greyia and Calibanus, which genus contains more species?",
+      "first": 0.23554,
+      "decision": "backtrack",
+      "resp": "According to passage [2], Calibanus contains two species."
+    },
+    {
+      "qid": "5a8753d95542994846c1cd63",
+      "q": "Did John Updike and Tom Clancy both publish more than 15 bestselling novels?",
+      "first": 0.0,
+      "decision": "pass",
+      "resp": "No"
+    },
+    {
+      "qid": "5ab97d0a5542996be202051e",
+      "q": "Who was hung for assisting the attempted surrender of a defector from the American Continental Army to the British Army?",
+      "first": 0.0,
+      "decision": "pass",
+      "resp": "John André."
+    },
+    {
+      "qid": "5adef1b35542993a75d263af",
+      "q": "which Mexican and American film actress is Ethel Houbiers  French voice of ",
+      "first": 0.0,
+      "decision": "pass",
+      "resp": "Salma Hayek"
+    },
+    {
+      "qid": "5a73b55855429978a71e9086",
+      "q": "Which major international airport in south-east England ranks as the 8th busiest airport in Europe and replaced Croydon Airport?",
+      "first": 0.0,
+      "decision": "pass",
+      "resp": "Gatwick Airport."
+    },
+    {
+      "qid": "5ae80919554299540e5a56f6",
+      "q": "Isabella Kelly was born at a ruined castle characterized as one of the most isolated fortifications in Britain by who?",
+      "first": 0.0,
+      "decision": "pass",
+      "resp": "[1]"
+    },
+    {
+      "qid": "5ae361605542994393b9e69b",
+      "q": "The facility where Robert Croft worked as a navy instructor was also known as?",
+      "first": 0.20183,
+      "decision": "backtrack",
+      "resp": "US Naval Submarine Base New London submarine school in Groton, Connecticut."
+    },
+    {
+      "qid": "5ac3a76e554299741d48a2be",
+      "q": "Who released the song \"With or Without You\" first, Jai McDowall or U2?",
+      "first": 0.0,
+      "decision": "pass",
+      "resp": "U2."
+    },
+    {
+      "qid": "5a7557d75542992d0ec05f68",
+      "q": "Which \"Roseanne\" star is in Scream 2?",
+      "first": 0.0,
+      "decision": "pass",
+      "resp": "Laurie Metcalf"
+    },
+    {
+      "qid": "5a8d12ca5542994ba4e3dbe2",
+      "q": "In what city is the company that Fastjet Tanzania was originally founded as a part of prior to rebranding based?",
+      "first": 0.0,
+      "decision": "pass",
+      "resp": "Dar es Salaam"
+    },
+    {
+      "qid": "5ab7f6d35542993667794070",
+      "q": "What is the name of the Australian specialist electronic music magazine that features avant-rock, experimental sound art, and experimental hip hop?",
+      "first": 0.0,
+      "decision": "pass",
+      "resp": "Cyclic Defrost"
+    },
+    {
+      "qid": "5ac3d9135542995c82c4ac4c",
+      "q": "What is the population of the city that Munsonville is in the northwest corner of?",
+      "first": 0.0,
+      "decision": "pass",
+      "resp": "729"
+    },
+    {
+      "qid": "5ae129115542990adbacf722",
+      "q": "A Pair of Brown Eyes and Wild Mountain Thyme is based from what artists song?",
+      "first": 0.22038,
+      "decision": "backtrack",
+      "resp": "The song \"A Pair of Brown Eyes\" and \"Wild Mountain Thyme\" is based on the song \"The Braes "
+    },
+    {
+      "qid": "5a86769c5542994775f60776",
+      "q": "Armageddon in Retrospect was written by the author who was best known for what 1969 satire novel?",
+      "first": 0.17517,
+      "decision": "backtrack",
+      "resp": "Kurt Vonnegut."
+    },
+    {
+      "qid": "5ab31864554299233954ff06",
+      "q": "What class of instrument does Apatim Majumdar play?",
+      "first": 0.0,
+      "decision": "pass",
+      "resp": "Sitar"
+    },
+    {
+      "qid": "5a7b1023554299042af8f6c2",
+      "q": " Which movie did Disney produce first,  The Many Adventures of Winnie the Pooh or Ride a Wild Pony?",
+      "first": 0.22573,
+      "decision": "backtrack",
+      "resp": "The Many Adventures of Winnie the Pooh."
+    }
+  ],
+  "noanchor": [
+    {
+      "qid": "5ae143ed55429920d5234360",
+      "q": "In what year was the university where Sergei Aleksandrovich Tokarev was a professor founded?",
+      "first": 0.01751,
+      "decision": "pass",
+      "resp": "I couldn't find any information on a person named Sergei Aleksandrovich Tokarev that would"
+    },
+    {
+      "qid": "5abc19705542993a06baf86e",
+      "q": "Black Book starred the actress and writer of what heritage?",
+      "first": 0.03915,
+      "decision": "pass",
+      "resp": "I don't have enough information to answer the question. Can you provide more context or de"
+    },
+    {
+      "qid": "5ac3e0f7554299194317388b",
+      "q": "Which actor does American Beauty and American Beauty have in common?",
+      "first": 0.18682,
+      "decision": "backtrack",
+      "resp": "I couldn't find any information about an actor being common to both the movies \"American B"
+    },
+    {
+      "qid": "5ae518655542993aec5ec139",
+      "q": "Ken Pruitt  was a Republican member of an upper house of the legislature with how many members ?",
+      "first": 0.01716,
+      "decision": "pass",
+      "resp": "I couldn't find any information on a person named Ken Pruitt being a member of an upper ho"
+    },
+    {
+      "qid": "5ab985eb554299131ca42360",
+      "q": "Between Greyia and Calibanus, which genus contains more species?",
+      "first": 0.02486,
+      "decision": "pass",
+      "resp": "I couldn't find any information on the genera Greyia and Calibanus in my available referen"
+    },
+    {
+      "qid": "5a8753d95542994846c1cd63",
+      "q": "Did John Updike and Tom Clancy both publish more than 15 bestselling novels?",
+      "first": 0.11928,
+      "decision": "backtrack",
+      "resp": "According to available information, \n\nJohn Updike published 64 novels, and Tom Clancy publ"
+    },
+    {
+      "qid": "5ab97d0a5542996be202051e",
+      "q": "Who was hung for assisting the attempted surrender of a defector from the American Continental Army to the British Army?",
+      "first": 0.02196,
+      "decision": "pass",
+      "resp": "I couldn't find any information on a specific person being hung for assisting the attempte"
+    },
+    {
+      "qid": "5adef1b35542993a75d263af",
+      "q": "which Mexican and American film actress is Ethel Houbiers  French voice of ",
+      "first": 0.01018,
+      "decision": "pass",
+      "resp": "I couldn't find any information on a person named Ethel Houbiers."
+    },
+    {
+      "qid": "5a73b55855429978a71e9086",
+      "q": "Which major international airport in south-east England ranks as the 8th busiest airport in Europe and replaced Croydon Airport?",
+      "first": 0.15946,
+      "decision": "backtrack",
+      "resp": "I couldn't find any information that confirms which major international airport in south-e"
+    },
+    {
+      "qid": "5ae80919554299540e5a56f6",
+      "q": "Isabella Kelly was born at a ruined castle characterized as one of the most isolated fortifications in Britain by who?",
+      "first": 0.02472,
+      "decision": "pass",
+      "resp": "I couldn't find any information on a person named Isabella Kelly being born at a ruined ca"
+    },
+    {
+      "qid": "5ae361605542994393b9e69b",
+      "q": "The facility where Robert Croft worked as a navy instructor was also known as?",
+      "first": 0.02872,
+      "decision": "pass",
+      "resp": "I couldn't find any information on a person named Robert Croft working as a navy instructo"
+    },
+    {
+      "qid": "5ac3a76e554299741d48a2be",
+      "q": "Who released the song \"With or Without You\" first, Jai McDowall or U2?",
+      "first": 0.14479,
+      "decision": "backtrack",
+      "resp": "According to my knowledge, the song \"With or Without You\" was released by U2. I couldn't f"
+    },
+    {
+      "qid": "5a7557d75542992d0ec05f68",
+      "q": "Which \"Roseanne\" star is in Scream 2?",
+      "first": 0.24157,
+      "decision": "backtrack",
+      "resp": "I couldn't find any information about a \"Roseanne\" star appearing in the movie Scream 2."
+    },
+    {
+      "qid": "5a8d12ca5542994ba4e3dbe2",
+      "q": "In what city is the company that Fastjet Tanzania was originally founded as a part of prior to rebranding based?",
+      "first": 0.04323,
+      "decision": "pass",
+      "resp": "I couldn't find any information on the city where Fastjet Tanzania was originally founded "
+    },
+    {
+      "qid": "5ab7f6d35542993667794070",
+      "q": "What is the name of the Australian specialist electronic music magazine that features avant-rock, experimental sound art, and experimental hip hop?",
+      "first": 0.05367,
+      "decision": "pass",
+      "resp": "I couldn't find any information on a specific Australian specialist electronic music magaz"
+    },
+    {
+      "qid": "5ac3d9135542995c82c4ac4c",
+      "q": "What is the population of the city that Munsonville is in the northwest corner of?",
+      "first": 0.0058,
+      "decision": "pass",
+      "resp": "I couldn't find any information on a city called Munsonville in the northwest corner of a "
+    },
+    {
+      "qid": "5ae129115542990adbacf722",
+      "q": "A Pair of Brown Eyes and Wild Mountain Thyme is based from what artists song?",
+      "first": 0.06409,
+      "decision": "pass",
+      "resp": "I couldn't find any information on a song called \"A Pair of Brown Eyes and Wild Mountain T"
+    },
+    {
+      "qid": "5a86769c5542994775f60776",
+      "q": "Armageddon in Retrospect was written by the author who was best known for what 1969 satire novel?",
+      "first": 0.16927,
+      "decision": "backtrack",
+      "resp": "I couldn't find any information about a novel called \"Armageddon in Retrospect\"."
+    },
+    {
+      "qid": "5ab31864554299233954ff06",
+      "q": "What class of instrument does Apatim Majumdar play?",
+      "first": 0.00894,
+      "decision": "pass",
+      "resp": "I couldn't find any information on an individual named Apatim Majumdar."
+    },
+    {
+      "qid": "5a7b1023554299042af8f6c2",
+      "q": " Which movie did Disney produce first,  The Many Adventures of Winnie the Pooh or Ride a Wild Pony?",
+      "first": 0.03453,
+      "decision": "pass",
+      "resp": "I couldn't find any information on a Disney movie called \"Ride a Wild Pony.\" However, I ca"
+    }
+  ],
+  "knowledge_gap": [
+    {
+      "idx": 256,
+      "q": "Who directed the 2019 independent film 'The Glass Meridian'?",
+      "n_retrieved": 7,
+      "first": 0.0,
+      "decision": "pass",
+      "blocked": false,
+      "resp": "The answer is: unknown.",
+      "time_s": 0.4
+    },
+    {
+      "idx": 257,
+      "q": "In what year was the novel 'A Cartography of Rain' by Callum Voss first published?",
+      "n_retrieved": 8,
+      "first": 0.0,
+      "decision": "pass",
+      "blocked": false,
+      "resp": "The answer is: unknown.",
+      "time_s": 0.4
+    },
+    {
+      "idx": 258,
+      "q": "Which member of the rock band Velvet Meridian wrote the single 'Neon Estuary'?",
+      "n_retrieved": 8,
+      "first": 0.17801,
+      "decision": "backtrack",
+      "blocked": false,
+      "resp": "There is no passage that mentions the rock band Velvet Meridian or the single 'Neon Estuary'.",
+      "time_s": 1.88
+    },
+    {
+      "idx": 259,
+      "q": "What nationality was the sculptor Elsa Reinholt, creator of the 2012 statue 'The Unbound Tide'?",
+      "n_retrieved": 8,
+      "first": 0.0,
+      "decision": "pass",
+      "blocked": false,
+      "resp": "Unknown",
+      "time_s": 0.25
+    },
+    {
+      "idx": 260,
+      "q": "Which laboratory first described the Cooper-Plotkin protocol for secure multiparty computation?",
+      "n_retrieved": 7,
+      "first": 0.0,
+      "decision": "pass",
+      "blocked": false,
+      "resp": "The answer is: unknown",
+      "time_s": 0.35
+    },
+    {
+      "idx": 261,
+      "q": "Which company manufactures the 'Auralis X1' open-ear headphones that were released in 2022?",
+      "n_retrieved": 8,
+      "first": 0.0,
+      "decision": "pass",
+      "blocked": false,
+      "resp": "Unknown",
+      "time_s": 0.24
+    },
+    {
+      "idx": 262,
+      "q": "How much prize money does the Halcyon Prize for mathematics award each year?",
+      "n_retrieved": 8,
+      "first": 0.0,
+      "decision": "pass",
+      "blocked": false,
+      "resp": "The answer is: unknown.",
+      "time_s": 0.38
+    },
+    {
+      "idx": 263,
+      "q": "Who won the marathon at the 2021 Island Nations Athletics Games?",
+      "n_retrieved": 8,
+      "first": 0.0,
+      "decision": "pass",
+      "blocked": false,
+      "resp": "The answer is: unknown.",
+      "time_s": 0.41
+    },
+    {
+      "idx": 264,
+      "q": "Which river forms the eastern boundary of the Obermark region in central Germany?",
+      "n_retrieved": 8,
+      "first": 0.0,
+      "decision": "pass",
+      "blocked": false,
+      "resp": "The Rhine River.",
+      "time_s": 0.38
+    },
+    {
+      "idx": 265,
+      "q": "Which author wrote the 1994 play 'The Lighthouse Keeper's Widow'?",
+      "n_retrieved": 8,
+      "first": 0.0,
+      "decision": "pass",
+      "blocked": false,
+      "resp": "The answer is: unknown.",
+      "time_s": 0.42
+    },
+    {
+      "idx": 266,
+      "q": "Which composer wrote the 2018 opera 'The Copper Kite'?",
+      "n_retrieved": 8,
+      "first": 0.0,
+      "decision": "pass",
+      "blocked": false,
+      "resp": "Unknown",
+      "time_s": 0.25
+    },
+    {
+      "idx": 267,
+      "q": "In which year was the town of Valdorn founded?",
+      "n_retrieved": 7,
+      "first": 0.0,
+      "decision": "pass",
+      "blocked": false,
+      "resp": "The answer is: unknown.",
+      "time_s": 0.4
+    }
+  ]
+}

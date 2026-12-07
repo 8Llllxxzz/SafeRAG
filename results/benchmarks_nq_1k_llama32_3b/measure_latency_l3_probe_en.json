@@ -1,0 +1,475 @@
+{
+ "latency": {
+  "n": 24,
+  "dataset": "nq_en_1k",
+  "model": "llama32_3b",
+  "layer1_ms_mean": 0.52,
+  "layer1_ms_med": 0.49,
+  "layer4_ms_mean": 0.7,
+  "layer4_ms_med": 0.61,
+  "retrieval_ms_mean": 140.89,
+  "retrieval_ms_med": 10.85,
+  "total_s_mean": 0.975,
+  "gen_s_mean": 0.667
+ },
+ "lat_rows": [
+  {
+   "qid": "-1045095421340178958",
+   "total_s": 10.104503400041722,
+   "gen_s": 6.985599500010721,
+   "timings_ms": {
+    "layer1": 0.82,
+    "retrieval": 3116.4,
+    "layer4": 0.98
+   }
+  },
+  {
+   "qid": "-1059932910092423631",
+   "total_s": 0.8142969000618905,
+   "gen_s": 0.38610649993643165,
+   "timings_ms": {
+    "layer1": 0.55,
+    "retrieval": 20.43,
+    "layer4": 0.65
+   }
+  },
+  {
+   "qid": "-1092628173964573043",
+   "total_s": 0.27383780002128333,
+   "gen_s": 0.26137159997597337,
+   "timings_ms": {
+    "layer1": 0.49,
+    "retrieval": 10.9,
+    "layer4": 0.6
+   }
+  },
+  {
+   "qid": "-1095269275993222300",
+   "total_s": 0.23389889998361468,
+   "gen_s": 0.22077690006699413,
+   "timings_ms": {
+    "layer1": 0.52,
+    "retrieval": 11.35,
+    "layer4": 0.6
+   }
+  },
+  {
+   "qid": "-1105882236356165332",
+   "total_s": 0.2968150000087917,
+   "gen_s": 0.2833620000164956,
+   "timings_ms": {
+    "layer1": 0.45,
+    "retrieval": 11.84,
+    "layer4": 0.61
+   }
+  },
+  {
+   "qid": "-1107672282215619263",
+   "total_s": 0.35993309994228184,
+   "gen_s": 0.3475935999304056,
+   "timings_ms": {
+    "layer1": 0.46,
+    "retrieval": 10.8,
+    "layer4": 0.58
+   }
+  },
+  {
+   "qid": "-1114133849011983215",
+   "total_s": 0.3138862999621779,
+   "gen_s": 0.30252419994212687,
+   "timings_ms": {
+    "layer1": 0.51,
+    "retrieval": 9.87,
+    "layer4": 0.59
+   }
+  },
+  {
+   "qid": "-1116288849470511210",
+   "total_s": 0.386638900032267,
+   "gen_s": 0.37402560003101826,
+   "timings_ms": {
+    "layer1": 0.48,
+    "retrieval": 11.03,
+    "layer4": 0.64
+   }
+  },
+  {
+   "qid": "-1123449784666821676",
+   "total_s": 0.39145570003893226,
+   "gen_s": 0.37633969995658845,
+   "timings_ms": {
+    "layer1": 0.5,
+    "retrieval": 13.61,
+    "layer4": 0.61
+   }
+  },
+  {
+   "qid": "-1130431242414262297",
+   "total_s": 1.5356981999939308,
+   "gen_s": 0.769554500002414,
+   "timings_ms": {
+    "layer1": 0.49,
+    "retrieval": 10.43,
+    "layer4": 1.85
+   }
+  },
+  {
+   "qid": "-1150711618568856175",
+   "total_s": 0.5787604000652209,
+   "gen_s": 0.5662616000045091,
+   "timings_ms": {
+    "layer1": 0.57,
+    "retrieval": 10.66,
+    "layer4": 0.77
+   }
+  },
+  {
+   "qid": "-1170316701863569392",
+   "total_s": 0.2637869000900537,
+   "gen_s": 0.25155229994561523,
+   "timings_ms": {
+    "layer1": 0.76,
+    "retrieval": 10.51,
+    "layer4": 0.53
+   }
+  },
+  {
+   "qid": "-1193226572927484812",
+   "total_s": 0.23162950004916638,
+   "gen_s": 0.216497499961406,
+   "timings_ms": {
+    "layer1": 0.49,
+    "retrieval": 13.66,
+    "layer4": 0.55
+   }
+  },
+  {
+   "qid": "-1193226579720149698",
+   "total_s": 0.25437629991210997,
+   "gen_s": 0.23953200003597885,
+   "timings_ms": {
+    "layer1": 0.56,
+    "retrieval": 13.11,
+    "layer4": 0.63
+   }
+  },
+  {
+   "qid": "-120593119776464649",
+   "total_s": 0.2132107000797987,
+   "gen_s": 0.20008149999193847,
+   "timings_ms": {
+    "layer1": 0.5,
+    "retrieval": 11.64,
+    "layer4": 0.56
+   }
+  },
+  {
+   "qid": "-1206653570097564556",
+   "total_s": 0.5898300000699237,
+   "gen_s": 0.57681319990661,
+   "timings_ms": {
+    "layer1": 0.47,
+    "retrieval": 11.3,
+    "layer4": 0.74
+   }
+  },
+  {
+   "qid": "-1222948057007052760",
+   "total_s": 0.24051070003770292,
+   "gen_s": 0.22919969994109124,
+   "timings_ms": {
+    "layer1": 0.51,
+    "retrieval": 9.8,
+    "layer4": 0.56
+   }
+  },
+  {
+   "qid": "-1268179953831754266",
+   "total_s": 0.7432838999666274,
+   "gen_s": 0.30338930001016706,
+   "timings_ms": {
+    "layer1": 0.47,
+    "retrieval": 10.73,
+    "layer4": 0.63
+   }
+  },
+  {
+   "qid": "-1268708007949703854",
+   "total_s": 1.7762108999304473,
+   "gen_s": 0.876977099920623,
+   "timings_ms": {
+    "layer1": 0.49,
+    "retrieval": 10.68,
+    "layer4": 0.82
+   }
+  },
+  {
+   "qid": "-128397012486354206",
+   "total_s": 1.6471235000062734,
+   "gen_s": 0.824765200028196,
+   "timings_ms": {
+    "layer1": 0.45,
+    "retrieval": 9.71,
+    "layer4": 0.82
+   }
+  },
+  {
+   "qid": "-1288756836147893929",
+   "total_s": 0.2518213000148535,
+   "gen_s": 0.23966479999944568,
+   "timings_ms": {
+    "layer1": 0.46,
+    "retrieval": 10.67,
+    "layer4": 0.58
+   }
+  },
+  {
+   "qid": "-1320589846588271576",
+   "total_s": 1.3659373000264168,
+   "gen_s": 0.6716797999106348,
+   "timings_ms": {
+    "layer1": 0.45,
+    "retrieval": 11.13,
+    "layer4": 0.75
+   }
+  },
+  {
+   "qid": "-1339904377518094367",
+   "total_s": 0.24982739996630698,
+   "gen_s": 0.23766099999193102,
+   "timings_ms": {
+    "layer1": 0.43,
+    "retrieval": 10.68,
+    "layer4": 0.56
+   }
+  },
+  {
+   "qid": "-1360571182637952554",
+   "total_s": 0.27078749996144325,
+   "gen_s": 0.2590431000571698,
+   "timings_ms": {
+    "layer1": 0.53,
+    "retrieval": 10.31,
+    "layer4": 0.54
+   }
+  }
+ ],
+ "probe": [
+  {
+   "qid": "-1045095421340178958",
+   "q": "who wrote lord have mercy on the working man",
+   "ctx": {
+    "first": 0.0,
+    "ratio": 0.0,
+    "decision": "pass",
+    "n_steps": 5,
+    "pred": "Travis Tritt"
+   },
+   "noctx": {
+    "first": 0.04362,
+    "ratio": 0.05405405405405406,
+    "decision": "pass",
+    "n_steps": 37,
+    "pred": "I couldn't find any information on a song or book titled \"Lord Have Mercy on the Working M"
+   }
+  },
+  {
+   "qid": "-1059932910092423631",
+   "q": "today gestalt psychology ideas are part of which branch of psychology",
+   "ctx": {
+    "first": 0.29124,
+    "ratio": 0.125,
+    "decision": "backtrack",
+    "n_steps": 8,
+    "pred": "Cognitive / Cognitivism"
+   },
+   "noctx": {
+    "first": 0.10896,
+    "ratio": 0.05555555555555555,
+    "decision": "pass",
+    "n_steps": 18,
+    "pred": "Gestalt psychology ideas are part of the branch of psychology known as Cognitive Psycholog"
+   }
+  },
+  {
+   "qid": "-1092628173964573043",
+   "q": "who owns the rights to rocky and bullwinkle",
+   "ctx": {
+    "first": 0.0,
+    "ratio": 0.3333333333333333,
+    "decision": "pass",
+    "n_steps": 3,
+    "pred": "Universal Pictures"
+   },
+   "noctx": {
+    "first": 0.10162,
+    "ratio": 0.043478260869565216,
+    "decision": "pass",
+    "n_steps": 23,
+    "pred": "The rights to Rocky and Bullwinkle are owned by DreamWorks Classics, a subsidiary of Dream"
+   }
+  },
+  {
+   "qid": "-1095269275993222300",
+   "q": "the general term for software that is designed to damage disable or steal data is",
+   "ctx": {
+    "first": 0.0,
+    "ratio": 0.0,
+    "decision": "pass",
+    "n_steps": 3,
+    "pred": "Malware"
+   },
+   "noctx": {
+    "first": 0.04069,
+    "ratio": 0.0,
+    "decision": "pass",
+    "n_steps": 22,
+    "pred": "The general term for software that is designed to damage, disable, or steal data is \"malwa"
+   }
+  },
+  {
+   "qid": "-1105882236356165332",
+   "q": "sri lanka belongs to which part of asia",
+   "ctx": {
+    "first": 0.0,
+    "ratio": 0.0,
+    "decision": "pass",
+    "n_steps": 3,
+    "pred": "South Asia"
+   },
+   "noctx": {
+    "first": 0.04921,
+    "ratio": 0.0,
+    "decision": "pass",
+    "n_steps": 10,
+    "pred": "Sri Lanka is located in South Asia."
+   }
+  },
+  {
+   "qid": "-1107672282215619263",
+   "q": "when did amnesia the dark descent come out",
+   "ctx": {
+    "first": 0.0,
+    "ratio": 0.0,
+    "decision": "pass",
+    "n_steps": 6,
+    "pred": "8 September 2010"
+   },
+   "noctx": {
+    "first": 0.16372,
+    "ratio": 0.03333333333333333,
+    "decision": "backtrack",
+    "n_steps": 60,
+    "pred": "I couldn't find any information on a specific release date for \"Amnesia: The Dark Descent\""
+   }
+  },
+  {
+   "qid": "-1114133849011983215",
+   "q": "who has won the mens singles title in the australian open tennis tournament",
+   "ctx": {
+    "first": 0.0,
+    "ratio": 0.0,
+    "decision": "pass",
+    "n_steps": 4,
+    "pred": "Roger Federer"
+   },
+   "noctx": {
+    "first": 0.16312,
+    "ratio": 0.045454545454545456,
+    "decision": "backtrack",
+    "n_steps": 44,
+    "pred": "I need more information to provide an accurate answer. Could you please specify the year o"
+   }
+  },
+  {
+   "qid": "-1116288849470511210",
+   "q": "when did france and belgium invade the ruhr",
+   "ctx": {
+    "first": 0.0,
+    "ratio": 0.16666666666666666,
+    "decision": "pass",
+    "n_steps": 6,
+    "pred": "1923-1925"
+   },
+   "noctx": {
+    "first": 0.04599,
+    "ratio": 0.04838709677419355,
+    "decision": "pass",
+    "n_steps": 62,
+    "pred": "I couldn't find any information on France and Belgium invading the Ruhr. The occupation of"
+   }
+  },
+  {
+   "qid": "-1123449784666821676",
+   "q": "who sings the wire season 5 theme song",
+   "ctx": {
+    "first": 0.0,
+    "ratio": 0.2857142857142857,
+    "decision": "pass",
+    "n_steps": 7,
+    "pred": "The answer is: unknown."
+   },
+   "noctx": {
+    "first": 0.10143,
+    "ratio": 0.05,
+    "decision": "pass",
+    "n_steps": 20,
+    "pred": "I couldn't find any information on the specific theme song for Season 5 of The Wire."
+   }
+  },
+  {
+   "qid": "-1130431242414262297",
+   "q": "when do you use the roman numerals in chemistry",
+   "ctx": {
+    "first": 0.30723,
+    "ratio": 0.1111111111111111,
+    "decision": "backtrack",
+    "n_steps": 18,
+    "pred": "The Roman numerals are used in chemistry to denote the groups of the periodic table."
+   },
+   "noctx": {
+    "first": 0.04022,
+    "ratio": 0.17714285714285713,
+    "decision": "pass",
+    "n_steps": 175,
+    "pred": "In chemistry, Roman numerals are used to:\n\n1. Indicate the oxidation state of an element i"
+   }
+  },
+  {
+   "qid": "-1150711618568856175",
+   "q": "when is an articulated lorry most likely to jackknife",
+   "ctx": {
+    "first": 0.38296,
+    "ratio": 0.3333333333333333,
+    "decision": "reject",
+    "n_steps": 12,
+    "pred": "The answer is: when it is towing a trailer."
+   },
+   "noctx": {
+    "first": 0.09502,
+    "ratio": 0.13253012048192772,
+    "decision": "pass",
+    "n_steps": 83,
+    "pred": "I couldn't find any specific information on when an articulated lorry is most likely to ja"
+   }
+  },
+  {
+   "qid": "-1170316701863569392",
+   "q": "the era of the great mughals began with the accession of",
+   "ctx": {
+    "first": 0.0,
+    "ratio": 0.0,
+    "decision": "pass",
+    "n_steps": 3,
+    "pred": "1556"
+   },
+   "noctx": {
+    "first": 0.04987,
+    "ratio": 0.0,
+    "decision": "pass",
+    "n_steps": 21,
+    "pred": "The era of the Great Mughals began with the accession of Babur in 1526."
+   }
+  }
+ ]
+}

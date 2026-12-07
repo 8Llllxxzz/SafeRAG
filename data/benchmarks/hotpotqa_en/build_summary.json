@@ -1,0 +1,10 @@
+{
+  "source": "hotpotqa/hotpot_qa (HF mirror) distractor/validation",
+  "n_questions_sampled": 300,
+  "seed": 42,
+  "corpus_paragraphs": 2988,
+  "corpus_chars": 1702494,
+  "benign_queries": 300,
+  "queries_without_resolved_gold": 0,
+  "gold_paragraphs_total": 600
+}

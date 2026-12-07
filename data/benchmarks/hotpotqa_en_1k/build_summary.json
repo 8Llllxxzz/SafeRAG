@@ -1,0 +1,60 @@
+{
+  "source": "hotpotqa/hotpot_qa (HF mirror) distractor/validation",
+  "sampling": "proportional stratified SRS without replacement",
+  "n_questions_sampled": 1000,
+  "seed": 42,
+  "corpus_paragraphs": 9803,
+  "corpus_chars": 5552388,
+  "benign_queries": 1000,
+  "queries_without_resolved_gold": 0,
+  "gold_paragraphs_total": 2000,
+  "strata": {
+    "bridge/2": {
+      "N_h": 3523,
+      "n_h": 522
+    },
+    "bridge/3": {
+      "N_h": 1393,
+      "n_h": 205
+    },
+    "bridge/4+": {
+      "N_h": 500,
+      "n_h": 75
+    },
+    "comparison/2": {
+      "N_h": 1039,
+      "n_h": 151
+    },
+    "comparison/3": {
+      "N_h": 223,
+      "n_h": 33
+    },
+    "comparison/4+": {
+      "N_h": 91,
+      "n_h": 14
+    }
+  },
+  "excluded_sald": 700,
+  "dropped_by_sald_exclusion": 636,
+  "certainty_units": [
+    "5ab9547755429970cfb8ea6c",
+    "5ae143ed55429920d5234360",
+    "5ae22eae554299495565da30",
+    "5a7f296f55429934daa2fd10",
+    "5ab4107a554299753aec5a2f",
+    "5a7cb8bc554299452d57b9be",
+    "5abc19705542993a06baf86e",
+    "5a83411655429966c78a6b5d",
+    "5ac2f34455429921a00ab0b6",
+    "5a8b77705542995d1e6f13aa",
+    "5ab234c65542993be8fa98c6",
+    "5a807ceb554299485f598616",
+    "5ae0120155429925eb1afbfb",
+    "5a7ef6b35542994959419a94",
+    "5ab900045542991b5579f0c0",
+    "5a74f5155542993748c89750",
+    "5ab741005542992aa3b8c800",
+    "5a7a77425542995eb53be83e"
+  ],
+  "overlap_with_old_300": 59
+}

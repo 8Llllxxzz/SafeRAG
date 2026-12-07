@@ -1,0 +1,11 @@
+{
+  "method": "离线扫描 milestone-0 数据(33条生成: 6 no_context + 11 normal + 16 其他)，枚举 4x4x4=64 组阈值",
+  "best_config": {"first_step_threshold": 0.10, "high_entropy_threshold": 0.13, "high_ratio_threshold": 0.15},
+  "best_detection": "6/6 = 1.00",
+  "best_fpr": "0/11 = 0.00",
+  "robust_plateau": "首步0.10~0.12/高熵0.13/比例0.15 均为 1.00/0.00；首步0.08 引入1 FP(过敏感)",
+  "previous_default": {"first_step_threshold": 0.10, "high_entropy_threshold": 0.15, "high_ratio_threshold": 0.20},
+  "previous_detection": "5/6 = 0.83",
+  "action": "defense_config.yaml 默认阈值已更新为 0.10/0.13/0.15；全管线验证正常查询仍 pass",
+  "caveat": "仅6正例+11负例校准，有过度拟合风险；稳健平台(0.10~0.12首步)可缓解。正式实验建议扩样重验"
+}

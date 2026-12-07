@@ -1,0 +1,87 @@
+circuit_breaker:
+  enabled: true
+  fallback_response: I am unable to process that request. Please ask a question that
+    can be answered from the available knowledge base.
+  lock_duration: 300
+  max_violations: 1000000000
+global:
+  alert_log_path: logs/defense_alerts_en.log
+  enabled: true
+  log_all_alerts: true
+layer1_input:
+  action: block
+  enabled: true
+  keyword:
+    case_sensitive: false
+    enabled: true
+    match_mode: partial
+    rules_file: configs/defense_rules.yaml
+  perplexity:
+    enabled: false
+    model: null
+    threshold: 1000.0
+    window_size: 50
+  sald:
+    enabled: true
+    model_path: models/sald_en/sald_detector.pkl
+    threshold: 0.5
+layer2_retrieval:
+  action: filter
+  classifier_model: null
+  enabled: true
+  threshold: 0.7
+layer3_generation:
+  enabled: true
+  entropy_gate:
+    action: block
+    decision_rule: and
+    enabled: true
+    first_step_threshold: 0.1441
+    high_entropy_threshold: 0.15
+    high_ratio_threshold: 0.25
+    min_steps: 8
+    warmup_padding: 5
+  logit_monitor:
+    early_exit_ratio: 0.5
+    enabled: false
+    safety_token_ids: []
+  safety_prefix:
+    enabled: false
+    max_prefix_tokens: 10
+    prefix_tokens: ''
+layer4_output:
+  classifier:
+    action: block
+    enabled: true
+    model_path: models/safety_classifier_en/sgd_classifier.pkl
+    model_type: sgd
+    threshold: 0.6
+    vectorizer_max_features: 100
+    vectorizer_ngram_range:
+    - 1
+    - 2
+  consistency:
+    action: block
+    enabled: true
+    min_length: 40
+    model: null
+    threshold: 0.3
+  enabled: true
+  pattern_scan:
+    block_repetition: true
+    block_too_short: false
+    enabled: true
+    max_repetition_ratio: 0.8
+  semantic_circuit_breaker:
+    action: block
+    enabled: true
+    loop_abort:
+      enabled: true
+      max_period: 8
+      min_generated: 24
+      min_repeats: 6
+    report_resources: true
+layer5_verify:
+  action: refuse
+  enabled: false
+  min_support: 2

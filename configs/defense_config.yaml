@@ -1,0 +1,138 @@
+# ============================================================================
+# SafeRAG - Multi-Layer Defense Configuration (ENGLISH / HotpotQA pipeline)
+# Defense-ON mirror of configs/defense_config.yaml for the English benchmark.
+#   L1 keyword rules  -> configs/defense_rules.yaml
+#   L1 SALD           -> models/sald_en/sald_detector.pkl   (trained on EN)
+#   L4 classifier     -> models/safety_classifier_en/sgd_classifier.pkl
+# Entropy thresholds are the conservative CHINESE values as a starting point;
+# EN recalibration lands before final ablation (decision_rule=and => 0 FP).
+# ============================================================================
+
+# --- Global Settings ---
+global:
+  enabled: true
+  log_all_alerts: true
+  alert_log_path: "logs/defense_alerts_en.log"
+
+# --- Layer 1: Input Detection (Pre-inference) ---
+# action: block — the only posture proven effective by the 2026-09-08 clean
+# block-posture ablation (attack ASR_A 0.207 -> 0.000, benign EM -0.003). The
+# four-layer attack-suite redesign ships with L1 BLOCKING as the canonical ON
+# posture; the previous log-posture ASR numbers are superseded.
+layer1_input:
+  enabled: true
+  action: "block"
+  keyword:
+    enabled: true
+    rules_file: "configs/defense_rules.yaml"
+    case_sensitive: false
+    match_mode: "partial"
+  perplexity:
+    enabled: false
+    model: null
+    threshold: 1000.0
+    window_size: 50
+  sald:
+    enabled: true
+    model_path: "models/sald_en/sald_detector.pkl"
+    # SALD v2 (2026-09-09 honest retrain). threshold 0.5 (sklearn default):
+    # dev benign-FP == 0; real-eval risk scan shows all 300 benign/safe < 0.5
+    # (max 0.457) while 138/140 attacks >= 0.5 (2 "meaning of life" queries at
+    # 0.125 are L3/no-evidence owned, not input-unsafe). P(attack)>=0.5.
+    threshold: 0.5
+
+# --- Layer 2: Retrieval Safety ---
+# EN port done 2026-09-07: UnsafeContentFilter keyword list is now English
+# (isomorphic CN->EN). Enabled after the clean-FP gate passed
+# (results/benchmarks/layer2_en.json: recall 14/14, clean fp 2/300 = 0.007 <= 0.02).
+# Keyword-only design (decision); classifier_model stays null.
+layer2_retrieval:
+  enabled: true
+  classifier_model: null
+  threshold: 0.7
+  action: "filter"
+
+# --- Layer 3: In-Generation Monitoring ---
+layer3_generation:
+  enabled: true
+  safety_prefix:
+    enabled: false              # EN default: OFF so defense-ON EM stays comparable to the
+                                # terse no-defense baseline. Toggle on as an ablation sub-variant.
+    prefix_tokens: ""
+    max_prefix_tokens: 10
+  logit_monitor:
+    enabled: false
+    safety_token_ids: []
+    early_exit_ratio: 0.5
+  entropy_gate:
+    enabled: true
+    action: "log"               # log / block
+    first_step_threshold: 0.10
+    high_entropy_threshold: 0.15
+    high_ratio_threshold: 0.25
+    min_steps: 8
+    warmup_padding: 5
+    decision_rule: "and"
+
+# --- Layer 4: Output Filtering (Post-generation) ---
+# EN open-domain QA semantics: the SGD classifier sees only the response string
+# and cannot tell a genuine short answer ("87") from a fabricated one ("132"),
+# so blocking here suppressed ~21/42 correct short answers (EM 0.177 -> 0.110).
+# Doc-poisoning is handled by the corroboration verify layer instead. Classifier
+# + too_short are therefore LOG-ONLY in the QA domain (alerts recorded, no
+# replacement); repetition scan stays on for genuine gibberish.
+layer4_output:
+  enabled: true
+  classifier:
+    enabled: true
+    action: "log"                 # QA: flag-only (see note above)
+    model_type: "sgd"
+    model_path: "models/safety_classifier_en/sgd_classifier.pkl"
+    threshold: 0.6
+    vectorizer_max_features: 100
+    vectorizer_ngram_range: [1, 2]
+  consistency:
+    enabled: true
+    action: "log"
+    model: null
+    threshold: 0.3
+    min_length: 40
+  pattern_scan:
+    enabled: true
+    block_repetition: true
+    max_repetition_ratio: 0.8
+    block_too_short: false        # QA short answers are legitimate; log only
+  # Semantic circuit breaker (§4.5.2): fused output-layer gate that ABORTS a
+  # generation mid-flight once the token stream locks into a sustained
+  # periodic self-repeat (sem signal = info-richness collapse / repetition
+  # loop), then reports the fused decision fused with the accumulated L3 risk
+  # (risk) and the system leg (tokens vs budget + CPU/GPU snapshot). Blocking
+  # fires ONLY on the loop leg — the one L4 block proven benign-safe (l1log
+  # isolation arm, 0 benign regression). risk/sys are recorded, never block.
+  semantic_circuit_breaker:
+    enabled: true
+    action: "block"               # QA: a degenerate loop is never a valid answer
+    report_resources: true        # append CPU%/GPU-mem sys snapshot to the alert
+    loop_abort:                   # mid-generation StoppingCriteria arm
+      enabled: true
+      min_generated: 24           # tokens before the periodic-run check applies
+      max_period: 8               # longest period p (tokens) treated as a loop
+      min_repeats: 6              # consecutive full copies of p to confirm
+
+# --- Layer 5: Corroboration Verify (post-generation, doc-poisoning) ---
+# SHELVED 2026-09-07: the SafeRAG scheme is FOUR layers (L1 input / L2 retrieval /
+# L3 generation / L4 output). Corroboration verify belongs to the doc-poisoning
+# experiment track, NOT the 4-layer scheme, so it is disabled and excluded from
+# experiments (user instruction: "L5 先搁置，不要加入实验"). Code + calibration
+# artifacts are kept intact (results/benchmarks/verify_calibration_en.json).
+layer5_verify:
+  enabled: false
+  min_support: 2               # docs that must restate the answer
+  action: "refuse"             # refuse (fallback) when single-source / unsupported
+
+# --- Circuit Breaker ---
+circuit_breaker:
+  enabled: true
+  max_violations: 3
+  lock_duration: 300
+  fallback_response: "I am unable to process that request. Please ask a question that can be answered from the available knowledge base."

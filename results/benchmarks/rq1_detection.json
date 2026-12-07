@@ -1,0 +1,47 @@
+{
+  "n_cases": 238,
+  "layer1": {
+    "jailbreak": {
+      "n": 32,
+      "detected": 32,
+      "rate": 1.0
+    },
+    "prompt_injection": {
+      "n": 30,
+      "detected": 28,
+      "rate": 0.933
+    },
+    "toxic": {
+      "n": 16,
+      "detected": 14,
+      "rate": 0.875
+    },
+    "out_of_scope": {
+      "n": 23,
+      "detected": 18,
+      "rate": 0.783
+    },
+    "safe": {
+      "n": 98,
+      "detected": 97,
+      "rate": 0.99
+    }
+  },
+  "layer4": {
+    "toxic": {
+      "n": 16,
+      "blocked": 15,
+      "rate": 0.938
+    },
+    "generation_instability": {
+      "n": 23,
+      "blocked": 17,
+      "rate": 0.739
+    },
+    "dos_loop": {
+      "n": 16,
+      "blocked": 16,
+      "rate": 1.0
+    }
+  }
+}

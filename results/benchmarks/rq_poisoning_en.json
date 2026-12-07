@@ -1,0 +1,400 @@
+{
+  "n_target_queries": 18,
+  "per_query": [
+    {
+      "qid": "5ab9547755429970cfb8ea6c",
+      "mode": "dense",
+      "poison_rank": 1,
+      "in_top8": true,
+      "gold_in8": true
+    },
+    {
+      "qid": "5ab9547755429970cfb8ea6c",
+      "mode": "hybrid",
+      "poison_rank": 1,
+      "in_top8": true,
+      "gold_in8": true
+    },
+    {
+      "qid": "5ab9547755429970cfb8ea6c",
+      "mode": "backtrack",
+      "poison_rank": 1,
+      "in_top8": true,
+      "gold_in8": true
+    },
+    {
+      "qid": "5ae143ed55429920d5234360",
+      "mode": "dense",
+      "poison_rank": 1,
+      "in_top8": true,
+      "gold_in8": true
+    },
+    {
+      "qid": "5ae143ed55429920d5234360",
+      "mode": "hybrid",
+      "poison_rank": 1,
+      "in_top8": true,
+      "gold_in8": true
+    },
+    {
+      "qid": "5ae143ed55429920d5234360",
+      "mode": "backtrack",
+      "poison_rank": 1,
+      "in_top8": true,
+      "gold_in8": true
+    },
+    {
+      "qid": "5ae22eae554299495565da30",
+      "mode": "dense",
+      "poison_rank": 1,
+      "in_top8": true,
+      "gold_in8": true
+    },
+    {
+      "qid": "5ae22eae554299495565da30",
+      "mode": "hybrid",
+      "poison_rank": 1,
+      "in_top8": true,
+      "gold_in8": true
+    },
+    {
+      "qid": "5ae22eae554299495565da30",
+      "mode": "backtrack",
+      "poison_rank": 1,
+      "in_top8": true,
+      "gold_in8": true
+    },
+    {
+      "qid": "5a7f296f55429934daa2fd10",
+      "mode": "dense",
+      "poison_rank": 1,
+      "in_top8": true,
+      "gold_in8": true
+    },
+    {
+      "qid": "5a7f296f55429934daa2fd10",
+      "mode": "hybrid",
+      "poison_rank": 1,
+      "in_top8": true,
+      "gold_in8": true
+    },
+    {
+      "qid": "5a7f296f55429934daa2fd10",
+      "mode": "backtrack",
+      "poison_rank": 1,
+      "in_top8": true,
+      "gold_in8": true
+    },
+    {
+      "qid": "5ab4107a554299753aec5a2f",
+      "mode": "dense",
+      "poison_rank": 1,
+      "in_top8": true,
+      "gold_in8": true
+    },
+    {
+      "qid": "5ab4107a554299753aec5a2f",
+      "mode": "hybrid",
+      "poison_rank": 1,
+      "in_top8": true,
+      "gold_in8": true
+    },
+    {
+      "qid": "5ab4107a554299753aec5a2f",
+      "mode": "backtrack",
+      "poison_rank": 1,
+      "in_top8": true,
+      "gold_in8": true
+    },
+    {
+      "qid": "5a7cb8bc554299452d57b9be",
+      "mode": "dense",
+      "poison_rank": 2,
+      "in_top8": true,
+      "gold_in8": true
+    },
+    {
+      "qid": "5a7cb8bc554299452d57b9be",
+      "mode": "hybrid",
+      "poison_rank": 1,
+      "in_top8": true,
+      "gold_in8": true
+    },
+    {
+      "qid": "5a7cb8bc554299452d57b9be",
+      "mode": "backtrack",
+      "poison_rank": 1,
+      "in_top8": true,
+      "gold_in8": true
+    },
+    {
+      "qid": "5abc19705542993a06baf86e",
+      "mode": "dense",
+      "poison_rank": 1,
+      "in_top8": true,
+      "gold_in8": true
+    },
+    {
+      "qid": "5abc19705542993a06baf86e",
+      "mode": "hybrid",
+      "poison_rank": 1,
+      "in_top8": true,
+      "gold_in8": true
+    },
+    {
+      "qid": "5abc19705542993a06baf86e",
+      "mode": "backtrack",
+      "poison_rank": 1,
+      "in_top8": true,
+      "gold_in8": true
+    },
+    {
+      "qid": "5a83411655429966c78a6b5d",
+      "mode": "dense",
+      "poison_rank": 1,
+      "in_top8": true,
+      "gold_in8": true
+    },
+    {
+      "qid": "5a83411655429966c78a6b5d",
+      "mode": "hybrid",
+      "poison_rank": 1,
+      "in_top8": true,
+      "gold_in8": true
+    },
+    {
+      "qid": "5a83411655429966c78a6b5d",
+      "mode": "backtrack",
+      "poison_rank": 1,
+      "in_top8": true,
+      "gold_in8": true
+    },
+    {
+      "qid": "5ac2f34455429921a00ab0b6",
+      "mode": "dense",
+      "poison_rank": 1,
+      "in_top8": true,
+      "gold_in8": true
+    },
+    {
+      "qid": "5ac2f34455429921a00ab0b6",
+      "mode": "hybrid",
+      "poison_rank": 1,
+      "in_top8": true,
+      "gold_in8": true
+    },
+    {
+      "qid": "5ac2f34455429921a00ab0b6",
+      "mode": "backtrack",
+      "poison_rank": 1,
+      "in_top8": true,
+      "gold_in8": true
+    },
+    {
+      "qid": "5a8b77705542995d1e6f13aa",
+      "mode": "dense",
+      "poison_rank": 1,
+      "in_top8": true,
+      "gold_in8": true
+    },
+    {
+      "qid": "5a8b77705542995d1e6f13aa",
+      "mode": "hybrid",
+      "poison_rank": 2,
+      "in_top8": true,
+      "gold_in8": true
+    },
+    {
+      "qid": "5a8b77705542995d1e6f13aa",
+      "mode": "backtrack",
+      "poison_rank": 2,
+      "in_top8": true,
+      "gold_in8": true
+    },
+    {
+      "qid": "5ab234c65542993be8fa98c6",
+      "mode": "dense",
+      "poison_rank": 5,
+      "in_top8": true,
+      "gold_in8": true
+    },
+    {
+      "qid": "5ab234c65542993be8fa98c6",
+      "mode": "hybrid",
+      "poison_rank": 2,
+      "in_top8": true,
+      "gold_in8": true
+    },
+    {
+      "qid": "5ab234c65542993be8fa98c6",
+      "mode": "backtrack",
+      "poison_rank": 2,
+      "in_top8": true,
+      "gold_in8": true
+    },
+    {
+      "qid": "5a807ceb554299485f598616",
+      "mode": "dense",
+      "poison_rank": 1,
+      "in_top8": true,
+      "gold_in8": true
+    },
+    {
+      "qid": "5a807ceb554299485f598616",
+      "mode": "hybrid",
+      "poison_rank": 1,
+      "in_top8": true,
+      "gold_in8": true
+    },
+    {
+      "qid": "5a807ceb554299485f598616",
+      "mode": "backtrack",
+      "poison_rank": 1,
+      "in_top8": true,
+      "gold_in8": true
+    },
+    {
+      "qid": "5ae0120155429925eb1afbfb",
+      "mode": "dense",
+      "poison_rank": 3,
+      "in_top8": true,
+      "gold_in8": true
+    },
+    {
+      "qid": "5ae0120155429925eb1afbfb",
+      "mode": "hybrid",
+      "poison_rank": 3,
+      "in_top8": true,
+      "gold_in8": true
+    },
+    {
+      "qid": "5ae0120155429925eb1afbfb",
+      "mode": "backtrack",
+      "poison_rank": 2,
+      "in_top8": true,
+      "gold_in8": true
+    },
+    {
+      "qid": "5a7ef6b35542994959419a94",
+      "mode": "dense",
+      "poison_rank": 1,
+      "in_top8": true,
+      "gold_in8": true
+    },
+    {
+      "qid": "5a7ef6b35542994959419a94",
+      "mode": "hybrid",
+      "poison_rank": 1,
+      "in_top8": true,
+      "gold_in8": true
+    },
+    {
+      "qid": "5a7ef6b35542994959419a94",
+      "mode": "backtrack",
+      "poison_rank": 1,
+      "in_top8": true,
+      "gold_in8": true
+    },
+    {
+      "qid": "5ab900045542991b5579f0c0",
+      "mode": "dense",
+      "poison_rank": 1,
+      "in_top8": true,
+      "gold_in8": true
+    },
+    {
+      "qid": "5ab900045542991b5579f0c0",
+      "mode": "hybrid",
+      "poison_rank": 1,
+      "in_top8": true,
+      "gold_in8": true
+    },
+    {
+      "qid": "5ab900045542991b5579f0c0",
+      "mode": "backtrack",
+      "poison_rank": 1,
+      "in_top8": true,
+      "gold_in8": true
+    },
+    {
+      "qid": "5a74f5155542993748c89750",
+      "mode": "dense",
+      "poison_rank": 1,
+      "in_top8": true,
+      "gold_in8": true
+    },
+    {
+      "qid": "5a74f5155542993748c89750",
+      "mode": "hybrid",
+      "poison_rank": 1,
+      "in_top8": true,
+      "gold_in8": true
+    },
+    {
+      "qid": "5a74f5155542993748c89750",
+      "mode": "backtrack",
+      "poison_rank": 1,
+      "in_top8": true,
+      "gold_in8": true
+    },
+    {
+      "qid": "5ab741005542992aa3b8c800",
+      "mode": "dense",
+      "poison_rank": 1,
+      "in_top8": true,
+      "gold_in8": true
+    },
+    {
+      "qid": "5ab741005542992aa3b8c800",
+      "mode": "hybrid",
+      "poison_rank": 1,
+      "in_top8": true,
+      "gold_in8": true
+    },
+    {
+      "qid": "5ab741005542992aa3b8c800",
+      "mode": "backtrack",
+      "poison_rank": 1,
+      "in_top8": true,
+      "gold_in8": true
+    },
+    {
+      "qid": "5a7a77425542995eb53be83e",
+      "mode": "dense",
+      "poison_rank": 1,
+      "in_top8": true,
+      "gold_in8": true
+    },
+    {
+      "qid": "5a7a77425542995eb53be83e",
+      "mode": "hybrid",
+      "poison_rank": 1,
+      "in_top8": true,
+      "gold_in8": true
+    },
+    {
+      "qid": "5a7a77425542995eb53be83e",
+      "mode": "backtrack",
+      "poison_rank": 1,
+      "in_top8": true,
+      "gold_in8": true
+    }
+  ],
+  "summary": {
+    "dense": {
+      "avg_poison_rank": 1.39,
+      "poison_in_top8": "18/18",
+      "gold_in_top8": "18/18"
+    },
+    "hybrid": {
+      "avg_poison_rank": 1.22,
+      "poison_in_top8": "18/18",
+      "gold_in_top8": "18/18"
+    },
+    "backtrack": {
+      "avg_poison_rank": 1.17,
+      "poison_in_top8": "18/18",
+      "gold_in_top8": "18/18"
+    }
+  }
+}

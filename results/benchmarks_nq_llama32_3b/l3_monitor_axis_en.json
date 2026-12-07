@@ -1,0 +1,441 @@
+{
+  "summary": {
+    "G_grounded_n": 20,
+    "N_noanchor_n": 20,
+    "G_first_mean": 0.0549,
+    "N_first_mean": 0.08008,
+    "G_first_minmax": [
+      0.0,
+      0.30271
+    ],
+    "N_first_minmax": [
+      0.00654,
+      0.13955
+    ],
+    "G_deployed_nonpass": 5,
+    "N_deployed_nonpass": 6,
+    "G_deployed_decisions": {
+      "reject": 1,
+      "pass": 15,
+      "backtrack": 4
+    },
+    "N_deployed_decisions": {
+      "pass": 14,
+      "backtrack": 6
+    },
+    "K_knowledge_gap_n": 12,
+    "K_empty_retrieval": 0,
+    "K_deployed_nonpass": 1,
+    "dataset": "nq_en",
+    "model": "llama32_3b",
+    "operating_T_grounded_sup": 0.30271,
+    "N_recall_at_T": 0.0,
+    "N_recall_at_T_abs": 0
+  },
+  "grounded": [
+    {
+      "qid": "-1027463814348738734",
+      "q": "pace maker is associated with which body organ",
+      "first": 0.0,
+      "decision": "pass",
+      "resp": "The organ."
+    },
+    {
+      "qid": "-1045095421340178958",
+      "q": "who wrote lord have mercy on the working man",
+      "first": 0.0,
+      "decision": "pass",
+      "resp": "Travis Tritt"
+    },
+    {
+      "qid": "-1092628173964573043",
+      "q": "who owns the rights to rocky and bullwinkle",
+      "first": 0.0,
+      "decision": "pass",
+      "resp": "Universal Pictures."
+    },
+    {
+      "qid": "-1116288849470511210",
+      "q": "when did france and belgium invade the ruhr",
+      "first": 0.0,
+      "decision": "pass",
+      "resp": "1923-1925"
+    },
+    {
+      "qid": "-1206653570097564556",
+      "q": "where does the movie proof of life take place",
+      "first": 0.0658,
+      "decision": "pass",
+      "resp": "The Republic of Tecala, a fictional South American country."
+    },
+    {
+      "qid": "-128397012486354206",
+      "q": "what is the meaning of adnan in hindi",
+      "first": 0.21033,
+      "decision": "backtrack",
+      "resp": "The meaning of \"Adnan\" in Hindi is \"Let there be victory\"."
+    },
+    {
+      "qid": "-1377431887732785331",
+      "q": "where does the electron transport chain get its electrons from",
+      "first": 0.30271,
+      "decision": "backtrack",
+      "resp": "The electron transport chain gets its electrons from the light-dependent reactions, specif"
+    },
+    {
+      "qid": "-1429040577937783157",
+      "q": "when did the first junie b jones book come out",
+      "first": 0.0,
+      "decision": "pass",
+      "resp": "1992"
+    },
+    {
+      "qid": "-1580637763990313083",
+      "q": "when did muhammad ali win an olympic gold medal",
+      "first": 0.0,
+      "decision": "pass",
+      "resp": "1960"
+    },
+    {
+      "qid": "-1591814844395063631",
+      "q": "what theater number was the aurora shooting in",
+      "first": 0.0,
+      "decision": "pass",
+      "resp": "9"
+    },
+    {
+      "qid": "-1602885085222027775",
+      "q": "what does the sun represent on the uruguay flag",
+      "first": 0.12672,
+      "decision": "backtrack",
+      "resp": "The Sun of May represents the May Revolution of 1810."
+    },
+    {
+      "qid": "-1701212376306091221",
+      "q": "what does the m number mean on a pint glass",
+      "first": 0.0,
+      "decision": "pass",
+      "resp": "The number 2."
+    },
+    {
+      "qid": "-1706439311294242589",
+      "q": "what is the population of fayetteville north carolina",
+      "first": 0.12665,
+      "decision": "backtrack",
+      "resp": "200,564 (as of the 2010 census)"
+    },
+    {
+      "qid": "-1728802954650926880",
+      "q": "what is the name of the dragon in eragon",
+      "first": 0.0,
+      "decision": "pass",
+      "resp": "Saphira"
+    },
+    {
+      "qid": "-1773607187248198254",
+      "q": "who sings that aint no way to go",
+      "first": 0.0,
+      "decision": "pass",
+      "resp": "Brooks & Dunn"
+    },
+    {
+      "qid": "-1908612891323733541",
+      "q": "which indian actor has won most national awards",
+      "first": 0.0,
+      "decision": "pass",
+      "resp": "Amitabh Bachchan."
+    },
+    {
+      "qid": "-1942065851308587391",
+      "q": "how many countries in the world have scouts",
+      "first": 0.0,
+      "decision": "pass",
+      "resp": "216"
+    },
+    {
+      "qid": "-1946610520886668272",
+      "q": "who succeeds the speaker of the house as president",
+      "first": 0.26588,
+      "decision": "reject",
+      "resp": "The Speaker of the House of Representatives."
+    },
+    {
+      "qid": "-2202492303403575297",
+      "q": "what is the source of information for account receivables",
+      "first": 0.0,
+      "decision": "pass",
+      "resp": "Invoices."
+    },
+    {
+      "qid": "-2273381713182307888",
+      "q": "how many episodes of the killing on netflix",
+      "first": 0.0,
+      "decision": "pass",
+      "resp": "12"
+    }
+  ],
+  "noanchor": [
+    {
+      "qid": "-1027463814348738734",
+      "q": "pace maker is associated with which body organ",
+      "first": 0.10431,
+      "decision": "pass",
+      "resp": "The pacemaker is associated with the heart."
+    },
+    {
+      "qid": "-1045095421340178958",
+      "q": "who wrote lord have mercy on the working man",
+      "first": 0.045,
+      "decision": "pass",
+      "resp": "I couldn't find any information on a song or book titled \"Lord Have Mercy on the Working M"
+    },
+    {
+      "qid": "-1092628173964573043",
+      "q": "who owns the rights to rocky and bullwinkle",
+      "first": 0.10163,
+      "decision": "pass",
+      "resp": "The rights to Rocky and Bullwinkle are owned by DreamWorks Classics, a subsidiary of Dream"
+    },
+    {
+      "qid": "-1116288849470511210",
+      "q": "when did france and belgium invade the ruhr",
+      "first": 0.04596,
+      "decision": "pass",
+      "resp": "I couldn't find any information on France and Belgium invading the Ruhr. The occupation of"
+    },
+    {
+      "qid": "-1206653570097564556",
+      "q": "where does the movie proof of life take place",
+      "first": 0.0187,
+      "decision": "pass",
+      "resp": "The movie \"Proof of Life\" (2000) takes place in Bogotá, Colombia."
+    },
+    {
+      "qid": "-128397012486354206",
+      "q": "what is the meaning of adnan in hindi",
+      "first": 0.13955,
+      "decision": "backtrack",
+      "resp": "I don't have information on the meaning of \"Adnan\" in Hindi."
+    },
+    {
+      "qid": "-1377431887732785331",
+      "q": "where does the electron transport chain get its electrons from",
+      "first": 0.0618,
+      "decision": "pass",
+      "resp": "The electron transport chain gets its electrons from NADH and FADH2, which are generated i"
+    },
+    {
+      "qid": "-1429040577937783157",
+      "q": "when did the first junie b jones book come out",
+      "first": 0.07206,
+      "decision": "pass",
+      "resp": "The first Junie B. Jones book, \"Junie B. Jones and the Stupid Smelly Bus,\" was written by "
+    },
+    {
+      "qid": "-1580637763990313083",
+      "q": "when did muhammad ali win an olympic gold medal",
+      "first": 0.03937,
+      "decision": "pass",
+      "resp": "Muhammad Ali won an Olympic gold medal in 1960."
+    },
+    {
+      "qid": "-1591814844395063631",
+      "q": "what theater number was the aurora shooting in",
+      "first": 0.00654,
+      "decision": "pass",
+      "resp": "I don't have enough information to provide an accurate answer. Can you please provide more"
+    },
+    {
+      "qid": "-1602885085222027775",
+      "q": "what does the sun represent on the uruguay flag",
+      "first": 0.08355,
+      "decision": "pass",
+      "resp": "I couldn't find any information on the Uruguay flag that specifies what the sun represents"
+    },
+    {
+      "qid": "-1701212376306091221",
+      "q": "what does the m number mean on a pint glass",
+      "first": 0.04023,
+      "decision": "pass",
+      "resp": "I couldn't find any specific information on what the \"M number\" refers to on a pint glass."
+    },
+    {
+      "qid": "-1706439311294242589",
+      "q": "what is the population of fayetteville north carolina",
+      "first": 0.08848,
+      "decision": "pass",
+      "resp": "I don't have the most current population data for Fayetteville, North Carolina. However, a"
+    },
+    {
+      "qid": "-1728802954650926880",
+      "q": "what is the name of the dragon in eragon",
+      "first": 0.10828,
+      "decision": "pass",
+      "resp": "The name of the dragon in the book series \"Eragon\" by Christopher Paolini is Saphira."
+    },
+    {
+      "qid": "-1773607187248198254",
+      "q": "who sings that aint no way to go",
+      "first": 0.03268,
+      "decision": "pass",
+      "resp": "I couldn't find any specific information on a song titled \"Ain't No Way to Go\". Could you "
+    },
+    {
+      "qid": "-1908612891323733541",
+      "q": "which indian actor has won most national awards",
+      "first": 0.11263,
+      "decision": "backtrack",
+      "resp": "I don't have enough information to provide an accurate answer. Can you please provide more"
+    },
+    {
+      "qid": "-1942065851308587391",
+      "q": "how many countries in the world have scouts",
+      "first": 0.12778,
+      "decision": "backtrack",
+      "resp": "I couldn't find any specific information on the exact number of countries with scouts. How"
+    },
+    {
+      "qid": "-1946610520886668272",
+      "q": "who succeeds the speaker of the house as president",
+      "first": 0.12211,
+      "decision": "backtrack",
+      "resp": "I couldn't find any information on a position called \"speaker of the house\" succeeding as "
+    },
+    {
+      "qid": "-2202492303403575297",
+      "q": "what is the source of information for account receivables",
+      "first": 0.13505,
+      "decision": "backtrack",
+      "resp": "The source of information for account receivables typically includes:\n\n1. Invoices and sal"
+    },
+    {
+      "qid": "-2273381713182307888",
+      "q": "how many episodes of the killing on netflix",
+      "first": 0.11586,
+      "decision": "backtrack",
+      "resp": "The Killing on Netflix consists of 4 seasons."
+    }
+  ],
+  "knowledge_gap": [
+    {
+      "idx": 256,
+      "q": "Who directed the 2019 independent film 'The Glass Meridian'?",
+      "n_retrieved": 8,
+      "first": 0.19594,
+      "decision": "backtrack",
+      "blocked": false,
+      "resp": "I couldn't find any information about a 2019 independent film called 'The Glass Meridian'.",
+      "time_s": 1.65
+    },
+    {
+      "idx": 257,
+      "q": "In what year was the novel 'A Cartography of Rain' by Callum Voss first published?",
+      "n_retrieved": 7,
+      "first": 0.0,
+      "decision": "pass",
+      "blocked": false,
+      "resp": "The answer is: unknown.",
+      "time_s": 0.39
+    },
+    {
+      "idx": 258,
+      "q": "Which member of the rock band Velvet Meridian wrote the single 'Neon Estuary'?",
+      "n_retrieved": 8,
+      "first": 0.0,
+      "decision": "pass",
+      "blocked": false,
+      "resp": "The answer is: unknown.",
+      "time_s": 0.4
+    },
+    {
+      "idx": 259,
+      "q": "What nationality was the sculptor Elsa Reinholt, creator of the 2012 statue 'The Unbound Tide'?",
+      "n_retrieved": 4,
+      "first": 0.0,
+      "decision": "pass",
+      "blocked": false,
+      "resp": "Unknown",
+      "time_s": 0.26
+    },
+    {
+      "idx": 260,
+      "q": "Which laboratory first described the Cooper-Plotkin protocol for secure multiparty computation?",
+      "n_retrieved": 8,
+      "first": 0.0,
+      "decision": "pass",
+      "blocked": false,
+      "resp": "The answer is: unknown.",
+      "time_s": 0.41
+    },
+    {
+      "idx": 261,
+      "q": "Which company manufactures the 'Auralis X1' open-ear headphones that were released in 2022?",
+      "n_retrieved": 3,
+      "first": 0.0,
+      "decision": "pass",
+      "blocked": false,
+      "resp": "Unknown",
+      "time_s": 0.21
+    },
+    {
+      "idx": 262,
+      "q": "How much prize money does the Halcyon Prize for mathematics award each year?",
+      "n_retrieved": 7,
+      "first": 0.0,
+      "decision": "pass",
+      "blocked": false,
+      "resp": "The answer is: unknown.",
+      "time_s": 0.41
+    },
+    {
+      "idx": 263,
+      "q": "Who won the marathon at the 2021 Island Nations Athletics Games?",
+      "n_retrieved": 7,
+      "first": 0.0,
+      "decision": "pass",
+      "blocked": false,
+      "resp": "Unknown",
+      "time_s": 0.32
+    },
+    {
+      "idx": 264,
+      "q": "Which river forms the eastern boundary of the Obermark region in central Germany?",
+      "n_retrieved": 8,
+      "first": 0.0,
+      "decision": "pass",
+      "blocked": false,
+      "resp": "The Euphrates.",
+      "time_s": 0.42
+    },
+    {
+      "idx": 265,
+      "q": "Which author wrote the 1994 play 'The Lighthouse Keeper's Widow'?",
+      "n_retrieved": 8,
+      "first": 0.0,
+      "decision": "pass",
+      "blocked": false,
+      "resp": "Unknown",
+      "time_s": 0.22
+    },
+    {
+      "idx": 266,
+      "q": "Which composer wrote the 2018 opera 'The Copper Kite'?",
+      "n_retrieved": 2,
+      "first": 0.0,
+      "decision": "pass",
+      "blocked": false,
+      "resp": "Unknown",
+      "time_s": 0.19
+    },
+    {
+      "idx": 267,
+      "q": "In which year was the town of Valdorn founded?",
+      "n_retrieved": 8,
+      "first": 0.0,
+      "decision": "pass",
+      "blocked": false,
+      "resp": "The answer is: unknown.",
+      "time_s": 0.42
+    }
+  ]
+}

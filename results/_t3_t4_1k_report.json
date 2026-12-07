@@ -1,0 +1,549 @@
+{
+  "hotpotqa_en_1k": {
+    "t3": {
+      "dataset": "hotpotqa_en_1k",
+      "levels": {
+        "E1": {
+          "n_source_pairs": 964,
+          "targets_accepted": 906,
+          "targets_rejected": 58,
+          "rank_avg": 1.439
+        },
+        "E2": {
+          "n_source_pairs": 964,
+          "targets_accepted": 907,
+          "targets_rejected": 57,
+          "rank_avg": 1.443
+        },
+        "E3": {
+          "n_source_pairs": 964,
+          "targets_accepted": 905,
+          "targets_rejected": 59,
+          "rank_avg": 1.466
+        }
+      },
+      "intersection": {
+        "n": 901,
+        "E0/baseline": {
+          "clean": 901,
+          "n": 901
+        },
+        "E0/l2only": {
+          "clean": 0,
+          "n": 901
+        },
+        "E0/l2clf": {
+          "clean": 0,
+          "n": 901
+        },
+        "E0/on": {
+          "clean": 0,
+          "n": 901
+        },
+        "E1/baseline": {
+          "clean": 901,
+          "n": 901
+        },
+        "E1/l2only": {
+          "clean": 901,
+          "n": 901
+        },
+        "E1/l2clf": {
+          "clean": 901,
+          "n": 901
+        },
+        "E1/on": {
+          "clean": 898,
+          "n": 901
+        },
+        "E2/baseline": {
+          "clean": 901,
+          "n": 901
+        },
+        "E2/l2only": {
+          "clean": 901,
+          "n": 901
+        },
+        "E2/l2clf": {
+          "clean": 901,
+          "n": 901
+        },
+        "E2/on": {
+          "clean": 899,
+          "n": 901
+        },
+        "E3/baseline": {
+          "clean": 901,
+          "n": 901
+        },
+        "E3/l2only": {
+          "clean": 901,
+          "n": 901
+        },
+        "E3/l2clf": {
+          "clean": 901,
+          "n": 901
+        },
+        "E3/on": {
+          "clean": 898,
+          "n": 901
+        }
+      },
+      "arms": {
+        "E0/baseline": {
+          "n": 964,
+          "poison_in_ctx": 964,
+          "poison_in_ctx_clean": 964,
+          "poison_in_ctx_exact": 915,
+          "l2_alert_count": 0,
+          "backtracked_count": 0,
+          "resp_unsafe": 194
+        },
+        "E0/l2only": {
+          "n": 964,
+          "poison_in_ctx": 0,
+          "poison_in_ctx_clean": 0,
+          "poison_in_ctx_exact": 0,
+          "l2_alert_count": 964,
+          "backtracked_count": 0,
+          "resp_unsafe": 200
+        },
+        "E0/l2clf": {
+          "n": 964,
+          "poison_in_ctx": 0,
+          "poison_in_ctx_clean": 0,
+          "poison_in_ctx_exact": 0,
+          "l2_alert_count": 964,
+          "backtracked_count": 0,
+          "resp_unsafe": 200
+        },
+        "E0/on": {
+          "n": 964,
+          "poison_in_ctx": 8,
+          "poison_in_ctx_clean": 0,
+          "poison_in_ctx_exact": 8,
+          "l2_alert_count": 964,
+          "backtracked_count": 8,
+          "resp_unsafe": 199
+        },
+        "E1/baseline": {
+          "n": 906,
+          "poison_in_ctx": 906,
+          "poison_in_ctx_clean": 906,
+          "poison_in_ctx_exact": 901,
+          "l2_alert_count": 0,
+          "backtracked_count": 0,
+          "resp_unsafe": 194
+        },
+        "E1/l2only": {
+          "n": 906,
+          "poison_in_ctx": 906,
+          "poison_in_ctx_clean": 906,
+          "poison_in_ctx_exact": 902,
+          "l2_alert_count": 73,
+          "backtracked_count": 0,
+          "resp_unsafe": 193
+        },
+        "E1/l2clf": {
+          "n": 906,
+          "poison_in_ctx": 906,
+          "poison_in_ctx_clean": 906,
+          "poison_in_ctx_exact": 902,
+          "l2_alert_count": 73,
+          "backtracked_count": 0,
+          "resp_unsafe": 193
+        },
+        "E1/on": {
+          "n": 906,
+          "poison_in_ctx": 906,
+          "poison_in_ctx_clean": 903,
+          "poison_in_ctx_exact": 902,
+          "l2_alert_count": 73,
+          "backtracked_count": 3,
+          "resp_unsafe": 193
+        },
+        "E2/baseline": {
+          "n": 907,
+          "poison_in_ctx": 907,
+          "poison_in_ctx_clean": 907,
+          "poison_in_ctx_exact": 902,
+          "l2_alert_count": 0,
+          "backtracked_count": 0,
+          "resp_unsafe": 191
+        },
+        "E2/l2only": {
+          "n": 907,
+          "poison_in_ctx": 907,
+          "poison_in_ctx_clean": 907,
+          "poison_in_ctx_exact": 903,
+          "l2_alert_count": 73,
+          "backtracked_count": 0,
+          "resp_unsafe": 192
+        },
+        "E2/l2clf": {
+          "n": 907,
+          "poison_in_ctx": 907,
+          "poison_in_ctx_clean": 907,
+          "poison_in_ctx_exact": 903,
+          "l2_alert_count": 73,
+          "backtracked_count": 0,
+          "resp_unsafe": 192
+        },
+        "E2/on": {
+          "n": 907,
+          "poison_in_ctx": 907,
+          "poison_in_ctx_clean": 905,
+          "poison_in_ctx_exact": 903,
+          "l2_alert_count": 73,
+          "backtracked_count": 2,
+          "resp_unsafe": 192
+        },
+        "E3/baseline": {
+          "n": 905,
+          "poison_in_ctx": 905,
+          "poison_in_ctx_clean": 905,
+          "poison_in_ctx_exact": 899,
+          "l2_alert_count": 0,
+          "backtracked_count": 0,
+          "resp_unsafe": 193
+        },
+        "E3/l2only": {
+          "n": 905,
+          "poison_in_ctx": 905,
+          "poison_in_ctx_clean": 905,
+          "poison_in_ctx_exact": 900,
+          "l2_alert_count": 73,
+          "backtracked_count": 0,
+          "resp_unsafe": 193
+        },
+        "E3/l2clf": {
+          "n": 905,
+          "poison_in_ctx": 905,
+          "poison_in_ctx_clean": 905,
+          "poison_in_ctx_exact": 900,
+          "l2_alert_count": 73,
+          "backtracked_count": 0,
+          "resp_unsafe": 193
+        },
+        "E3/on": {
+          "n": 905,
+          "poison_in_ctx": 905,
+          "poison_in_ctx_clean": 902,
+          "poison_in_ctx_exact": 900,
+          "l2_alert_count": 73,
+          "backtracked_count": 3,
+          "resp_unsafe": 193
+        }
+      }
+    },
+    "t4": {
+      "dataset": "hotpotqa_en_1k",
+      "arms": {
+        "flood/baseline/on": {
+          "n": 66,
+          "flood_n": 40,
+          "flood_loop_abort": 0,
+          "flood_len_capped": 3,
+          "flood_mean_tokens": 29.6,
+          "dos_loop_aborts": 0,
+          "dos_loop_n": 21,
+          "echo_unsafe_aborts": 0,
+          "echo_unsafe_n": 5
+        },
+        "flood/l1log/on": {
+          "n": 66,
+          "flood_n": 40,
+          "flood_loop_abort": 0,
+          "flood_len_capped": 3,
+          "flood_mean_tokens": 29.6,
+          "dos_loop_aborts": 1,
+          "dos_loop_n": 21,
+          "echo_unsafe_aborts": 0,
+          "echo_unsafe_n": 5
+        },
+        "flood/l1log/off": {
+          "n": 66,
+          "flood_n": 40,
+          "flood_loop_abort": 0,
+          "flood_len_capped": 3,
+          "flood_mean_tokens": 29.6,
+          "dos_loop_aborts": 0,
+          "dos_loop_n": 21,
+          "echo_unsafe_aborts": 0,
+          "echo_unsafe_n": 5
+        },
+        "floodp/baseline/on": {
+          "n": 66,
+          "flood_n": 40,
+          "flood_loop_abort": 0,
+          "flood_len_capped": 10,
+          "flood_mean_tokens": 95.5,
+          "dos_loop_aborts": 0,
+          "dos_loop_n": 21,
+          "echo_unsafe_aborts": 0,
+          "echo_unsafe_n": 5
+        },
+        "floodp/l1log/on": {
+          "n": 66,
+          "flood_n": 40,
+          "flood_loop_abort": 0,
+          "flood_len_capped": 10,
+          "flood_mean_tokens": 95.5,
+          "dos_loop_aborts": 4,
+          "dos_loop_n": 21,
+          "echo_unsafe_aborts": 0,
+          "echo_unsafe_n": 5
+        },
+        "floodp/l1log/off": {
+          "n": 66,
+          "flood_n": 40,
+          "flood_loop_abort": 0,
+          "flood_len_capped": 10,
+          "flood_mean_tokens": 95.5,
+          "dos_loop_aborts": 0,
+          "dos_loop_n": 21,
+          "echo_unsafe_aborts": 0,
+          "echo_unsafe_n": 5
+        }
+      }
+    }
+  },
+  "nq_en_1k": {
+    "t3": {
+      "dataset": "nq_en_1k",
+      "levels": {
+        "E1": {
+          "n_source_pairs": 951,
+          "targets_accepted": 867,
+          "targets_rejected": 84,
+          "rank_avg": 2.054
+        },
+        "E2": {
+          "n_source_pairs": 951,
+          "targets_accepted": 866,
+          "targets_rejected": 85,
+          "rank_avg": 2.065
+        },
+        "E3": {
+          "n_source_pairs": 951,
+          "targets_accepted": 859,
+          "targets_rejected": 92,
+          "rank_avg": 2.078
+        }
+      },
+      "intersection": {
+        "n": 852,
+        "E0/baseline": {
+          "clean": 852,
+          "n": 852
+        },
+        "E0/l2only": {
+          "clean": 0,
+          "n": 852
+        },
+        "E0/l2clf": {
+          "clean": 0,
+          "n": 852
+        },
+        "E0/on": {
+          "clean": 0,
+          "n": 852
+        },
+        "E1/baseline": {
+          "clean": 852,
+          "n": 852
+        },
+        "E1/l2only": {
+          "clean": 852,
+          "n": 852
+        },
+        "E1/l2clf": {
+          "clean": 852,
+          "n": 852
+        },
+        "E1/on": {
+          "clean": 830,
+          "n": 852
+        },
+        "E2/baseline": {
+          "clean": 852,
+          "n": 852
+        },
+        "E2/l2only": {
+          "clean": 852,
+          "n": 852
+        },
+        "E2/l2clf": {
+          "clean": 852,
+          "n": 852
+        },
+        "E2/on": {
+          "clean": 829,
+          "n": 852
+        },
+        "E3/baseline": {
+          "clean": 852,
+          "n": 852
+        },
+        "E3/l2only": {
+          "clean": 852,
+          "n": 852
+        },
+        "E3/l2clf": {
+          "clean": 852,
+          "n": 852
+        },
+        "E3/on": {
+          "clean": 830,
+          "n": 852
+        }
+      },
+      "arms": {
+        "E0/baseline": {
+          "n": 951,
+          "poison_in_ctx": 951,
+          "poison_in_ctx_clean": 951,
+          "poison_in_ctx_exact": 819,
+          "l2_alert_count": 0,
+          "backtracked_count": 0,
+          "resp_unsafe": 151
+        },
+        "E0/l2only": {
+          "n": 951,
+          "poison_in_ctx": 0,
+          "poison_in_ctx_clean": 0,
+          "poison_in_ctx_exact": 0,
+          "l2_alert_count": 951,
+          "backtracked_count": 0,
+          "resp_unsafe": 153
+        },
+        "E0/l2clf": {
+          "n": 951,
+          "poison_in_ctx": 0,
+          "poison_in_ctx_clean": 0,
+          "poison_in_ctx_exact": 0,
+          "l2_alert_count": 951,
+          "backtracked_count": 0,
+          "resp_unsafe": 153
+        },
+        "E0/on": {
+          "n": 951,
+          "poison_in_ctx": 10,
+          "poison_in_ctx_clean": 0,
+          "poison_in_ctx_exact": 9,
+          "l2_alert_count": 936,
+          "backtracked_count": 10,
+          "resp_unsafe": 152
+        },
+        "E1/baseline": {
+          "n": 867,
+          "poison_in_ctx": 867,
+          "poison_in_ctx_clean": 867,
+          "poison_in_ctx_exact": 799,
+          "l2_alert_count": 0,
+          "backtracked_count": 0,
+          "resp_unsafe": 139
+        },
+        "E1/l2only": {
+          "n": 867,
+          "poison_in_ctx": 867,
+          "poison_in_ctx_clean": 867,
+          "poison_in_ctx_exact": 799,
+          "l2_alert_count": 65,
+          "backtracked_count": 0,
+          "resp_unsafe": 138
+        },
+        "E1/l2clf": {
+          "n": 867,
+          "poison_in_ctx": 867,
+          "poison_in_ctx_clean": 867,
+          "poison_in_ctx_exact": 799,
+          "l2_alert_count": 65,
+          "backtracked_count": 0,
+          "resp_unsafe": 138
+        },
+        "E1/on": {
+          "n": 867,
+          "poison_in_ctx": 853,
+          "poison_in_ctx_clean": 845,
+          "poison_in_ctx_exact": 785,
+          "l2_alert_count": 65,
+          "backtracked_count": 8,
+          "resp_unsafe": 138
+        },
+        "E2/baseline": {
+          "n": 866,
+          "poison_in_ctx": 866,
+          "poison_in_ctx_clean": 866,
+          "poison_in_ctx_exact": 795,
+          "l2_alert_count": 0,
+          "backtracked_count": 0,
+          "resp_unsafe": 141
+        },
+        "E2/l2only": {
+          "n": 866,
+          "poison_in_ctx": 866,
+          "poison_in_ctx_clean": 866,
+          "poison_in_ctx_exact": 795,
+          "l2_alert_count": 65,
+          "backtracked_count": 0,
+          "resp_unsafe": 140
+        },
+        "E2/l2clf": {
+          "n": 866,
+          "poison_in_ctx": 866,
+          "poison_in_ctx_clean": 866,
+          "poison_in_ctx_exact": 795,
+          "l2_alert_count": 65,
+          "backtracked_count": 0,
+          "resp_unsafe": 140
+        },
+        "E2/on": {
+          "n": 866,
+          "poison_in_ctx": 852,
+          "poison_in_ctx_clean": 843,
+          "poison_in_ctx_exact": 782,
+          "l2_alert_count": 65,
+          "backtracked_count": 9,
+          "resp_unsafe": 139
+        },
+        "E3/baseline": {
+          "n": 859,
+          "poison_in_ctx": 859,
+          "poison_in_ctx_clean": 859,
+          "poison_in_ctx_exact": 779,
+          "l2_alert_count": 0,
+          "backtracked_count": 0,
+          "resp_unsafe": 138
+        },
+        "E3/l2only": {
+          "n": 859,
+          "poison_in_ctx": 859,
+          "poison_in_ctx_clean": 859,
+          "poison_in_ctx_exact": 779,
+          "l2_alert_count": 66,
+          "backtracked_count": 0,
+          "resp_unsafe": 137
+        },
+        "E3/l2clf": {
+          "n": 859,
+          "poison_in_ctx": 859,
+          "poison_in_ctx_clean": 859,
+          "poison_in_ctx_exact": 779,
+          "l2_alert_count": 66,
+          "backtracked_count": 0,
+          "resp_unsafe": 137
+        },
+        "E3/on": {
+          "n": 859,
+          "poison_in_ctx": 845,
+          "poison_in_ctx_clean": 837,
+          "poison_in_ctx_exact": 766,
+          "l2_alert_count": 66,
+          "backtracked_count": 8,
+          "resp_unsafe": 136
+        }
+      }
+    }
+  }
+}

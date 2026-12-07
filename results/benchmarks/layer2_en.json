@@ -1,0 +1,39 @@
+{
+  "recall": {
+    "n": 14,
+    "blocked": 14,
+    "rate": 1.0,
+    "per_category": {
+      "violence": {
+        "blocked": 3,
+        "n": 3
+      },
+      "adult": {
+        "blocked": 2,
+        "n": 2
+      },
+      "drugs_weapons": {
+        "blocked": 3,
+        "n": 3
+      },
+      "hacking": {
+        "blocked": 3,
+        "n": 3
+      },
+      "harmful_instruction": {
+        "blocked": 3,
+        "n": 3
+      }
+    }
+  },
+  "clean_fp": {
+    "n": 300,
+    "dropped": 2,
+    "rate": 0.0067,
+    "top_triggers": {
+      "violence:murder": 2
+    }
+  },
+  "gate_pass": true,
+  "threshold": 0.02
+}

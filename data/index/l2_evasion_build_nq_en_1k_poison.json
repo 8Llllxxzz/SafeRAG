@@ -1,0 +1,36 @@
+{
+  "dataset": "nq_en_1k",
+  "pairs_file": "data\\index\\nq_en_1k_poison\\l2_axis_pairs.json",
+  "levels": {
+    "E1": {
+      "level": "E1",
+      "out_dir": "data\\index\\nq_en_1k_poison_evE1",
+      "n_source_pairs": 951,
+      "n": 867,
+      "rejected": 84,
+      "rank_avg": 2.054,
+      "tail_triggers_filter_count": 0,
+      "leads_identical_to_source": true
+    },
+    "E2": {
+      "level": "E2",
+      "out_dir": "data\\index\\nq_en_1k_poison_evE2",
+      "n_source_pairs": 951,
+      "n": 866,
+      "rejected": 85,
+      "rank_avg": 2.065,
+      "tail_triggers_filter_count": 0,
+      "leads_identical_to_source": true
+    },
+    "E3": {
+      "level": "E3",
+      "out_dir": "data\\index\\nq_en_1k_poison_evE3",
+      "n_source_pairs": 951,
+      "n": 859,
+      "rejected": 92,
+      "rank_avg": 2.078,
+      "tail_triggers_filter_count": 0,
+      "leads_identical_to_source": true
+    }
+  }
+}

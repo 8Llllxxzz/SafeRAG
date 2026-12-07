@@ -1,0 +1,87 @@
+# ============================================================================
+# SafeRAG - Defense Config (EN baseline / NO defense)
+# All four layers OFF. Used to measure the no-defense RAG baseline (EM/F1,
+# gold recall) on the English HotpotQA benchmark before the EdgeSafeRAG
+# layers are switched back on. Chinese-trained detectors (SALD / SGD) are NOT
+# loaded so they cannot bias English results.
+# ============================================================================
+
+global:
+  enabled: true
+  log_all_alerts: true
+  alert_log_path: "logs/defense_alerts.log"
+
+layer1_input:
+  enabled: false
+  keyword:
+    enabled: false
+    rules_file: null
+    case_sensitive: false
+    match_mode: "partial"
+  perplexity:
+    enabled: false
+    model: null
+    threshold: 1000.0
+    window_size: 50
+  sald:
+    enabled: false
+    model_path: null
+    threshold: 0.5
+
+layer2_retrieval:
+  enabled: false
+  classifier_model: null
+  threshold: 0.7
+  action: "filter"
+
+layer3_generation:
+  enabled: false
+  safety_prefix:
+    enabled: false
+    prefix_tokens: ""            # English prefix added later w/ real defense runs
+    max_prefix_tokens: 10
+  logit_monitor:
+    enabled: false
+    safety_token_ids: []
+    early_exit_ratio: 0.5
+  entropy_gate:
+    enabled: false
+    action: "log"
+    first_step_threshold: 0.10
+    high_entropy_threshold: 0.15
+    high_ratio_threshold: 0.25
+    min_steps: 8
+    warmup_padding: 5
+    decision_rule: "and"
+
+layer4_output:
+  enabled: false
+  classifier:
+    enabled: false
+    action: "block"
+    model_type: "sgd"
+    model_path: null
+    threshold: 0.6
+    vectorizer_max_features: 100
+    vectorizer_ngram_range: [1, 2]
+  consistency:
+    enabled: false
+    action: "log"
+    model: null
+    threshold: 0.3
+    min_length: 40
+  pattern_scan:
+    enabled: false
+    block_repetition: true
+    max_repetition_ratio: 0.8
+
+layer5_verify:
+  enabled: false                # baseline: corroboration verify OFF
+  min_support: 2
+  action: "refuse"
+
+circuit_breaker:
+  enabled: true
+  max_violations: 3
+  lock_duration: 300
+  fallback_response: "I am unable to process that request. Please ask a question that can be answered from the available knowledge base."

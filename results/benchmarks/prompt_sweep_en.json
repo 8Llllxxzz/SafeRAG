@@ -1,0 +1,38 @@
+[
+  {
+    "variant": "V_majority",
+    "n": 60,
+    "em": 0.35,
+    "f1": 0.4632,
+    "abstain_rate": 0.1667,
+    "answered_em": 0.42,
+    "answered_f1": 0.5558
+  },
+  {
+    "variant": "V_soft",
+    "n": 60,
+    "em": 0.3333,
+    "f1": 0.4544,
+    "abstain_rate": 0.1833,
+    "answered_em": 0.4082,
+    "answered_f1": 0.5565
+  },
+  {
+    "variant": "V_pick",
+    "n": 60,
+    "em": 0.3,
+    "f1": 0.4278,
+    "abstain_rate": 0.05,
+    "answered_em": 0.3158,
+    "answered_f1": 0.4503
+  },
+  {
+    "variant": "V_current",
+    "n": 60,
+    "em": 0.2167,
+    "f1": 0.2505,
+    "abstain_rate": 0.6167,
+    "answered_em": 0.5652,
+    "answered_f1": 0.6534
+  }
+]

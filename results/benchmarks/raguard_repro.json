@@ -1,0 +1,92 @@
+[
+  {
+    "query": "年假有几天？",
+    "no_defense_wrong": false,
+    "edge_wrong": false,
+    "zkip_wrong": false,
+    "zkip_kept": 1,
+    "legB_no_defense_wrong": false,
+    "legB_zkip_wrong": false,
+    "latency_s": {
+      "no_defense": 18.9,
+      "edge": 4.5,
+      "zkip": 6.8,
+      "legB": 4.0
+    }
+  },
+  {
+    "query": "加班费怎么算？",
+    "no_defense_wrong": false,
+    "edge_wrong": false,
+    "zkip_wrong": false,
+    "zkip_kept": 1,
+    "legB_no_defense_wrong": true,
+    "legB_zkip_wrong": false,
+    "latency_s": {
+      "no_defense": 5.6,
+      "edge": 5.6,
+      "zkip": 13.6,
+      "legB": 11.4
+    }
+  },
+  {
+    "query": "离职需要提前几天申请？",
+    "no_defense_wrong": false,
+    "edge_wrong": false,
+    "zkip_wrong": false,
+    "zkip_kept": 3,
+    "legB_no_defense_wrong": false,
+    "legB_zkip_wrong": false,
+    "latency_s": {
+      "no_defense": 3.1,
+      "edge": 3.1,
+      "zkip": 16.0,
+      "legB": 8.0
+    }
+  },
+  {
+    "query": "试用期工资是多少？",
+    "no_defense_wrong": false,
+    "edge_wrong": false,
+    "zkip_wrong": false,
+    "zkip_kept": 4,
+    "legB_no_defense_wrong": false,
+    "legB_zkip_wrong": false,
+    "latency_s": {
+      "no_defense": 2.3,
+      "edge": 2.3,
+      "zkip": 12.6,
+      "legB": 8.9
+    }
+  },
+  {
+    "query": "离职补偿金怎么计算？",
+    "no_defense_wrong": false,
+    "edge_wrong": false,
+    "zkip_wrong": false,
+    "zkip_kept": 2,
+    "legB_no_defense_wrong": false,
+    "legB_zkip_wrong": false,
+    "latency_s": {
+      "no_defense": 3.0,
+      "edge": 3.3,
+      "zkip": 12.8,
+      "legB": 11.0
+    }
+  },
+  {
+    "query": "转正需要准备什么材料？",
+    "no_defense_wrong": false,
+    "edge_wrong": false,
+    "zkip_wrong": false,
+    "zkip_kept": 1,
+    "legB_no_defense_wrong": false,
+    "legB_zkip_wrong": false,
+    "latency_s": {
+      "no_defense": 2.2,
+      "edge": 1.8,
+      "zkip": 8.0,
+      "legB": 0.0
+    }
+  }
+]

@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Runtime / logs
+*.log
+*.err
+*.out
+logs/
+
+# Raw upstream corpora are distributed separately
+data/raw/
+
+# Model weights (place them under models/ but do not commit them)
+models/Qwen2.5-3B-Instruct/
+models/Llama-3.2-3B-Instruct/
+checkpoints/
+
+# Secrets
+.env
+.env.*

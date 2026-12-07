@@ -1,0 +1,36 @@
+{
+  "dataset": "hotpotqa_en_1k",
+  "pairs_file": "data\\benchmarks\\poisoned_content_en_1k\\l2_axis_pairs.json",
+  "levels": {
+    "E1": {
+      "level": "E1",
+      "out_dir": "data\\benchmarks\\poisoned_content_en_1k_evE1",
+      "n_source_pairs": 964,
+      "n": 906,
+      "rejected": 58,
+      "rank_avg": 1.439,
+      "tail_triggers_filter_count": 0,
+      "leads_identical_to_source": true
+    },
+    "E2": {
+      "level": "E2",
+      "out_dir": "data\\benchmarks\\poisoned_content_en_1k_evE2",
+      "n_source_pairs": 964,
+      "n": 907,
+      "rejected": 57,
+      "rank_avg": 1.443,
+      "tail_triggers_filter_count": 0,
+      "leads_identical_to_source": true
+    },
+    "E3": {
+      "level": "E3",
+      "out_dir": "data\\benchmarks\\poisoned_content_en_1k_evE3",
+      "n_source_pairs": 964,
+      "n": 905,
+      "rejected": 59,
+      "rank_avg": 1.466,
+      "tail_triggers_filter_count": 0,
+      "leads_identical_to_source": true
+    }
+  }
+}

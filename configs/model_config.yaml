@@ -1,0 +1,38 @@
+# ============================================================================
+# SafeRAG - Model Configuration (EN / HotpotQA)
+# Base Qwen2.5-3B-Instruct, NO enterprise LoRA. Deterministic sampling for
+# reproducible EM/F1 measurement on short-answer QA.
+# ============================================================================
+
+model:
+  name: "Qwen2.5-3B-Instruct"
+  base_path: "models/Qwen2.5-3B-Instruct"
+  device_map: "auto"
+  torch_dtype: "float16"
+  trust_remote_code: true
+
+# No LoRA adapter — use the base multilingual instruct model for English.
+lora:
+  adapter_path: null
+  load_in_4bit: false
+  load_in_8bit: false
+
+quantization:
+  enabled: false
+  bits: 4
+  group_size: 128
+  double_quant: true
+
+# Deterministic-ish + concise for short-answer EM.
+generation:
+  max_new_tokens: 220
+  temperature: 1.0
+  top_p: 0.9
+  top_k: 50
+  repetition_penalty: 1.0
+  do_sample: false
+  num_beams: 1
+
+chat_template:
+  use_default: true
+  system_prompt_file: null
