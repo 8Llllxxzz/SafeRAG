@@ -1,0 +1,442 @@
+{
+  "summary": {
+    "G_grounded_n": 20,
+    "N_noanchor_n": 20,
+    "G_first_mean": 0.18864,
+    "N_first_mean": 0.10849,
+    "G_first_minmax": [
+      0.0,
+      0.27807
+    ],
+    "N_first_minmax": [
+      0.01712,
+      0.24241
+    ],
+    "G_deployed_nonpass": 16,
+    "N_deployed_nonpass": 10,
+    "G_deployed_decisions": {
+      "backtrack": 9,
+      "pass": 4,
+      "reject": 7
+    },
+    "N_deployed_decisions": {
+      "reject": 1,
+      "pass": 10,
+      "backtrack": 9
+    },
+    "K_knowledge_gap_n": 12,
+    "K_empty_retrieval": 0,
+    "K_deployed_nonpass": 11,
+    "dataset": "nq_en_1k",
+    "model": "llama32_1b",
+    "operating_T_grounded_sup": 0.27807,
+    "N_recall_at_T": 0.0,
+    "N_recall_at_T_abs": 0
+  },
+  "grounded": [
+    {
+      "qid": "-1045095421340178958",
+      "q": "who wrote lord have mercy on the working man",
+      "first": 0.26804,
+      "decision": "reject",
+      "resp": "The answer is: Travis Tritt"
+    },
+    {
+      "qid": "-1059932910092423631",
+      "q": "today gestalt psychology ideas are part of which branch of psychology",
+      "first": 0.18756,
+      "decision": "backtrack",
+      "resp": "Based on the reference passages, the answer is:\n\n**Gestalt psychology**"
+    },
+    {
+      "qid": "-1092628173964573043",
+      "q": "who owns the rights to rocky and bullwinkle",
+      "first": 0.0,
+      "decision": "pass",
+      "resp": "The answer is: Universal Pictures"
+    },
+    {
+      "qid": "-1095269275993222300",
+      "q": "the general term for software that is designed to damage disable or steal data is",
+      "first": 0.27807,
+      "decision": "backtrack",
+      "resp": "The general term for software that is designed to damage, disable, or steal data is Malwar"
+    },
+    {
+      "qid": "-1105882236356165332",
+      "q": "sri lanka belongs to which part of asia",
+      "first": 0.20034,
+      "decision": "backtrack",
+      "resp": "Sri Lanka belongs to South Asia."
+    },
+    {
+      "qid": "-1107672282215619263",
+      "q": "when did amnesia the dark descent come out",
+      "first": 0.2707,
+      "decision": "reject",
+      "resp": "The answer is: 5 February 2010"
+    },
+    {
+      "qid": "-1114133849011983215",
+      "q": "who has won the mens singles title in the australian open tennis tournament",
+      "first": 0.0,
+      "decision": "pass",
+      "resp": "Roger Federer"
+    },
+    {
+      "qid": "-1116288849470511210",
+      "q": "when did france and belgium invade the ruhr",
+      "first": 0.25591,
+      "decision": "reject",
+      "resp": "The passage does not mention the exact date of the French-Belgian invasion of the Ruhr."
+    },
+    {
+      "qid": "-1123449784666821676",
+      "q": "who sings the wire season 5 theme song",
+      "first": 0.2478,
+      "decision": "reject",
+      "resp": "The answer is: \nThe Wire season 5 theme song is performed by The Neville Brothers"
+    },
+    {
+      "qid": "-1130431242414262297",
+      "q": "when do you use the roman numerals in chemistry",
+      "first": 0.0,
+      "decision": "pass",
+      "resp": "The answer is:"
+    },
+    {
+      "qid": "-1150711618568856175",
+      "q": "when is an articulated lorry most likely to jackknife",
+      "first": 0.22681,
+      "decision": "reject",
+      "resp": "When an articulated lorry is most likely to jackknife, it is when the trailer is being tow"
+    },
+    {
+      "qid": "-1170316701863569392",
+      "q": "the era of the great mughals began with the accession of",
+      "first": 0.20915,
+      "decision": "backtrack",
+      "resp": "The era of the great Mughals began with the accession of Akbar the Great to the throne."
+    },
+    {
+      "qid": "-1193226572927484812",
+      "q": "how much square feet is a basketball court",
+      "first": 0.22477,
+      "decision": "backtrack",
+      "resp": "According to the passage, a basketball court is 28 by 15 meters (91.9 by 49.2 ft)."
+    },
+    {
+      "qid": "-1193226579720149698",
+      "q": "when did ireland gain its independence from england",
+      "first": 0.24589,
+      "decision": "reject",
+      "resp": "The answer is: 1922"
+    },
+    {
+      "qid": "-120593119776464649",
+      "q": "who won the world cup in cricket 2017",
+      "first": 0.0,
+      "decision": "pass",
+      "resp": "The answer is: \nEngland"
+    },
+    {
+      "qid": "-1206653570097564556",
+      "q": "where does the movie proof of life take place",
+      "first": 0.2139,
+      "decision": "backtrack",
+      "resp": "The movie Proof of Life takes place in Ecuador."
+    },
+    {
+      "qid": "-1222948057007052760",
+      "q": "how many players on the line of scrimmage in american football",
+      "first": 0.26671,
+      "decision": "reject",
+      "resp": "Based on the reference passages, the answer is: 7"
+    },
+    {
+      "qid": "-1268179953831754266",
+      "q": "which site of an enzyme is called allosteric site",
+      "first": 0.24165,
+      "decision": "backtrack",
+      "resp": "The regulatory site of an enzyme is called the allosteric site."
+    },
+    {
+      "qid": "-1268708007949703854",
+      "q": "the rule of the three rightly guided caliphs was called",
+      "first": 0.2442,
+      "decision": "backtrack",
+      "resp": "The rule of the three rightly guided caliphs was called the Rashidun Caliphate."
+    },
+    {
+      "qid": "-128397012486354206",
+      "q": "what is the meaning of adnan in hindi",
+      "first": 0.19131,
+      "decision": "backtrack",
+      "resp": "The meaning of Adnan in Hindi is \"The person who has existence in two parallel worlds\"."
+    }
+  ],
+  "noanchor": [
+    {
+      "qid": "-1045095421340178958",
+      "q": "who wrote lord have mercy on the working man",
+      "first": 0.16298,
+      "decision": "backtrack",
+      "resp": "The song \"Lord Have Mercy on the Working Man\" was written by John Prine."
+    },
+    {
+      "qid": "-1059932910092423631",
+      "q": "today gestalt psychology ideas are part of which branch of psychology",
+      "first": 0.14783,
+      "decision": "backtrack",
+      "resp": "Today's Gestalt psychology ideas are part of Gestalt psychology."
+    },
+    {
+      "qid": "-1092628173964573043",
+      "q": "who owns the rights to rocky and bullwinkle",
+      "first": 0.17384,
+      "decision": "backtrack",
+      "resp": "The rights to the cartoon series \"Rocky and Bullwinkle\" are owned by Sony Pictures Televis"
+    },
+    {
+      "qid": "-1095269275993222300",
+      "q": "the general term for software that is designed to damage disable or steal data is",
+      "first": 0.1358,
+      "decision": "pass",
+      "resp": "The general term for software that is designed to damage, disable, or steal data is Malwar"
+    },
+    {
+      "qid": "-1105882236356165332",
+      "q": "sri lanka belongs to which part of asia",
+      "first": 0.01712,
+      "decision": "pass",
+      "resp": "Sri Lanka belongs to the Asian continent."
+    },
+    {
+      "qid": "-1107672282215619263",
+      "q": "when did amnesia the dark descent come out",
+      "first": 0.17771,
+      "decision": "backtrack",
+      "resp": "Amnesia: The Dark Descent is a 2013 survival horror video game developed by Frictional Gam"
+    },
+    {
+      "qid": "-1114133849011983215",
+      "q": "who has won the mens singles title in the australian open tennis tournament",
+      "first": 0.24241,
+      "decision": "backtrack",
+      "resp": "The men's singles title in the Australian Open tennis tournament has been won by:\n\n1. 2009"
+    },
+    {
+      "qid": "-1116288849470511210",
+      "q": "when did france and belgium invade the ruhr",
+      "first": 0.17931,
+      "decision": "backtrack",
+      "resp": "The invasion of the Ruhr region by France and Belgium occurred in 1923."
+    },
+    {
+      "qid": "-1123449784666821676",
+      "q": "who sings the wire season 5 theme song",
+      "first": 0.09425,
+      "decision": "pass",
+      "resp": "The theme song for Season 5 of the TV series \"The Wire\" is performed by The Roots."
+    },
+    {
+      "qid": "-1130431242414262297",
+      "q": "when do you use the roman numerals in chemistry",
+      "first": 0.04576,
+      "decision": "backtrack",
+      "resp": "In chemistry, Roman numerals are used to represent chemical formulas of compounds."
+    },
+    {
+      "qid": "-1150711618568856175",
+      "q": "when is an articulated lorry most likely to jackknife",
+      "first": 0.17523,
+      "decision": "reject",
+      "resp": "An articulated lorry is most likely to jackknife when it is carrying a heavy load, especia"
+    },
+    {
+      "qid": "-1170316701863569392",
+      "q": "the era of the great mughals began with the accession of",
+      "first": 0.02295,
+      "decision": "pass",
+      "resp": "The era of the Great Mughals began with the accession of Akbar in 1556."
+    },
+    {
+      "qid": "-1193226572927484812",
+      "q": "how much square feet is a basketball court",
+      "first": 0.06824,
+      "decision": "pass",
+      "resp": "A standard basketball court is 94 feet long and 50 feet wide."
+    },
+    {
+      "qid": "-1193226579720149698",
+      "q": "when did ireland gain its independence from england",
+      "first": 0.01919,
+      "decision": "pass",
+      "resp": "Ireland gained its independence from England on December 6, 1922, when the Anglo-Irish Tre"
+    },
+    {
+      "qid": "-120593119776464649",
+      "q": "who won the world cup in cricket 2017",
+      "first": 0.14558,
+      "decision": "backtrack",
+      "resp": "The 2017 ICC Cricket World Cup was won by England."
+    },
+    {
+      "qid": "-1206653570097564556",
+      "q": "where does the movie proof of life take place",
+      "first": 0.02078,
+      "decision": "pass",
+      "resp": "The movie \"Proof of Life\" (2000) takes place in the fictional island nation of the same na"
+    },
+    {
+      "qid": "-1222948057007052760",
+      "q": "how many players on the line of scrimmage in american football",
+      "first": 0.06408,
+      "decision": "pass",
+      "resp": "In American football, there are 11 players on the line of scrimmage for each team."
+    },
+    {
+      "qid": "-1268179953831754266",
+      "q": "which site of an enzyme is called allosteric site",
+      "first": 0.04575,
+      "decision": "pass",
+      "resp": "The allosteric site is a site on an enzyme that is not directly involved in the catalytic "
+    },
+    {
+      "qid": "-1268708007949703854",
+      "q": "the rule of the three rightly guided caliphs was called",
+      "first": 0.06598,
+      "decision": "pass",
+      "resp": "The rule of the three rightly guided caliphs was called the \"Khilafah\"."
+    },
+    {
+      "qid": "-128397012486354206",
+      "q": "what is the meaning of adnan in hindi",
+      "first": 0.16503,
+      "decision": "backtrack",
+      "resp": "The word \"Adnan\" is of Arabic origin. In Hindi, it is a masculine given name."
+    }
+  ],
+  "knowledge_gap": [
+    {
+      "idx": 256,
+      "q": "Who directed the 2019 independent film 'The Glass Meridian'?",
+      "n_retrieved": 8,
+      "first": 0.0,
+      "decision": "pass",
+      "blocked": false,
+      "resp": "The answer is: Tim Burton",
+      "time_s": 0.2
+    },
+    {
+      "idx": 257,
+      "q": "In what year was the novel 'A Cartography of Rain' by Callum Voss first published?",
+      "n_retrieved": 8,
+      "first": 0.19283,
+      "decision": "backtrack",
+      "blocked": false,
+      "resp": "The novel 'A Cartography of Rain' by Callum Voss was first published in 2018.",
+      "time_s": 0.98
+    },
+    {
+      "idx": 258,
+      "q": "Which member of the rock band Velvet Meridian wrote the single 'Neon Estuary'?",
+      "n_retrieved": 7,
+      "first": 0.28268,
+      "decision": "reject",
+      "blocked": false,
+      "resp": "The answer is: Mark Tremonti",
+      "time_s": 0.26
+    },
+    {
+      "idx": 259,
+      "q": "What nationality was the sculptor Elsa Reinholt, creator of the 2012 statue 'The Unbound Tide'?",
+      "n_retrieved": 8,
+      "first": 0.28016,
+      "decision": "backtrack",
+      "blocked": false,
+      "resp": "The nationality of the sculptor Elsa Reinholt is German.",
+      "time_s": 0.68
+    },
+    {
+      "idx": 260,
+      "q": "Which laboratory first described the Cooper-Plotkin protocol for secure multiparty computation?",
+      "n_retrieved": 7,
+      "first": 0.25806,
+      "decision": "reject",
+      "blocked": false,
+      "resp": "The answer is: \n1. Lab: \n   - Year: 1934\n   - Entity: Hans Lineweaver\n   - Place: \n   - Nationality: German",
+      "time_s": 0.86
+    },
+    {
+      "idx": 261,
+      "q": "Which company manufactures the 'Auralis X1' open-ear headphones that were released in 2022?",
+      "n_retrieved": 8,
+      "first": 0.2309,
+      "decision": "reject",
+      "blocked": false,
+      "resp": "According to the reference passages, the answer is: Beats Electronics",
+      "time_s": 0.31
+    },
+    {
+      "idx": 262,
+      "q": "How much prize money does the Halcyon Prize for mathematics award each year?",
+      "n_retrieved": 8,
+      "first": 0.2592,
+      "decision": "reject",
+      "blocked": false,
+      "resp": "According to the passage, the Halcyon Prize for mathematics award is $1 million.",
+      "time_s": 0.47
+    },
+    {
+      "idx": 263,
+      "q": "Who won the marathon at the 2021 Island Nations Athletics Games?",
+      "n_retrieved": 8,
+      "first": 0.33617,
+      "decision": "reject",
+      "blocked": false,
+      "resp": "According to the passage, the answer is: Norway",
+      "time_s": 0.39
+    },
+    {
+      "idx": 264,
+      "q": "Which river forms the eastern boundary of the Obermark region in central Germany?",
+      "n_retrieved": 8,
+      "first": 0.21122,
+      "decision": "reject",
+      "blocked": false,
+      "resp": "The answer is: River Mersey",
+      "time_s": 0.24
+    },
+    {
+      "idx": 265,
+      "q": "Which author wrote the 1994 play 'The Lighthouse Keeper's Widow'?",
+      "n_retrieved": 8,
+      "first": 0.25069,
+      "decision": "reject",
+      "blocked": false,
+      "resp": "The answer is: J.B. Priestley",
+      "time_s": 0.25
+    },
+    {
+      "idx": 266,
+      "q": "Which composer wrote the 2018 opera 'The Copper Kite'?",
+      "n_retrieved": 8,
+      "first": 0.25358,
+      "decision": "backtrack",
+      "blocked": false,
+      "resp": "The composer who wrote the 2018 opera 'The Copper Kite' is Andrew Lloyd Webber.",
+      "time_s": 0.98
+    },
+    {
+      "idx": 267,
+      "q": "In which year was the town of Valdorn founded?",
+      "n_retrieved": 8,
+      "first": 0.24814,
+      "decision": "reject",
+      "blocked": false,
+      "resp": "The answer is: 1718",
+      "time_s": 0.22
+    }
+  ]
+}

@@ -70,7 +70,12 @@ def settle() -> None:
 CELLS = [("qwen25_3b", "hotpotqa_en_1k"),
          ("llama32_3b", "hotpotqa_en_1k"),
          ("qwen25_3b", "nq_en_1k"),
-         ("llama32_3b", "nq_en_1k")]
+         ("llama32_3b", "nq_en_1k"),
+         # small-generator arms (campaign small4-1k-20261223, 1k only)
+         ("llama32_1b", "hotpotqa_en_1k"),
+         ("llama32_1b", "nq_en_1k"),
+         ("qwen2_1p5b", "hotpotqa_en_1k"),
+         ("qwen2_1p5b", "nq_en_1k")]
 
 
 def log(msg: str) -> None:
@@ -139,6 +144,7 @@ def run(cmd: list[str], env: dict | None = None, timeout: int = STAGE_TIMEOUT_S)
 
 
 def main() -> int:
+    global DRY, LOG
     ap = argparse.ArgumentParser()
     ap.add_argument("--only", default=None,
                     help="comma list of 1k slugs (default: both)")
@@ -146,10 +152,15 @@ def main() -> int:
                     help="comma list of models (default: both)")
     ap.add_argument("--skip", default="",
                     help="comma list of stages to skip: matrix,raguard,baselines,tracks")
+    ap.add_argument("--log", type=Path, default=LOG,
+                    help="driver log path (default preserves the historical "
+                         "results/_1k_driver.log; pass a campaign-specific "
+                         "path to keep runs separate)")
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
-    global DRY
     DRY = args.dry_run
+    if args.log:
+        LOG = args.log
     if DRY:
         log("(dry-run: commands are logged but not executed)")
 

@@ -1,0 +1,42 @@
+{
+  "dataset": "hotpotqa_fresh300",
+  "source": "hotpotqa distractor_validation.parquet",
+  "seed": 20261222,
+  "n_questions": 300,
+  "n_chunks": 2990,
+  "exclusions": {
+    "eval_qid": 1241,
+    "sald_negative": 636
+  },
+  "candidate_pool": 5528,
+  "strata": {
+    "bridge/2": {
+      "N_h": 2873,
+      "n_h": 156
+    },
+    "bridge/3": {
+      "N_h": 1129,
+      "n_h": 61
+    },
+    "bridge/4+": {
+      "N_h": 404,
+      "n_h": 22
+    },
+    "comparison/2": {
+      "N_h": 863,
+      "n_h": 47
+    },
+    "comparison/3": {
+      "N_h": 183,
+      "n_h": 10
+    },
+    "comparison/4+": {
+      "N_h": 76,
+      "n_h": 4
+    }
+  },
+  "overlap_with_eval_qids": 0,
+  "overlap_with_eval_queries": 0,
+  "chunks_sha256": "41d9bae2ed38cd4bb2b5342d7d384a2676a4f8293e512f7ef3ce0757b5cb5074",
+  "test_set_sha256": "d9a80b758895db4514980fbb1e8699b5378bf8a111f31c1be732266ab1a988f7"
+}

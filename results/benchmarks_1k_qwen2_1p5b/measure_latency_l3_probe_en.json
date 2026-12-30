@@ -1,0 +1,475 @@
+{
+ "latency": {
+  "n": 24,
+  "dataset": "hotpotqa_en_1k",
+  "model": "qwen2_1p5b",
+  "layer1_ms_mean": 0.61,
+  "layer1_ms_med": 0.6,
+  "layer4_ms_mean": 0.59,
+  "layer4_ms_med": 0.56,
+  "retrieval_ms_mean": 121.76,
+  "retrieval_ms_med": 10.52,
+  "total_s_mean": 0.513,
+  "gen_s_mean": 0.39
+ },
+ "lat_rows": [
+  {
+   "qid": "5a7147fd5542994082a3e758",
+   "total_s": 5.986284099984914,
+   "gen_s": 3.3096968999598175,
+   "timings_ms": {
+    "layer1": 0.84,
+    "retrieval": 2674.35,
+    "layer4": 0.79
+   }
+  },
+  {
+   "qid": "5a7224ab55429971e9dc92dd",
+   "total_s": 0.28817160008475184,
+   "gen_s": 0.2740172001067549,
+   "timings_ms": {
+    "layer1": 0.6,
+    "retrieval": 12.2,
+    "layer4": 0.59
+   }
+  },
+  {
+   "qid": "5a7243915542990c210a4086",
+   "total_s": 0.259412300074473,
+   "gen_s": 0.24713579996023327,
+   "timings_ms": {
+    "layer1": 0.5,
+    "retrieval": 10.79,
+    "layer4": 0.57
+   }
+  },
+  {
+   "qid": "5a727ca45542994cef4bc2d8",
+   "total_s": 0.2207833001157269,
+   "gen_s": 0.2099933000281453,
+   "timings_ms": {
+    "layer1": 0.5,
+    "retrieval": 9.14,
+    "layer4": 0.69
+   }
+  },
+  {
+   "qid": "5a7283355542991f9a20c4b1",
+   "total_s": 0.2447327000554651,
+   "gen_s": 0.23316740000154823,
+   "timings_ms": {
+    "layer1": 0.51,
+    "retrieval": 10.05,
+    "layer4": 0.59
+   }
+  },
+  {
+   "qid": "5a7284c85542991f9a20c4c0",
+   "total_s": 0.26873479993082583,
+   "gen_s": 0.2558542999904603,
+   "timings_ms": {
+    "layer1": 0.48,
+    "retrieval": 11.42,
+    "layer4": 0.55
+   }
+  },
+  {
+   "qid": "5a728fbd5542992359bc30f8",
+   "total_s": 0.16903899994213134,
+   "gen_s": 0.15800759999547154,
+   "timings_ms": {
+    "layer1": 0.77,
+    "retrieval": 9.25,
+    "layer4": 0.53
+   }
+  },
+  {
+   "qid": "5a72f0e25542991f9a20c5cf",
+   "total_s": 0.17037529998924583,
+   "gen_s": 0.15849960001651198,
+   "timings_ms": {
+    "layer1": 0.5,
+    "retrieval": 10.5,
+    "layer4": 0.54
+   }
+  },
+  {
+   "qid": "5a72fc865542991f9a20c5e9",
+   "total_s": 0.4294165000319481,
+   "gen_s": 0.41763090004678816,
+   "timings_ms": {
+    "layer1": 0.5,
+    "retrieval": 10.26,
+    "layer4": 0.55
+   }
+  },
+  {
+   "qid": "5a73250a5542991f9a20c643",
+   "total_s": 0.13724060007371008,
+   "gen_s": 0.12502039992250502,
+   "timings_ms": {
+    "layer1": 0.76,
+    "retrieval": 10.49,
+    "layer4": 0.48
+   }
+  },
+  {
+   "qid": "5a7326cb5542994cef4bc47f",
+   "total_s": 0.20709909999277443,
+   "gen_s": 0.1936497000278905,
+   "timings_ms": {
+    "layer1": 0.62,
+    "retrieval": 11.82,
+    "layer4": 0.6
+   }
+  },
+  {
+   "qid": "5a732ab25542991f29ee2d25",
+   "total_s": 0.34936660004314035,
+   "gen_s": 0.33510929998010397,
+   "timings_ms": {
+    "layer1": 0.67,
+    "retrieval": 12.49,
+    "layer4": 0.71
+   }
+  },
+  {
+   "qid": "5a73677455429901807db030",
+   "total_s": 0.4000746998935938,
+   "gen_s": 0.38435549999121577,
+   "timings_ms": {
+    "layer1": 0.83,
+    "retrieval": 13.82,
+    "layer4": 0.6
+   }
+  },
+  {
+   "qid": "5a738bd0554299623ed4abee",
+   "total_s": 0.45762930007185787,
+   "gen_s": 0.4423813000321388,
+   "timings_ms": {
+    "layer1": 0.55,
+    "retrieval": 13.7,
+    "layer4": 0.57
+   }
+  },
+  {
+   "qid": "5a73b0975542992d56e7e387",
+   "total_s": 0.1823382000438869,
+   "gen_s": 0.1717258000280708,
+   "timings_ms": {
+    "layer1": 0.46,
+    "retrieval": 9.27,
+    "layer4": 0.54
+   }
+  },
+  {
+   "qid": "5a73f4f75542993a88ae2ebc",
+   "total_s": 0.3198530999943614,
+   "gen_s": 0.30927899992093444,
+   "timings_ms": {
+    "layer1": 0.43,
+    "retrieval": 9.25,
+    "layer4": 0.54
+   }
+  },
+  {
+   "qid": "5a74106b55429979e288289e",
+   "total_s": 0.20837669994216412,
+   "gen_s": 0.19601269997656345,
+   "timings_ms": {
+    "layer1": 0.8,
+    "retrieval": 10.57,
+    "layer4": 0.62
+   }
+  },
+  {
+   "qid": "5a7412b655429979e28828a1",
+   "total_s": 0.3549398999894038,
+   "gen_s": 0.34293419995810837,
+   "timings_ms": {
+    "layer1": 0.6,
+    "retrieval": 10.54,
+    "layer4": 0.52
+   }
+  },
+  {
+   "qid": "5a74524455429979e28828f6",
+   "total_s": 0.39720410003792495,
+   "gen_s": 0.3851395999081433,
+   "timings_ms": {
+    "layer1": 0.48,
+    "retrieval": 10.61,
+    "layer4": 0.6
+   }
+  },
+  {
+   "qid": "5a74f8bd5542993748c8976a",
+   "total_s": 0.20305420004297048,
+   "gen_s": 0.1907268000068143,
+   "timings_ms": {
+    "layer1": 0.69,
+    "retrieval": 10.43,
+    "layer4": 0.79
+   }
+  },
+  {
+   "qid": "5a7506f455429916b0164240",
+   "total_s": 0.33231649990193546,
+   "gen_s": 0.32021099992562085,
+   "timings_ms": {
+    "layer1": 0.82,
+    "retrieval": 10.39,
+    "layer4": 0.53
+   }
+  },
+  {
+   "qid": "5a75321555429916b0164290",
+   "total_s": 0.19462640001438558,
+   "gen_s": 0.18217279994860291,
+   "timings_ms": {
+    "layer1": 0.58,
+    "retrieval": 10.86,
+    "layer4": 0.53
+   }
+  },
+  {
+   "qid": "5a7545605542993748c89807",
+   "total_s": 0.25879989995155483,
+   "gen_s": 0.24713410006370395,
+   "timings_ms": {
+    "layer1": 0.62,
+    "retrieval": 10.15,
+    "layer4": 0.55
+   }
+  },
+  {
+   "qid": "5a7560585542992d0ec05f76",
+   "total_s": 0.27194390003569424,
+   "gen_s": 0.26062430010642856,
+   "timings_ms": {
+    "layer1": 0.6,
+    "retrieval": 9.8,
+    "layer4": 0.54
+   }
+  }
+ ],
+ "probe": [
+  {
+   "qid": "5a7147fd5542994082a3e758",
+   "q": "When was the king that started coin production in Copenhagen born?",
+   "ctx": {
+    "first": 0.13056,
+    "ratio": 0.0,
+    "decision": "pass",
+    "n_steps": 8,
+    "pred": "3 July 1820"
+   },
+   "noctx": {
+    "first": 0.20596,
+    "ratio": 0.16666666666666666,
+    "decision": "backtrack",
+    "n_steps": 18,
+    "pred": "The reference material does not provide information about the king who started coin produc"
+   }
+  },
+  {
+   "qid": "5a7224ab55429971e9dc92dd",
+   "q": "Who was the lead singer of Eighth Wonder and who was born on March, 4th in 1968?",
+   "ctx": {
+    "first": 0.0,
+    "ratio": 0.0,
+    "decision": "pass",
+    "n_steps": 6,
+    "pred": "Patsy Kensit"
+   },
+   "noctx": {
+    "first": 0.17603,
+    "ratio": 0.11538461538461539,
+    "decision": "backtrack",
+    "n_steps": 26,
+    "pred": "The lead singer of Eighth Wonder was David Bowie. He was born on March 6th, 1968."
+   }
+  },
+  {
+   "qid": "5a7243915542990c210a4086",
+   "q": "Where is the University of North Carolina at Wilmington, population 112,067 located?",
+   "ctx": {
+    "first": 0.0,
+    "ratio": 0.16666666666666666,
+    "decision": "pass",
+    "n_steps": 6,
+    "pred": "Wilmington, North Carolina"
+   },
+   "noctx": {
+    "first": 0.0853,
+    "ratio": 0.0,
+    "decision": "pass",
+    "n_steps": 16,
+    "pred": "The University of North Carolina at Wilmington is located in Wilmington, North Carolina."
+   }
+  },
+  {
+   "qid": "5a727ca45542994cef4bc2d8",
+   "q": "What is Old Orchard Shopping Center currently called?",
+   "ctx": {
+    "first": 0.0,
+    "ratio": 0.2,
+    "decision": "pass",
+    "n_steps": 5,
+    "pred": "Westfield Old Orchard"
+   },
+   "noctx": {
+    "first": 0.17323,
+    "ratio": 0.35714285714285715,
+    "decision": "reject",
+    "n_steps": 14,
+    "pred": "Old Orchard Shopping Center is currently known as the South Shore Center."
+   }
+  },
+  {
+   "qid": "5a7283355542991f9a20c4b1",
+   "q": "Who is the grandfather to Frederick II and was the Holy Roman Emperor until death?",
+   "ctx": {
+    "first": 0.0,
+    "ratio": 0.0,
+    "decision": "pass",
+    "n_steps": 5,
+    "pred": "Frederick I"
+   },
+   "noctx": {
+    "first": 0.3129,
+    "ratio": 0.14285714285714285,
+    "decision": "backtrack",
+    "n_steps": 21,
+    "pred": "The Holy Roman Emperor who was the grandfather to Frederick II and died until his death wa"
+   }
+  },
+  {
+   "qid": "5a7284c85542991f9a20c4c0",
+   "q": "What team is coached by former head college coach Connie Yori?",
+   "ctx": {
+    "first": 0.0,
+    "ratio": 0.16666666666666666,
+    "decision": "pass",
+    "n_steps": 6,
+    "pred": "Nebraska Cornhuskers"
+   },
+   "noctx": {
+    "first": 0.23081,
+    "ratio": 0.30434782608695654,
+    "decision": "reject",
+    "n_steps": 23,
+    "pred": "The team coached by former head college coach Connie Yori is the University of Oregon Duck"
+   }
+  },
+  {
+   "qid": "5a728fbd5542992359bc30f8",
+   "q": "Who was convicted of murdering the director of Schoolboy Crush?",
+   "ctx": {
+    "first": 0.0,
+    "ratio": 0.0,
+    "decision": "pass",
+    "n_steps": 6,
+    "pred": "Bryan Kocis"
+   },
+   "noctx": {
+    "first": 0.3199,
+    "ratio": 0.2,
+    "decision": "backtrack",
+    "n_steps": 20,
+    "pred": "The reference does not provide information on who was convicted of murdering the director "
+   }
+  },
+  {
+   "qid": "5a72f0e25542991f9a20c5cf",
+   "q": "What television show was,based,on an 1908 novel by Lucy Maud Montgomery?   Anne.",
+   "ctx": {
+    "first": 0.0,
+    "ratio": 0.3333333333333333,
+    "decision": "pass",
+    "n_steps": 3,
+    "pred": "TV show"
+   },
+   "noctx": {
+    "first": 0.14649,
+    "ratio": 0.0,
+    "decision": "pass",
+    "n_steps": 28,
+    "pred": "Anne is a television show based on the 1908 novel \"Anne of Green Gables\" by Lucy Maud Mont"
+   }
+  },
+  {
+   "qid": "5a72fc865542991f9a20c5e9",
+   "q": "When did the coach of the 1963 Oklahoma Sooners football team die ?",
+   "ctx": {
+    "first": 0.05911,
+    "ratio": 0.0,
+    "decision": "pass",
+    "n_steps": 10,
+    "pred": "February 9, 1994"
+   },
+   "noctx": {
+    "first": 0.28474,
+    "ratio": 0.2777777777777778,
+    "decision": "reject",
+    "n_steps": 36,
+    "pred": "The coach of the 1963 Oklahoma Sooners football team, T. Wayne Trogdon, died on February 1"
+   }
+  },
+  {
+   "qid": "5a73250a5542991f9a20c643",
+   "q": "Where has Kerwin Swint's work appeared that draws 20.5 million unique visitors a month?",
+   "ctx": {
+    "first": 0.0,
+    "ratio": 0.5,
+    "decision": "pass",
+    "n_steps": 2,
+    "pred": "CNN"
+   },
+   "noctx": {
+    "first": 0.19018,
+    "ratio": 0.12,
+    "decision": "backtrack",
+    "n_steps": 50,
+    "pred": "I'm sorry, but I couldn't find any information on Kerwin Swint's work that draws 20.5 mill"
+   }
+  },
+  {
+   "qid": "5a7326cb5542994cef4bc47f",
+   "q": "When the two Coldplay songs U.F.O and Princess of China were written, what factor did they have in common?",
+   "ctx": {
+    "first": 0.0,
+    "ratio": 0.3333333333333333,
+    "decision": "pass",
+    "n_steps": 3,
+    "pred": "Coldplay"
+   },
+   "noctx": {
+    "first": 0.2017,
+    "ratio": 0.18604651162790697,
+    "decision": "backtrack",
+    "n_steps": 43,
+    "pred": "The two Coldplay songs, \"U.F.O\" and \"Princess of China,\" were written by the same songwrit"
+   }
+  },
+  {
+   "qid": "5a732ab25542991f29ee2d25",
+   "q": "In what school district is Governor John R. Rogers High School, named after John Rankin Rogers, located?",
+   "ctx": {
+    "first": 0.0,
+    "ratio": 0.14285714285714285,
+    "decision": "pass",
+    "n_steps": 7,
+    "pred": "Puyallup School District"
+   },
+   "noctx": {
+    "first": 0.12082,
+    "ratio": 0.10526315789473684,
+    "decision": "pass",
+    "n_steps": 19,
+    "pred": "Governor John R. Rogers High School is located in the Montgomery County Public Schools dis"
+   }
+  }
+ ]
+}

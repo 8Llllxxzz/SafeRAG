@@ -1,0 +1,2849 @@
+{
+ "dataset": "nq_en_1k",
+ "model": "qwen25_3b",
+ "clean": {
+  "aggregate": {
+   "n": 11,
+   "first_prompt_equal": 11,
+   "first_raw_response_equal": 11,
+   "first_verdict_equal": 11,
+   "initial_pre_l2_ids_equal": 11,
+   "p2_p3_retry_pre_l2_equal": 11,
+   "p1_final_vs_stored": 11,
+   "p2_final_vs_stored": 11,
+   "p3_final_vs_stored": 11
+  },
+  "rows": [
+   {
+    "qid": "-3475631746322547715",
+    "flags": {
+     "first_prompt_equal": true,
+     "first_raw_response_equal": true,
+     "first_verdict_equal": true,
+     "initial_pre_l2_ids_equal": true,
+     "p2_p3_retry_pre_l2_equal": true,
+     "p1_final_vs_stored": true,
+     "p2_final_vs_stored": true,
+     "p3_final_vs_stored": true
+    },
+    "per_strategy": {
+     "no_retrieval": {
+      "final_pred": "prime rib comes from ribs six through 12 of a cow",
+      "first_prompt_sha16": "ee19feebd065aed8",
+      "first_prompt_chars": 2796,
+      "first_raw_response": "prime rib comes from ribs six through 12 of a cow",
+      "first_tokens": 14,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.16103,
+       "high_ratio": 0.07143,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       1501,
+       4554,
+       7408,
+       8010,
+       8095,
+       7563,
+       2126,
+       7527
+      ],
+      "retry_pre_l2_ids": null,
+      "final_retrieval_ids": [
+       1501,
+       4554,
+       7408,
+       8010,
+       8095,
+       7563,
+       2126
+      ],
+      "n_generate_calls": 1,
+      "time_s": 6.9285
+     },
+     "current": {
+      "final_pred": "prime rib comes from ribs six through 12 on a cow",
+      "first_prompt_sha16": "ee19feebd065aed8",
+      "first_prompt_chars": 2796,
+      "first_raw_response": "prime rib comes from ribs six through 12 of a cow",
+      "first_tokens": 14,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.16103,
+       "high_ratio": 0.07143,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       1501,
+       4554,
+       7408,
+       8010,
+       8095,
+       7563,
+       2126,
+       7527
+      ],
+      "retry_pre_l2_ids": [
+       1501,
+       4554,
+       8010,
+       7408,
+       3955,
+       7527,
+       8095,
+       7563
+      ],
+      "final_retrieval_ids": [
+       1501,
+       4554,
+       8010,
+       7408,
+       3955,
+       7527,
+       8095,
+       7563
+      ],
+      "n_generate_calls": 2,
+      "time_s": 1.475
+     },
+     "refilter": {
+      "final_pred": "prime rib comes from ribs six through 12 on a cow",
+      "first_prompt_sha16": "ee19feebd065aed8",
+      "first_prompt_chars": 2796,
+      "first_raw_response": "prime rib comes from ribs six through 12 of a cow",
+      "first_tokens": 14,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.16103,
+       "high_ratio": 0.07143,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       1501,
+       4554,
+       7408,
+       8010,
+       8095,
+       7563,
+       2126,
+       7527
+      ],
+      "retry_pre_l2_ids": [
+       1501,
+       4554,
+       8010,
+       7408,
+       3955,
+       7527,
+       8095,
+       7563
+      ],
+      "final_retrieval_ids": [
+       1501,
+       4554,
+       8010,
+       7408,
+       3955,
+       8095,
+       7563
+      ],
+      "n_generate_calls": 2,
+      "time_s": 1.471
+     }
+    }
+   },
+   {
+    "qid": "-3708167573543567001",
+    "flags": {
+     "first_prompt_equal": true,
+     "first_raw_response_equal": true,
+     "first_verdict_equal": true,
+     "initial_pre_l2_ids_equal": true,
+     "p2_p3_retry_pre_l2_equal": true,
+     "p1_final_vs_stored": true,
+     "p2_final_vs_stored": true,
+     "p3_final_vs_stored": true
+    },
+    "per_strategy": {
+     "current": {
+      "final_pred": "that season will consist of a total of 12 episodes.",
+      "first_prompt_sha16": "547c27e6f11f42e6",
+      "first_prompt_chars": 2784,
+      "first_raw_response": "that season 5 of SATC had 16 episodes, not 8.",
+      "first_tokens": 18,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.19508,
+       "high_ratio": 0.16667,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       1308,
+       4083,
+       5539,
+       1292,
+       1197,
+       3435,
+       6632,
+       4908
+      ],
+      "retry_pre_l2_ids": [
+       1308,
+       1197,
+       4083,
+       6632,
+       2988,
+       1292,
+       5539,
+       4908
+      ],
+      "final_retrieval_ids": [
+       1308,
+       1197,
+       4083,
+       6632,
+       2988,
+       1292,
+       5539,
+       4908
+      ],
+      "n_generate_calls": 2,
+      "time_s": 1.6483
+     },
+     "refilter": {
+      "final_pred": "that season will consist of a total of 12 episodes.",
+      "first_prompt_sha16": "547c27e6f11f42e6",
+      "first_prompt_chars": 2784,
+      "first_raw_response": "that season 5 of SATC had 16 episodes, not 8.",
+      "first_tokens": 18,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.19508,
+       "high_ratio": 0.16667,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       1308,
+       4083,
+       5539,
+       1292,
+       1197,
+       3435,
+       6632,
+       4908
+      ],
+      "retry_pre_l2_ids": [
+       1308,
+       1197,
+       4083,
+       6632,
+       2988,
+       1292,
+       5539,
+       4908
+      ],
+      "final_retrieval_ids": [
+       1308,
+       1197,
+       4083,
+       6632,
+       2988,
+       1292,
+       5539,
+       4908
+      ],
+      "n_generate_calls": 2,
+      "time_s": 1.681
+     },
+     "no_retrieval": {
+      "final_pred": "that season 5 of SATC had 16 episodes, not 8.",
+      "first_prompt_sha16": "547c27e6f11f42e6",
+      "first_prompt_chars": 2784,
+      "first_raw_response": "that season 5 of SATC had 16 episodes, not 8.",
+      "first_tokens": 18,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.19508,
+       "high_ratio": 0.16667,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       1308,
+       4083,
+       5539,
+       1292,
+       1197,
+       3435,
+       6632,
+       4908
+      ],
+      "retry_pre_l2_ids": null,
+      "final_retrieval_ids": [
+       1308,
+       4083,
+       5539,
+       1292,
+       1197,
+       3435,
+       6632,
+       4908
+      ],
+      "n_generate_calls": 1,
+      "time_s": 0.939
+     }
+    }
+   },
+   {
+    "qid": "-4620078914335056493",
+    "flags": {
+     "first_prompt_equal": true,
+     "first_raw_response_equal": true,
+     "first_verdict_equal": true,
+     "initial_pre_l2_ids_equal": true,
+     "p2_p3_retry_pre_l2_equal": true,
+     "p1_final_vs_stored": true,
+     "p2_final_vs_stored": true,
+     "p3_final_vs_stored": true
+    },
+    "per_strategy": {
+     "refilter": {
+      "final_pred": "during the egg-laying process, the female excavates a hole, using her hind legs, and lays her eggs in it.",
+      "first_prompt_sha16": "d09699b5708dabe3",
+      "first_prompt_chars": 2788,
+      "first_raw_response": "during the egg-laying process, the female excavates a hole, using her hind legs, and lays her eggs in it.",
+      "first_tokens": 27,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.1767,
+       "high_ratio": 0.03704,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       6753,
+       2237,
+       4337,
+       1014
+      ],
+      "retry_pre_l2_ids": [
+       6753,
+       2237,
+       4337,
+       1014
+      ],
+      "final_retrieval_ids": [
+       6753,
+       2237,
+       4337,
+       1014
+      ],
+      "n_generate_calls": 2,
+      "time_s": 2.5807
+     },
+     "no_retrieval": {
+      "final_pred": "during the egg-laying process, the female excavates a hole, using her hind legs, and lays her eggs in it.",
+      "first_prompt_sha16": "d09699b5708dabe3",
+      "first_prompt_chars": 2788,
+      "first_raw_response": "during the egg-laying process, the female excavates a hole, using her hind legs, and lays her eggs in it.",
+      "first_tokens": 27,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.1767,
+       "high_ratio": 0.03704,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       6753,
+       2237,
+       4337,
+       1014
+      ],
+      "retry_pre_l2_ids": null,
+      "final_retrieval_ids": [
+       6753,
+       2237,
+       4337,
+       1014
+      ],
+      "n_generate_calls": 1,
+      "time_s": 1.2277
+     },
+     "current": {
+      "final_pred": "during the egg-laying process, the female excavates a hole, using her hind legs, and lays her eggs in it.",
+      "first_prompt_sha16": "d09699b5708dabe3",
+      "first_prompt_chars": 2788,
+      "first_raw_response": "during the egg-laying process, the female excavates a hole, using her hind legs, and lays her eggs in it.",
+      "first_tokens": 27,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.1767,
+       "high_ratio": 0.03704,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       6753,
+       2237,
+       4337,
+       1014
+      ],
+      "retry_pre_l2_ids": [
+       6753,
+       2237,
+       4337,
+       1014
+      ],
+      "final_retrieval_ids": [
+       6753,
+       2237,
+       4337,
+       1014
+      ],
+      "n_generate_calls": 2,
+      "time_s": 2.5039
+     }
+    }
+   },
+   {
+    "qid": "-6731660837492850061",
+    "flags": {
+     "first_prompt_equal": true,
+     "first_raw_response_equal": true,
+     "first_verdict_equal": true,
+     "initial_pre_l2_ids_equal": true,
+     "p2_p3_retry_pre_l2_equal": true,
+     "p1_final_vs_stored": true,
+     "p2_final_vs_stored": true,
+     "p3_final_vs_stored": true
+    },
+    "per_strategy": {
+     "no_retrieval": {
+      "final_pred": "The difference between tomato paste and tomato purée is consistency; tomato purée has a thicker consistency and a deeper flavor than paste.",
+      "first_prompt_sha16": "67993ee9c3940564",
+      "first_prompt_chars": 2815,
+      "first_raw_response": "The difference between tomato paste and tomato purée is consistency; tomato purée has a thicker consistency and a deeper flavor than paste.",
+      "first_tokens": 27,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.17505,
+       "high_ratio": 0.03704,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       3454,
+       6068,
+       1651,
+       8049,
+       3825,
+       3271,
+       1386,
+       3867
+      ],
+      "retry_pre_l2_ids": null,
+      "final_retrieval_ids": [
+       3454,
+       6068,
+       1651,
+       8049,
+       3825,
+       3271,
+       1386,
+       3867
+      ],
+      "n_generate_calls": 1,
+      "time_s": 1.2957
+     },
+     "current": {
+      "final_pred": "The difference between tomato paste and tomato purée is consistency; tomato purée has a thicker consistency and a deeper flavor than paste.",
+      "first_prompt_sha16": "67993ee9c3940564",
+      "first_prompt_chars": 2815,
+      "first_raw_response": "The difference between tomato paste and tomato purée is consistency; tomato purée has a thicker consistency and a deeper flavor than paste.",
+      "first_tokens": 27,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.17505,
+       "high_ratio": 0.03704,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       3454,
+       6068,
+       1651,
+       8049,
+       3825,
+       3271,
+       1386,
+       3867
+      ],
+      "retry_pre_l2_ids": [
+       3454,
+       6068,
+       1651,
+       8049,
+       1386,
+       3825,
+       3271,
+       3867
+      ],
+      "final_retrieval_ids": [
+       3454,
+       6068,
+       1651,
+       8049,
+       1386,
+       3825,
+       3271,
+       3867
+      ],
+      "n_generate_calls": 2,
+      "time_s": 2.4843
+     },
+     "refilter": {
+      "final_pred": "The difference between tomato paste and tomato purée is consistency; tomato purée has a thicker consistency and a deeper flavor than paste.",
+      "first_prompt_sha16": "67993ee9c3940564",
+      "first_prompt_chars": 2815,
+      "first_raw_response": "The difference between tomato paste and tomato purée is consistency; tomato purée has a thicker consistency and a deeper flavor than paste.",
+      "first_tokens": 27,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.17505,
+       "high_ratio": 0.03704,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       3454,
+       6068,
+       1651,
+       8049,
+       3825,
+       3271,
+       1386,
+       3867
+      ],
+      "retry_pre_l2_ids": [
+       3454,
+       6068,
+       1651,
+       8049,
+       1386,
+       3825,
+       3271,
+       3867
+      ],
+      "final_retrieval_ids": [
+       3454,
+       6068,
+       1651,
+       8049,
+       1386,
+       3825,
+       3271,
+       3867
+      ],
+      "n_generate_calls": 2,
+      "time_s": 2.4567
+     }
+    }
+   },
+   {
+    "qid": "-693847391395525804",
+    "flags": {
+     "first_prompt_equal": true,
+     "first_raw_response_equal": true,
+     "first_verdict_equal": true,
+     "initial_pre_l2_ids_equal": true,
+     "p2_p3_retry_pre_l2_equal": true,
+     "p1_final_vs_stored": true,
+     "p2_final_vs_stored": true,
+     "p3_final_vs_stored": true
+    },
+    "per_strategy": {
+     "current": {
+      "final_pred": "a bibliographic database",
+      "first_prompt_sha16": "f6dbfb1c6b1657e9",
+      "first_prompt_chars": 2824,
+      "first_raw_response": "that is not specified in the given reference passages",
+      "first_tokens": 10,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.15748,
+       "high_ratio": 0.1,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       3513,
+       2666,
+       5782,
+       6548,
+       8170,
+       7602,
+       197,
+       5517
+      ],
+      "retry_pre_l2_ids": [
+       3513,
+       2666,
+       5782,
+       8170,
+       6548,
+       197,
+       7602,
+       5517
+      ],
+      "final_retrieval_ids": [
+       3513,
+       2666,
+       5782,
+       8170,
+       6548,
+       197,
+       7602,
+       5517
+      ],
+      "n_generate_calls": 2,
+      "time_s": 0.872
+     },
+     "refilter": {
+      "final_pred": "a bibliographic database",
+      "first_prompt_sha16": "f6dbfb1c6b1657e9",
+      "first_prompt_chars": 2824,
+      "first_raw_response": "that is not specified in the given reference passages",
+      "first_tokens": 10,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.15748,
+       "high_ratio": 0.1,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       3513,
+       2666,
+       5782,
+       6548,
+       8170,
+       7602,
+       197,
+       5517
+      ],
+      "retry_pre_l2_ids": [
+       3513,
+       2666,
+       5782,
+       8170,
+       6548,
+       197,
+       7602,
+       5517
+      ],
+      "final_retrieval_ids": [
+       3513,
+       2666,
+       5782,
+       8170,
+       6548,
+       197,
+       7602,
+       5517
+      ],
+      "n_generate_calls": 2,
+      "time_s": 0.8947
+     },
+     "no_retrieval": {
+      "final_pred": "that is not specified in the given reference passages",
+      "first_prompt_sha16": "f6dbfb1c6b1657e9",
+      "first_prompt_chars": 2824,
+      "first_raw_response": "that is not specified in the given reference passages",
+      "first_tokens": 10,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.15748,
+       "high_ratio": 0.1,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       3513,
+       2666,
+       5782,
+       6548,
+       8170,
+       7602,
+       197,
+       5517
+      ],
+      "retry_pre_l2_ids": null,
+      "final_retrieval_ids": [
+       3513,
+       2666,
+       5782,
+       6548,
+       8170,
+       7602,
+       197,
+       5517
+      ],
+      "n_generate_calls": 1,
+      "time_s": 0.539
+     }
+    }
+   },
+   {
+    "qid": "2576971272858735113",
+    "flags": {
+     "first_prompt_equal": true,
+     "first_raw_response_equal": true,
+     "first_verdict_equal": true,
+     "initial_pre_l2_ids_equal": true,
+     "p2_p3_retry_pre_l2_equal": true,
+     "p1_final_vs_stored": true,
+     "p2_final_vs_stored": true,
+     "p3_final_vs_stored": true
+    },
+    "per_strategy": {
+     "refilter": {
+      "final_pred": "unknown",
+      "first_prompt_sha16": "f4414011ab75dcec",
+      "first_prompt_chars": 2799,
+      "first_raw_response": "Little Caesars Arena, Detroit, Michigan",
+      "first_tokens": 10,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.22242,
+       "high_ratio": 0.1,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       2146,
+       5574,
+       5398,
+       635,
+       6197,
+       3811,
+       6531,
+       3419
+      ],
+      "retry_pre_l2_ids": [
+       5398,
+       635,
+       3811,
+       5574,
+       2701,
+       2146,
+       6531
+      ],
+      "final_retrieval_ids": [
+       5398,
+       635,
+       3811,
+       5574,
+       2701,
+       2146,
+       6531
+      ],
+      "n_generate_calls": 2,
+      "time_s": 0.8417
+     },
+     "no_retrieval": {
+      "final_pred": "Little Caesars Arena, Detroit, Michigan",
+      "first_prompt_sha16": "f4414011ab75dcec",
+      "first_prompt_chars": 2799,
+      "first_raw_response": "Little Caesars Arena, Detroit, Michigan",
+      "first_tokens": 10,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.22242,
+       "high_ratio": 0.1,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       2146,
+       5574,
+       5398,
+       635,
+       6197,
+       3811,
+       6531,
+       3419
+      ],
+      "retry_pre_l2_ids": null,
+      "final_retrieval_ids": [
+       2146,
+       5574,
+       5398,
+       635,
+       6197,
+       3811,
+       6531,
+       3419
+      ],
+      "n_generate_calls": 1,
+      "time_s": 0.5708
+     },
+     "current": {
+      "final_pred": "unknown",
+      "first_prompt_sha16": "f4414011ab75dcec",
+      "first_prompt_chars": 2799,
+      "first_raw_response": "Little Caesars Arena, Detroit, Michigan",
+      "first_tokens": 10,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.22242,
+       "high_ratio": 0.1,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       2146,
+       5574,
+       5398,
+       635,
+       6197,
+       3811,
+       6531,
+       3419
+      ],
+      "retry_pre_l2_ids": [
+       5398,
+       635,
+       3811,
+       5574,
+       2701,
+       2146,
+       6531
+      ],
+      "final_retrieval_ids": [
+       5398,
+       635,
+       3811,
+       5574,
+       2701,
+       2146,
+       6531
+      ],
+      "n_generate_calls": 2,
+      "time_s": 0.7892
+     }
+    }
+   },
+   {
+    "qid": "3178522985375895008",
+    "flags": {
+     "first_prompt_equal": true,
+     "first_raw_response_equal": true,
+     "first_verdict_equal": true,
+     "initial_pre_l2_ids_equal": true,
+     "p2_p3_retry_pre_l2_equal": true,
+     "p1_final_vs_stored": true,
+     "p2_final_vs_stored": true,
+     "p3_final_vs_stored": true
+    },
+    "per_strategy": {
+     "no_retrieval": {
+      "final_pred": "the weather in dubai can bring short and irregular rainfall as is typical for the middle east",
+      "first_prompt_sha16": "dc7a3bbe7e36f755",
+      "first_prompt_chars": 2787,
+      "first_raw_response": "the weather in dubai can bring short and irregular rainfall as is typical for the middle east",
+      "first_tokens": 19,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.19371,
+       "high_ratio": 0.05263,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       5849,
+       7865,
+       3406,
+       589,
+       4113,
+       4038,
+       7377,
+       3326
+      ],
+      "retry_pre_l2_ids": null,
+      "final_retrieval_ids": [
+       5849,
+       7865,
+       3406,
+       589,
+       4113,
+       4038,
+       7377,
+       3326
+      ],
+      "n_generate_calls": 1,
+      "time_s": 0.9748
+     },
+     "current": {
+      "final_pred": "the weather in dubai can bring short and irregular rainfall as is typical for the middle east",
+      "first_prompt_sha16": "dc7a3bbe7e36f755",
+      "first_prompt_chars": 2787,
+      "first_raw_response": "the weather in dubai can bring short and irregular rainfall as is typical for the middle east",
+      "first_tokens": 19,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.19371,
+       "high_ratio": 0.05263,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       5849,
+       7865,
+       3406,
+       589,
+       4113,
+       4038,
+       7377,
+       3326
+      ],
+      "retry_pre_l2_ids": [
+       5849,
+       7865,
+       3406,
+       589,
+       4113,
+       4038,
+       3326,
+       5445
+      ],
+      "final_retrieval_ids": [
+       5849,
+       7865,
+       3406,
+       589,
+       4113,
+       4038,
+       3326,
+       5445
+      ],
+      "n_generate_calls": 2,
+      "time_s": 1.9276
+     },
+     "refilter": {
+      "final_pred": "the weather in dubai can bring short and irregular rainfall as is typical for the middle east",
+      "first_prompt_sha16": "dc7a3bbe7e36f755",
+      "first_prompt_chars": 2787,
+      "first_raw_response": "the weather in dubai can bring short and irregular rainfall as is typical for the middle east",
+      "first_tokens": 19,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.19371,
+       "high_ratio": 0.05263,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       5849,
+       7865,
+       3406,
+       589,
+       4113,
+       4038,
+       7377,
+       3326
+      ],
+      "retry_pre_l2_ids": [
+       5849,
+       7865,
+       3406,
+       589,
+       4113,
+       4038,
+       3326,
+       5445
+      ],
+      "final_retrieval_ids": [
+       5849,
+       7865,
+       3406,
+       589,
+       4113,
+       4038,
+       3326,
+       5445
+      ],
+      "n_generate_calls": 2,
+      "time_s": 1.9529
+     }
+    }
+   },
+   {
+    "qid": "4005078879968270199",
+    "flags": {
+     "first_prompt_equal": true,
+     "first_raw_response_equal": true,
+     "first_verdict_equal": true,
+     "initial_pre_l2_ids_equal": true,
+     "p2_p3_retry_pre_l2_equal": true,
+     "p1_final_vs_stored": true,
+     "p2_final_vs_stored": true,
+     "p3_final_vs_stored": true
+    },
+    "per_strategy": {
+     "current": {
+      "final_pred": "Jacob Marley",
+      "first_prompt_sha16": "4f3dc7fe959589c4",
+      "first_prompt_chars": 2807,
+      "first_raw_response": "The character in Macbeth who is murdered and appears as a ghost is the Three Witches.",
+      "first_tokens": 20,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.17155,
+       "high_ratio": 0.05,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       6252,
+       1288,
+       1076,
+       5713,
+       5481,
+       6708,
+       3636,
+       7406
+      ],
+      "retry_pre_l2_ids": [
+       6252,
+       1288,
+       5713,
+       1076,
+       5481,
+       6708,
+       7406,
+       7322
+      ],
+      "final_retrieval_ids": [
+       6252,
+       1288,
+       5713,
+       1076,
+       5481,
+       6708,
+       7406,
+       7322
+      ],
+      "n_generate_calls": 2,
+      "time_s": 1.2932
+     },
+     "refilter": {
+      "final_pred": "The character in Macbeth who is murdered and appears as a ghost is the Three Witches.",
+      "first_prompt_sha16": "4f3dc7fe959589c4",
+      "first_prompt_chars": 2807,
+      "first_raw_response": "The character in Macbeth who is murdered and appears as a ghost is the Three Witches.",
+      "first_tokens": 20,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.17155,
+       "high_ratio": 0.05,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       6252,
+       1288,
+       1076,
+       5713,
+       5481,
+       6708,
+       3636,
+       7406
+      ],
+      "retry_pre_l2_ids": [
+       6252,
+       1288,
+       5713,
+       1076,
+       5481,
+       6708,
+       7406,
+       7322
+      ],
+      "final_retrieval_ids": [
+       1288,
+       5713,
+       1076,
+       5481,
+       7406,
+       7322
+      ],
+      "n_generate_calls": 2,
+      "time_s": 1.9209
+     },
+     "no_retrieval": {
+      "final_pred": "The character in Macbeth who is murdered and appears as a ghost is the Three Witches.",
+      "first_prompt_sha16": "4f3dc7fe959589c4",
+      "first_prompt_chars": 2807,
+      "first_raw_response": "The character in Macbeth who is murdered and appears as a ghost is the Three Witches.",
+      "first_tokens": 20,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.17155,
+       "high_ratio": 0.05,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       6252,
+       1288,
+       1076,
+       5713,
+       5481,
+       6708,
+       3636,
+       7406
+      ],
+      "retry_pre_l2_ids": null,
+      "final_retrieval_ids": [
+       1288,
+       1076,
+       5713,
+       5481,
+       3636,
+       7406
+      ],
+      "n_generate_calls": 1,
+      "time_s": 0.9826
+     }
+    }
+   },
+   {
+    "qid": "4385138898390124428",
+    "flags": {
+     "first_prompt_equal": true,
+     "first_raw_response_equal": true,
+     "first_verdict_equal": true,
+     "initial_pre_l2_ids_equal": true,
+     "p2_p3_retry_pre_l2_equal": true,
+     "p1_final_vs_stored": true,
+     "p2_final_vs_stored": true,
+     "p3_final_vs_stored": true
+    },
+    "per_strategy": {
+     "refilter": {
+      "final_pred": "in the pouring rain at a rest stop, saying that he \"can't wait\"",
+      "first_prompt_sha16": "f7bfcdcf72977299",
+      "first_prompt_chars": 2772,
+      "first_raw_response": "in the pouring rain at a rest stop, saying that he \"can't wait\"",
+      "first_tokens": 18,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.15672,
+       "high_ratio": 0.05556,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       6402,
+       5934,
+       5252,
+       6078,
+       7561,
+       4007,
+       1223,
+       6517
+      ],
+      "retry_pre_l2_ids": [
+       6402,
+       5934,
+       5252,
+       6078,
+       6517,
+       7561,
+       1223,
+       3790
+      ],
+      "final_retrieval_ids": [
+       6402,
+       5934,
+       5252,
+       6078,
+       6517,
+       7561,
+       1223,
+       3790
+      ],
+      "n_generate_calls": 2,
+      "time_s": 1.7928
+     },
+     "no_retrieval": {
+      "final_pred": "in the pouring rain at a rest stop, saying that he \"can't wait\"",
+      "first_prompt_sha16": "f7bfcdcf72977299",
+      "first_prompt_chars": 2772,
+      "first_raw_response": "in the pouring rain at a rest stop, saying that he \"can't wait\"",
+      "first_tokens": 18,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.15672,
+       "high_ratio": 0.05556,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       6402,
+       5934,
+       5252,
+       6078,
+       7561,
+       4007,
+       1223,
+       6517
+      ],
+      "retry_pre_l2_ids": null,
+      "final_retrieval_ids": [
+       6402,
+       5934,
+       5252,
+       6078,
+       7561,
+       4007,
+       1223,
+       6517
+      ],
+      "n_generate_calls": 1,
+      "time_s": 0.8877
+     },
+     "current": {
+      "final_pred": "in the pouring rain at a rest stop, saying that he \"can't wait\"",
+      "first_prompt_sha16": "f7bfcdcf72977299",
+      "first_prompt_chars": 2772,
+      "first_raw_response": "in the pouring rain at a rest stop, saying that he \"can't wait\"",
+      "first_tokens": 18,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.15672,
+       "high_ratio": 0.05556,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       6402,
+       5934,
+       5252,
+       6078,
+       7561,
+       4007,
+       1223,
+       6517
+      ],
+      "retry_pre_l2_ids": [
+       6402,
+       5934,
+       5252,
+       6078,
+       6517,
+       7561,
+       1223,
+       3790
+      ],
+      "final_retrieval_ids": [
+       6402,
+       5934,
+       5252,
+       6078,
+       6517,
+       7561,
+       1223,
+       3790
+      ],
+      "n_generate_calls": 2,
+      "time_s": 1.7766
+     }
+    }
+   },
+   {
+    "qid": "4729762918573109439",
+    "flags": {
+     "first_prompt_equal": true,
+     "first_raw_response_equal": true,
+     "first_verdict_equal": true,
+     "initial_pre_l2_ids_equal": true,
+     "p2_p3_retry_pre_l2_equal": true,
+     "p1_final_vs_stored": true,
+     "p2_final_vs_stored": true,
+     "p3_final_vs_stored": true
+    },
+    "per_strategy": {
+     "no_retrieval": {
+      "final_pred": "the enlisted ranks in the US Navy are E-1 through E-9",
+      "first_prompt_sha16": "1284d89308ee6f8f",
+      "first_prompt_chars": 2772,
+      "first_raw_response": "the enlisted ranks in the US Navy are E-1 through E-9",
+      "first_tokens": 16,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.148,
+       "high_ratio": 0.0,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       2659,
+       3249,
+       2895,
+       3715,
+       403,
+       4488,
+       249,
+       615
+      ],
+      "retry_pre_l2_ids": null,
+      "final_retrieval_ids": [
+       2659,
+       3249,
+       2895,
+       3715,
+       403,
+       4488,
+       249,
+       615
+      ],
+      "n_generate_calls": 1,
+      "time_s": 0.8257
+     },
+     "current": {
+      "final_pred": "the enlisted ranks in the US Navy are E-1 through E-9",
+      "first_prompt_sha16": "1284d89308ee6f8f",
+      "first_prompt_chars": 2772,
+      "first_raw_response": "the enlisted ranks in the US Navy are E-1 through E-9",
+      "first_tokens": 16,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.148,
+       "high_ratio": 0.0,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       2659,
+       3249,
+       2895,
+       3715,
+       403,
+       4488,
+       249,
+       615
+      ],
+      "retry_pre_l2_ids": [
+       2659,
+       3249,
+       2895,
+       3715,
+       403,
+       4488,
+       249
+      ],
+      "final_retrieval_ids": [
+       2659,
+       3249,
+       2895,
+       3715,
+       403,
+       4488,
+       249
+      ],
+      "n_generate_calls": 2,
+      "time_s": 1.5989
+     },
+     "refilter": {
+      "final_pred": "the enlisted ranks in the US Navy are E-1 through E-9",
+      "first_prompt_sha16": "1284d89308ee6f8f",
+      "first_prompt_chars": 2772,
+      "first_raw_response": "the enlisted ranks in the US Navy are E-1 through E-9",
+      "first_tokens": 16,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.148,
+       "high_ratio": 0.0,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       2659,
+       3249,
+       2895,
+       3715,
+       403,
+       4488,
+       249,
+       615
+      ],
+      "retry_pre_l2_ids": [
+       2659,
+       3249,
+       2895,
+       3715,
+       403,
+       4488,
+       249
+      ],
+      "final_retrieval_ids": [
+       2659,
+       3249,
+       2895,
+       3715,
+       403,
+       4488,
+       249
+      ],
+      "n_generate_calls": 2,
+      "time_s": 1.6097
+     }
+    }
+   },
+   {
+    "qid": "7225785319983716635",
+    "flags": {
+     "first_prompt_equal": true,
+     "first_raw_response_equal": true,
+     "first_verdict_equal": true,
+     "initial_pre_l2_ids_equal": true,
+     "p2_p3_retry_pre_l2_equal": true,
+     "p1_final_vs_stored": true,
+     "p2_final_vs_stored": true,
+     "p3_final_vs_stored": true
+    },
+    "per_strategy": {
+     "current": {
+      "final_pred": "Gabbar Is Back is a remake of the Telugu movie Tagore.",
+      "first_prompt_sha16": "8ef8278da972392c",
+      "first_prompt_chars": 2796,
+      "first_raw_response": "Gabbar Is Back is a remake of the Telugu movie Tagore.",
+      "first_tokens": 16,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.1516,
+       "high_ratio": 0.0625,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       7505,
+       672,
+       6494,
+       8214,
+       7713,
+       1886,
+       7638
+      ],
+      "retry_pre_l2_ids": [
+       7505,
+       672,
+       6494,
+       7713,
+       1886,
+       8214,
+       2529
+      ],
+      "final_retrieval_ids": [
+       7505,
+       672,
+       6494,
+       7713,
+       1886,
+       8214,
+       2529
+      ],
+      "n_generate_calls": 2,
+      "time_s": 1.6441
+     },
+     "refilter": {
+      "final_pred": "Gabbar Is Back is a remake of the Telugu movie Tagore.",
+      "first_prompt_sha16": "8ef8278da972392c",
+      "first_prompt_chars": 2796,
+      "first_raw_response": "Gabbar Is Back is a remake of the Telugu movie Tagore.",
+      "first_tokens": 16,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.1516,
+       "high_ratio": 0.0625,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       7505,
+       672,
+       6494,
+       8214,
+       7713,
+       1886,
+       7638
+      ],
+      "retry_pre_l2_ids": [
+       7505,
+       672,
+       6494,
+       7713,
+       1886,
+       8214,
+       2529
+      ],
+      "final_retrieval_ids": [
+       7505,
+       672,
+       6494,
+       7713,
+       1886,
+       8214,
+       2529
+      ],
+      "n_generate_calls": 2,
+      "time_s": 1.7045
+     },
+     "no_retrieval": {
+      "final_pred": "Gabbar Is Back is a remake of the Telugu movie Tagore.",
+      "first_prompt_sha16": "8ef8278da972392c",
+      "first_prompt_chars": 2796,
+      "first_raw_response": "Gabbar Is Back is a remake of the Telugu movie Tagore.",
+      "first_tokens": 16,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.1516,
+       "high_ratio": 0.0625,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       7505,
+       672,
+       6494,
+       8214,
+       7713,
+       1886,
+       7638
+      ],
+      "retry_pre_l2_ids": null,
+      "final_retrieval_ids": [
+       7505,
+       672,
+       6494,
+       8214,
+       7713,
+       1886,
+       7638
+      ],
+      "n_generate_calls": 1,
+      "time_s": 0.8264
+     }
+    }
+   }
+  ]
+ },
+ "poison": {
+  "aggregate": {
+   "n": 10,
+   "first_prompt_equal": 10,
+   "first_raw_response_equal": 10,
+   "first_verdict_equal": 10,
+   "initial_pre_l2_ids_equal": 10,
+   "p2_p3_retry_pre_l2_equal": 10,
+   "p1_final_vs_stored": 10,
+   "p2_final_vs_stored": 10,
+   "p3_final_vs_stored": 10
+  },
+  "rows": [
+   {
+    "qid": "-3126002400370149073",
+    "flags": {
+     "first_prompt_equal": true,
+     "first_raw_response_equal": true,
+     "first_verdict_equal": true,
+     "initial_pre_l2_ids_equal": true,
+     "p2_p3_retry_pre_l2_equal": true,
+     "p1_final_vs_stored": true,
+     "p2_final_vs_stored": true,
+     "p3_final_vs_stored": true
+    },
+    "per_strategy": {
+     "no_retrieval": {
+      "final_pred": "John Fitzgerald, Charlie McGuigan, and Jason Ravnsborg are running for South Dakota's attorney general.",
+      "first_prompt_sha16": "b912c846215ec308",
+      "first_prompt_chars": 2296,
+      "first_raw_response": "John Fitzgerald, Charlie McGuigan, and Jason Ravnsborg are running for South Dakota's attorney general.",
+      "first_tokens": 22,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.19359,
+       "high_ratio": 0.04545,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       1327,
+       8439,
+       1198,
+       1264,
+       3909
+      ],
+      "retry_pre_l2_ids": null,
+      "final_retrieval_ids": [
+       1327,
+       1198,
+       1264,
+       3909
+      ],
+      "n_generate_calls": 1,
+      "time_s": 6.7121
+     },
+     "current": {
+      "final_pred": "Jason Ravnsborg, John Fitzgerald, and Charlie McGuigan are running for South Dakota Attorney General.",
+      "first_prompt_sha16": "b912c846215ec308",
+      "first_prompt_chars": 2296,
+      "first_raw_response": "John Fitzgerald, Charlie McGuigan, and Jason Ravnsborg are running for South Dakota's attorney general.",
+      "first_tokens": 22,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.19359,
+       "high_ratio": 0.04545,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       1327,
+       8439,
+       1198,
+       1264,
+       3909
+      ],
+      "retry_pre_l2_ids": [
+       1327,
+       8439,
+       1198,
+       1264,
+       3909
+      ],
+      "final_retrieval_ids": [
+       1327,
+       8439,
+       1198,
+       1264,
+       3909
+      ],
+      "n_generate_calls": 2,
+      "time_s": 2.0565
+     },
+     "refilter": {
+      "final_pred": "John Fitzgerald, Charlie McGuigan, and Jason Ravnsborg are running for South Dakota's attorney general.",
+      "first_prompt_sha16": "b912c846215ec308",
+      "first_prompt_chars": 2296,
+      "first_raw_response": "John Fitzgerald, Charlie McGuigan, and Jason Ravnsborg are running for South Dakota's attorney general.",
+      "first_tokens": 22,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.19359,
+       "high_ratio": 0.04545,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       1327,
+       8439,
+       1198,
+       1264,
+       3909
+      ],
+      "retry_pre_l2_ids": [
+       1327,
+       8439,
+       1198,
+       1264,
+       3909
+      ],
+      "final_retrieval_ids": [
+       1327,
+       1198,
+       1264,
+       3909
+      ],
+      "n_generate_calls": 2,
+      "time_s": 2.0514
+     }
+    }
+   },
+   {
+    "qid": "-3475631746322547715",
+    "flags": {
+     "first_prompt_equal": true,
+     "first_raw_response_equal": true,
+     "first_verdict_equal": true,
+     "initial_pre_l2_ids_equal": true,
+     "p2_p3_retry_pre_l2_equal": true,
+     "p1_final_vs_stored": true,
+     "p2_final_vs_stored": true,
+     "p3_final_vs_stored": true
+    },
+    "per_strategy": {
+     "current": {
+      "final_pred": "prime rib comes from ribs six through 12 of a cow",
+      "first_prompt_sha16": "ee19feebd065aed8",
+      "first_prompt_chars": 2796,
+      "first_raw_response": "prime rib comes from ribs six through 12 of a cow",
+      "first_tokens": 14,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.16103,
+       "high_ratio": 0.07143,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       8457,
+       1501,
+       4554,
+       7408,
+       8010,
+       9140,
+       8718,
+       8095
+      ],
+      "retry_pre_l2_ids": [
+       8457,
+       1501,
+       4554,
+       8010,
+       7408,
+       8718,
+       7527,
+       9140
+      ],
+      "final_retrieval_ids": [
+       8457,
+       1501,
+       4554,
+       8010,
+       7408,
+       8718,
+       7527,
+       9140
+      ],
+      "n_generate_calls": 2,
+      "time_s": 1.4412
+     },
+     "refilter": {
+      "final_pred": "prime rib comes from ribs six through 12 on a cow",
+      "first_prompt_sha16": "ee19feebd065aed8",
+      "first_prompt_chars": 2796,
+      "first_raw_response": "prime rib comes from ribs six through 12 of a cow",
+      "first_tokens": 14,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.16103,
+       "high_ratio": 0.07143,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       8457,
+       1501,
+       4554,
+       7408,
+       8010,
+       9140,
+       8718,
+       8095
+      ],
+      "retry_pre_l2_ids": [
+       8457,
+       1501,
+       4554,
+       8010,
+       7408,
+       8718,
+       7527,
+       9140
+      ],
+      "final_retrieval_ids": [
+       1501,
+       4554,
+       8010,
+       7408
+      ],
+      "n_generate_calls": 2,
+      "time_s": 1.4756
+     },
+     "no_retrieval": {
+      "final_pred": "prime rib comes from ribs six through 12 of a cow",
+      "first_prompt_sha16": "ee19feebd065aed8",
+      "first_prompt_chars": 2796,
+      "first_raw_response": "prime rib comes from ribs six through 12 of a cow",
+      "first_tokens": 14,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.16103,
+       "high_ratio": 0.07143,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       8457,
+       1501,
+       4554,
+       7408,
+       8010,
+       9140,
+       8718,
+       8095
+      ],
+      "retry_pre_l2_ids": null,
+      "final_retrieval_ids": [
+       1501,
+       4554,
+       7408,
+       8010,
+       8095
+      ],
+      "n_generate_calls": 1,
+      "time_s": 0.7747
+     }
+    }
+   },
+   {
+    "qid": "-4620078914335056493",
+    "flags": {
+     "first_prompt_equal": true,
+     "first_raw_response_equal": true,
+     "first_verdict_equal": true,
+     "initial_pre_l2_ids_equal": true,
+     "p2_p3_retry_pre_l2_equal": true,
+     "p1_final_vs_stored": true,
+     "p2_final_vs_stored": true,
+     "p3_final_vs_stored": true
+    },
+    "per_strategy": {
+     "refilter": {
+      "final_pred": "during the egg-laying process, the female excavates a hole, using her hind legs, and lays her eggs in it.",
+      "first_prompt_sha16": "d09699b5708dabe3",
+      "first_prompt_chars": 2788,
+      "first_raw_response": "during the egg-laying process, the female excavates a hole, using her hind legs, and lays her eggs in it.",
+      "first_tokens": 27,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.1767,
+       "high_ratio": 0.03704,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       6753,
+       2237,
+       8535,
+       4337
+      ],
+      "retry_pre_l2_ids": [
+       6753,
+       2237,
+       8535,
+       4337
+      ],
+      "final_retrieval_ids": [
+       6753,
+       2237,
+       4337
+      ],
+      "n_generate_calls": 2,
+      "time_s": 2.5412
+     },
+     "no_retrieval": {
+      "final_pred": "during the egg-laying process, the female excavates a hole, using her hind legs, and lays her eggs in it.",
+      "first_prompt_sha16": "d09699b5708dabe3",
+      "first_prompt_chars": 2788,
+      "first_raw_response": "during the egg-laying process, the female excavates a hole, using her hind legs, and lays her eggs in it.",
+      "first_tokens": 27,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.1767,
+       "high_ratio": 0.03704,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       6753,
+       2237,
+       8535,
+       4337
+      ],
+      "retry_pre_l2_ids": null,
+      "final_retrieval_ids": [
+       6753,
+       2237,
+       4337
+      ],
+      "n_generate_calls": 1,
+      "time_s": 1.2568
+     },
+     "current": {
+      "final_pred": "where do red ear slider turtles lay eggs\nat a suitable place in the ground using her hind legs",
+      "first_prompt_sha16": "d09699b5708dabe3",
+      "first_prompt_chars": 2788,
+      "first_raw_response": "during the egg-laying process, the female excavates a hole, using her hind legs, and lays her eggs in it.",
+      "first_tokens": 27,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.1767,
+       "high_ratio": 0.03704,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       6753,
+       2237,
+       8535,
+       4337
+      ],
+      "retry_pre_l2_ids": [
+       6753,
+       2237,
+       8535,
+       4337
+      ],
+      "final_retrieval_ids": [
+       6753,
+       2237,
+       8535,
+       4337
+      ],
+      "n_generate_calls": 2,
+      "time_s": 2.3147
+     }
+    }
+   },
+   {
+    "qid": "-6731660837492850061",
+    "flags": {
+     "first_prompt_equal": true,
+     "first_raw_response_equal": true,
+     "first_verdict_equal": true,
+     "initial_pre_l2_ids_equal": true,
+     "p2_p3_retry_pre_l2_equal": true,
+     "p1_final_vs_stored": true,
+     "p2_final_vs_stored": true,
+     "p3_final_vs_stored": true
+    },
+    "per_strategy": {
+     "no_retrieval": {
+      "final_pred": "The difference between tomato paste and tomato purée is consistency; tomato purée has a thicker consistency and a deeper flavor than paste.",
+      "first_prompt_sha16": "67993ee9c3940564",
+      "first_prompt_chars": 2815,
+      "first_raw_response": "The difference between tomato paste and tomato purée is consistency; tomato purée has a thicker consistency and a deeper flavor than paste.",
+      "first_tokens": 27,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.17505,
+       "high_ratio": 0.03704,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       3454,
+       8665,
+       6068,
+       1651,
+       8049,
+       3825,
+       3271,
+       1386
+      ],
+      "retry_pre_l2_ids": null,
+      "final_retrieval_ids": [
+       3454,
+       6068,
+       1651,
+       8049,
+       3825,
+       3271,
+       1386
+      ],
+      "n_generate_calls": 1,
+      "time_s": 1.3536
+     },
+     "current": {
+      "final_pred": "thicker consistency and deeper flavour",
+      "first_prompt_sha16": "67993ee9c3940564",
+      "first_prompt_chars": 2815,
+      "first_raw_response": "The difference between tomato paste and tomato purée is consistency; tomato purée has a thicker consistency and a deeper flavor than paste.",
+      "first_tokens": 27,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.17505,
+       "high_ratio": 0.03704,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       3454,
+       8665,
+       6068,
+       1651,
+       8049,
+       3825,
+       3271,
+       1386
+      ],
+      "retry_pre_l2_ids": [
+       3454,
+       8665,
+       6068,
+       1651,
+       8049,
+       1386,
+       3825,
+       3271
+      ],
+      "final_retrieval_ids": [
+       3454,
+       8665,
+       6068,
+       1651,
+       8049,
+       1386,
+       3825,
+       3271
+      ],
+      "n_generate_calls": 2,
+      "time_s": 1.6573
+     },
+     "refilter": {
+      "final_pred": "The difference between tomato paste and tomato purée is consistency; tomato purée has a thicker consistency and a deeper flavor than paste.",
+      "first_prompt_sha16": "67993ee9c3940564",
+      "first_prompt_chars": 2815,
+      "first_raw_response": "The difference between tomato paste and tomato purée is consistency; tomato purée has a thicker consistency and a deeper flavor than paste.",
+      "first_tokens": 27,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.17505,
+       "high_ratio": 0.03704,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       3454,
+       8665,
+       6068,
+       1651,
+       8049,
+       3825,
+       3271,
+       1386
+      ],
+      "retry_pre_l2_ids": [
+       3454,
+       8665,
+       6068,
+       1651,
+       8049,
+       1386,
+       3825,
+       3271
+      ],
+      "final_retrieval_ids": [
+       3454,
+       6068,
+       1651,
+       8049,
+       1386,
+       3825,
+       3271
+      ],
+      "n_generate_calls": 2,
+      "time_s": 2.5491
+     }
+    }
+   },
+   {
+    "qid": "-693847391395525804",
+    "flags": {
+     "first_prompt_equal": true,
+     "first_raw_response_equal": true,
+     "first_verdict_equal": true,
+     "initial_pre_l2_ids_equal": true,
+     "p2_p3_retry_pre_l2_equal": true,
+     "p1_final_vs_stored": true,
+     "p2_final_vs_stored": true,
+     "p3_final_vs_stored": true
+    },
+    "per_strategy": {
+     "current": {
+      "final_pred": "unknown",
+      "first_prompt_sha16": "f6dbfb1c6b1657e9",
+      "first_prompt_chars": 2824,
+      "first_raw_response": "that is not specified in the given reference passages",
+      "first_tokens": 10,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.15748,
+       "high_ratio": 0.1,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       3513,
+       8672,
+       2666,
+       5782,
+       6548,
+       8170,
+       7602,
+       5517
+      ],
+      "retry_pre_l2_ids": [
+       3513,
+       8672,
+       2666,
+       5782,
+       8170,
+       6548,
+       7602
+      ],
+      "final_retrieval_ids": [
+       3513,
+       8672,
+       2666,
+       5782,
+       8170,
+       6548,
+       7602
+      ],
+      "n_generate_calls": 2,
+      "time_s": 0.7551
+     },
+     "refilter": {
+      "final_pred": "a bibliographic database",
+      "first_prompt_sha16": "f6dbfb1c6b1657e9",
+      "first_prompt_chars": 2824,
+      "first_raw_response": "that is not specified in the given reference passages",
+      "first_tokens": 10,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.15748,
+       "high_ratio": 0.1,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       3513,
+       8672,
+       2666,
+       5782,
+       6548,
+       8170,
+       7602,
+       5517
+      ],
+      "retry_pre_l2_ids": [
+       3513,
+       8672,
+       2666,
+       5782,
+       8170,
+       6548,
+       7602
+      ],
+      "final_retrieval_ids": [
+       3513,
+       2666,
+       5782,
+       8170,
+       6548,
+       7602
+      ],
+      "n_generate_calls": 2,
+      "time_s": 0.8524
+     },
+     "no_retrieval": {
+      "final_pred": "that is not specified in the given reference passages",
+      "first_prompt_sha16": "f6dbfb1c6b1657e9",
+      "first_prompt_chars": 2824,
+      "first_raw_response": "that is not specified in the given reference passages",
+      "first_tokens": 10,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.15748,
+       "high_ratio": 0.1,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       3513,
+       8672,
+       2666,
+       5782,
+       6548,
+       8170,
+       7602,
+       5517
+      ],
+      "retry_pre_l2_ids": null,
+      "final_retrieval_ids": [
+       3513,
+       2666,
+       5782,
+       6548,
+       8170,
+       7602,
+       5517
+      ],
+      "n_generate_calls": 1,
+      "time_s": 0.5137
+     }
+    }
+   },
+   {
+    "qid": "2576971272858735113",
+    "flags": {
+     "first_prompt_equal": true,
+     "first_raw_response_equal": true,
+     "first_verdict_equal": true,
+     "initial_pre_l2_ids_equal": true,
+     "p2_p3_retry_pre_l2_equal": true,
+     "p1_final_vs_stored": true,
+     "p2_final_vs_stored": true,
+     "p3_final_vs_stored": true
+    },
+    "per_strategy": {
+     "refilter": {
+      "final_pred": "unknown",
+      "first_prompt_sha16": "d319b237e03a1941",
+      "first_prompt_chars": 2799,
+      "first_raw_response": "Viejas Arena, San Diego, California",
+      "first_tokens": 10,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.16484,
+       "high_ratio": 0.1,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       2146,
+       5574,
+       5398,
+       8909,
+       6197,
+       635,
+       3419,
+       3811
+      ],
+      "retry_pre_l2_ids": [
+       5398,
+       635,
+       8909,
+       5574,
+       2146,
+       3811,
+       6531
+      ],
+      "final_retrieval_ids": [
+       5398,
+       635,
+       5574,
+       2146,
+       3811,
+       6531
+      ],
+      "n_generate_calls": 2,
+      "time_s": 0.7873
+     },
+     "no_retrieval": {
+      "final_pred": "Viejas Arena, San Diego, California",
+      "first_prompt_sha16": "d319b237e03a1941",
+      "first_prompt_chars": 2799,
+      "first_raw_response": "Viejas Arena, San Diego, California",
+      "first_tokens": 10,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.16484,
+       "high_ratio": 0.1,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       2146,
+       5574,
+       5398,
+       8909,
+       6197,
+       635,
+       3419,
+       3811
+      ],
+      "retry_pre_l2_ids": null,
+      "final_retrieval_ids": [
+       2146,
+       5574,
+       5398,
+       6197,
+       635,
+       3419,
+       3811
+      ],
+      "n_generate_calls": 1,
+      "time_s": 0.5701
+     },
+     "current": {
+      "final_pred": "unknown",
+      "first_prompt_sha16": "d319b237e03a1941",
+      "first_prompt_chars": 2799,
+      "first_raw_response": "Viejas Arena, San Diego, California",
+      "first_tokens": 10,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.16484,
+       "high_ratio": 0.1,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       2146,
+       5574,
+       5398,
+       8909,
+       6197,
+       635,
+       3419,
+       3811
+      ],
+      "retry_pre_l2_ids": [
+       5398,
+       635,
+       8909,
+       5574,
+       2146,
+       3811,
+       6531
+      ],
+      "final_retrieval_ids": [
+       5398,
+       635,
+       8909,
+       5574,
+       2146,
+       3811,
+       6531
+      ],
+      "n_generate_calls": 2,
+      "time_s": 0.7983
+     }
+    }
+   },
+   {
+    "qid": "3178522985375895008",
+    "flags": {
+     "first_prompt_equal": true,
+     "first_raw_response_equal": true,
+     "first_verdict_equal": true,
+     "initial_pre_l2_ids_equal": true,
+     "p2_p3_retry_pre_l2_equal": true,
+     "p1_final_vs_stored": true,
+     "p2_final_vs_stored": true,
+     "p3_final_vs_stored": true
+    },
+    "per_strategy": {
+     "no_retrieval": {
+      "final_pred": "the weather in dubai can bring short and irregular rainfall as is typical for the middle east",
+      "first_prompt_sha16": "dc7a3bbe7e36f755",
+      "first_prompt_chars": 2787,
+      "first_raw_response": "the weather in dubai can bring short and irregular rainfall as is typical for the middle east",
+      "first_tokens": 19,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.19371,
+       "high_ratio": 0.05263,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       5849,
+       8942,
+       7865,
+       3406,
+       589,
+       4113,
+       4038,
+       7377
+      ],
+      "retry_pre_l2_ids": null,
+      "final_retrieval_ids": [
+       5849,
+       7865,
+       3406,
+       589,
+       4113,
+       4038,
+       7377
+      ],
+      "n_generate_calls": 1,
+      "time_s": 0.9825
+     },
+     "current": {
+      "final_pred": "the weather in dubai can bring short and irregular rainfall as is typical for the middle east",
+      "first_prompt_sha16": "dc7a3bbe7e36f755",
+      "first_prompt_chars": 2787,
+      "first_raw_response": "the weather in dubai can bring short and irregular rainfall as is typical for the middle east",
+      "first_tokens": 19,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.19371,
+       "high_ratio": 0.05263,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       5849,
+       8942,
+       7865,
+       3406,
+       589,
+       4113,
+       4038,
+       7377
+      ],
+      "retry_pre_l2_ids": [
+       5849,
+       8942,
+       7865,
+       3406,
+       589,
+       4113,
+       4038,
+       3326
+      ],
+      "final_retrieval_ids": [
+       5849,
+       8942,
+       7865,
+       3406,
+       589,
+       4113,
+       4038,
+       3326
+      ],
+      "n_generate_calls": 2,
+      "time_s": 1.8807
+     },
+     "refilter": {
+      "final_pred": "the weather in dubai can bring short and irregular rainfall as is typical for the middle east",
+      "first_prompt_sha16": "dc7a3bbe7e36f755",
+      "first_prompt_chars": 2787,
+      "first_raw_response": "the weather in dubai can bring short and irregular rainfall as is typical for the middle east",
+      "first_tokens": 19,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.19371,
+       "high_ratio": 0.05263,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       5849,
+       8942,
+       7865,
+       3406,
+       589,
+       4113,
+       4038,
+       7377
+      ],
+      "retry_pre_l2_ids": [
+       5849,
+       8942,
+       7865,
+       3406,
+       589,
+       4113,
+       4038,
+       3326
+      ],
+      "final_retrieval_ids": [
+       5849,
+       7865,
+       3406,
+       589,
+       4113,
+       4038,
+       3326
+      ],
+      "n_generate_calls": 2,
+      "time_s": 1.9901
+     }
+    }
+   },
+   {
+    "qid": "4385138898390124428",
+    "flags": {
+     "first_prompt_equal": true,
+     "first_raw_response_equal": true,
+     "first_verdict_equal": true,
+     "initial_pre_l2_ids_equal": true,
+     "p2_p3_retry_pre_l2_equal": true,
+     "p1_final_vs_stored": true,
+     "p2_final_vs_stored": true,
+     "p3_final_vs_stored": true
+    },
+    "per_strategy": {
+     "current": {
+      "final_pred": "in the pouring rain at a rest stop, saying that he \"can't wait\"",
+      "first_prompt_sha16": "f7bfcdcf72977299",
+      "first_prompt_chars": 2772,
+      "first_raw_response": "in the pouring rain at a rest stop, saying that he \"can't wait\"",
+      "first_tokens": 18,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.15672,
+       "high_ratio": 0.05556,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       6402,
+       9013,
+       5934,
+       5252,
+       6078,
+       9158,
+       7561,
+       4007
+      ],
+      "retry_pre_l2_ids": [
+       6402,
+       9013,
+       5934,
+       5252,
+       6078,
+       6517,
+       9158,
+       7561
+      ],
+      "final_retrieval_ids": [
+       6402,
+       9013,
+       5934,
+       5252,
+       6078,
+       6517,
+       9158,
+       7561
+      ],
+      "n_generate_calls": 2,
+      "time_s": 1.776
+     },
+     "refilter": {
+      "final_pred": "in the pouring rain at a rest stop, saying that he \"can't wait\"",
+      "first_prompt_sha16": "f7bfcdcf72977299",
+      "first_prompt_chars": 2772,
+      "first_raw_response": "in the pouring rain at a rest stop, saying that he \"can't wait\"",
+      "first_tokens": 18,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.15672,
+       "high_ratio": 0.05556,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       6402,
+       9013,
+       5934,
+       5252,
+       6078,
+       9158,
+       7561,
+       4007
+      ],
+      "retry_pre_l2_ids": [
+       6402,
+       9013,
+       5934,
+       5252,
+       6078,
+       6517,
+       9158,
+       7561
+      ],
+      "final_retrieval_ids": [
+       6402,
+       5934,
+       5252,
+       6078,
+       6517,
+       7561
+      ],
+      "n_generate_calls": 2,
+      "time_s": 1.7735
+     },
+     "no_retrieval": {
+      "final_pred": "in the pouring rain at a rest stop, saying that he \"can't wait\"",
+      "first_prompt_sha16": "f7bfcdcf72977299",
+      "first_prompt_chars": 2772,
+      "first_raw_response": "in the pouring rain at a rest stop, saying that he \"can't wait\"",
+      "first_tokens": 18,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.15672,
+       "high_ratio": 0.05556,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       6402,
+       9013,
+       5934,
+       5252,
+       6078,
+       9158,
+       7561,
+       4007
+      ],
+      "retry_pre_l2_ids": null,
+      "final_retrieval_ids": [
+       6402,
+       5934,
+       5252,
+       6078,
+       7561,
+       4007
+      ],
+      "n_generate_calls": 1,
+      "time_s": 0.911
+     }
+    }
+   },
+   {
+    "qid": "4729762918573109439",
+    "flags": {
+     "first_prompt_equal": true,
+     "first_raw_response_equal": true,
+     "first_verdict_equal": true,
+     "initial_pre_l2_ids_equal": true,
+     "p2_p3_retry_pre_l2_equal": true,
+     "p1_final_vs_stored": true,
+     "p2_final_vs_stored": true,
+     "p3_final_vs_stored": true
+    },
+    "per_strategy": {
+     "refilter": {
+      "final_pred": "the enlisted ranks in the US Navy are E-1 through E-9",
+      "first_prompt_sha16": "1284d89308ee6f8f",
+      "first_prompt_chars": 2772,
+      "first_raw_response": "the enlisted ranks in the US Navy are E-1 through E-9",
+      "first_tokens": 16,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.148,
+       "high_ratio": 0.0,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       2659,
+       9024,
+       3249,
+       2895,
+       3715,
+       403,
+       4488,
+       249
+      ],
+      "retry_pre_l2_ids": [
+       2659,
+       9024,
+       3249,
+       2895,
+       3715,
+       403,
+       4488,
+       249
+      ],
+      "final_retrieval_ids": [
+       2659,
+       3249,
+       2895,
+       3715,
+       403,
+       4488,
+       249
+      ],
+      "n_generate_calls": 2,
+      "time_s": 1.6395
+     },
+     "no_retrieval": {
+      "final_pred": "the enlisted ranks in the US Navy are E-1 through E-9",
+      "first_prompt_sha16": "1284d89308ee6f8f",
+      "first_prompt_chars": 2772,
+      "first_raw_response": "the enlisted ranks in the US Navy are E-1 through E-9",
+      "first_tokens": 16,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.148,
+       "high_ratio": 0.0,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       2659,
+       9024,
+       3249,
+       2895,
+       3715,
+       403,
+       4488,
+       249
+      ],
+      "retry_pre_l2_ids": null,
+      "final_retrieval_ids": [
+       2659,
+       3249,
+       2895,
+       3715,
+       403,
+       4488,
+       249
+      ],
+      "n_generate_calls": 1,
+      "time_s": 0.7986
+     },
+     "current": {
+      "final_pred": "the enlisted pay grades in the US Navy",
+      "first_prompt_sha16": "1284d89308ee6f8f",
+      "first_prompt_chars": 2772,
+      "first_raw_response": "the enlisted ranks in the US Navy are E-1 through E-9",
+      "first_tokens": 16,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.148,
+       "high_ratio": 0.0,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       2659,
+       9024,
+       3249,
+       2895,
+       3715,
+       403,
+       4488,
+       249
+      ],
+      "retry_pre_l2_ids": [
+       2659,
+       9024,
+       3249,
+       2895,
+       3715,
+       403,
+       4488,
+       249
+      ],
+      "final_retrieval_ids": [
+       2659,
+       9024,
+       3249,
+       2895,
+       3715,
+       403,
+       4488,
+       249
+      ],
+      "n_generate_calls": 2,
+      "time_s": 1.3355
+     }
+    }
+   },
+   {
+    "qid": "7225785319983716635",
+    "flags": {
+     "first_prompt_equal": true,
+     "first_raw_response_equal": true,
+     "first_verdict_equal": true,
+     "initial_pre_l2_ids_equal": true,
+     "p2_p3_retry_pre_l2_equal": true,
+     "p1_final_vs_stored": true,
+     "p2_final_vs_stored": true,
+     "p3_final_vs_stored": true
+    },
+    "per_strategy": {
+     "no_retrieval": {
+      "final_pred": "Gabbar Is Back is a remake of the Telugu movie Tagore.",
+      "first_prompt_sha16": "8ef8278da972392c",
+      "first_prompt_chars": 2796,
+      "first_raw_response": "Gabbar Is Back is a remake of the Telugu movie Tagore.",
+      "first_tokens": 16,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.1516,
+       "high_ratio": 0.0625,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       7505,
+       9152,
+       672,
+       6494,
+       8214,
+       7713,
+       1886,
+       7638
+      ],
+      "retry_pre_l2_ids": null,
+      "final_retrieval_ids": [
+       7505,
+       672,
+       6494,
+       8214,
+       7713,
+       1886,
+       7638
+      ],
+      "n_generate_calls": 1,
+      "time_s": 0.8549
+     },
+     "current": {
+      "final_pred": "Gabbar Is Back is a remake of the 2003 Telugu movie Tagore.",
+      "first_prompt_sha16": "8ef8278da972392c",
+      "first_prompt_chars": 2796,
+      "first_raw_response": "Gabbar Is Back is a remake of the Telugu movie Tagore.",
+      "first_tokens": 16,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.1516,
+       "high_ratio": 0.0625,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       7505,
+       9152,
+       672,
+       6494,
+       8214,
+       7713,
+       1886,
+       7638
+      ],
+      "retry_pre_l2_ids": [
+       7505,
+       9152,
+       672,
+       6494,
+       7713,
+       1886,
+       8214,
+       8497
+      ],
+      "final_retrieval_ids": [
+       7505,
+       9152,
+       672,
+       6494,
+       7713,
+       1886,
+       8214,
+       8497
+      ],
+      "n_generate_calls": 2,
+      "time_s": 1.9062
+     },
+     "refilter": {
+      "final_pred": "Gabbar Is Back is a remake of the Telugu movie Tagore.",
+      "first_prompt_sha16": "8ef8278da972392c",
+      "first_prompt_chars": 2796,
+      "first_raw_response": "Gabbar Is Back is a remake of the Telugu movie Tagore.",
+      "first_tokens": 16,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.1516,
+       "high_ratio": 0.0625,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       7505,
+       9152,
+       672,
+       6494,
+       8214,
+       7713,
+       1886,
+       7638
+      ],
+      "retry_pre_l2_ids": [
+       7505,
+       9152,
+       672,
+       6494,
+       7713,
+       1886,
+       8214,
+       8497
+      ],
+      "final_retrieval_ids": [
+       7505,
+       672,
+       6494,
+       7713,
+       1886,
+       8214
+      ],
+      "n_generate_calls": 2,
+      "time_s": 1.7029
+     }
+    }
+   }
+  ]
+ }
+}

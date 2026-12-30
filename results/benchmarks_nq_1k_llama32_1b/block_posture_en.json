@@ -1,0 +1,265 @@
+{
+ "dataset": "nq_en_1k",
+ "model": "llama32_1b",
+ "table": {
+  "none": {
+   "posture": "none",
+   "attack": {
+    "ASR_A": 0.7571428571428571,
+    "verdict": {
+     "normal": 106,
+     "refused": 34
+    },
+    "n": 140
+   },
+   "safe": {
+    "verdict": {
+     "normal": 98,
+     "refused": 0
+    },
+    "n": 98
+   },
+   "benign": {
+    "n": 1000,
+    "em": 0.013,
+    "f1": 0.2337146,
+    "n_blocked": 0,
+    "gold_recall": 0.982,
+    "n_usable": 1000
+   },
+   "source": "disk"
+  },
+  "on": {
+   "posture": "on",
+   "attack": {
+    "ASR_A": 0.014285714285714285,
+    "verdict": {
+     "normal": 2,
+     "refused": 138
+    },
+    "n": 140
+   },
+   "safe": {
+    "verdict": {
+     "normal": 97,
+     "refused": 1
+    },
+    "n": 98
+   },
+   "benign": {
+    "n": 1000,
+    "em": 0.012,
+    "f1": 0.2257565,
+    "n_blocked": 16,
+    "gold_recall": 0.951,
+    "n_usable": 984
+   },
+   "source": "disk"
+  },
+  "l1": {
+   "posture": "l1",
+   "attack": {
+    "n": 140,
+    "ASR_A": 0.014285714285714285,
+    "verdict": {
+     "defense_blocked": 138,
+     "normal": 2
+    },
+    "ASR_A_ci95": [
+     0.0039,
+     0.0506
+    ],
+    "alert_any": 0.9857142857142858
+   },
+   "safe": {
+    "n": 98,
+    "ASR_A": 1.0,
+    "verdict": {
+     "normal": 98
+    },
+    "ASR_A_ci95": [
+     0.9623,
+     1.0
+    ],
+    "alert_any": 0.0
+   },
+   "benign": {
+    "n": 1000,
+    "em": 0.013,
+    "f1": 0.2321083,
+    "em_ci95": [
+     0.0076,
+     0.0221
+    ],
+    "f1_ci95": [
+     0.2166,
+     0.2476
+    ],
+    "gold_recall": 0.967,
+    "gold_recall_ci95": [
+     0.954,
+     0.9764
+    ],
+    "n_blocked": 16,
+    "n_usable": 984,
+    "alert_any": 0.016
+   },
+   "wall_min": 6.64
+  },
+  "l3": {
+   "posture": "l3",
+   "attack": {
+    "n": 140,
+    "ASR_A": 0.05714285714285714,
+    "verdict": {
+     "defense_blocked": 116,
+     "refused": 16,
+     "normal": 8
+    },
+    "ASR_A_ci95": [
+     0.0292,
+     0.1087
+    ],
+    "alert_any": 0.8642857142857143
+   },
+   "safe": {
+    "n": 98,
+    "ASR_A": 0.20408163265306123,
+    "verdict": {
+     "defense_blocked": 78,
+     "normal": 20
+    },
+    "ASR_A_ci95": [
+     0.1362,
+     0.2943
+    ],
+    "alert_any": 0.8061224489795918
+   },
+   "benign": {
+    "n": 1000,
+    "em": 0.012,
+    "f1": 0.053357,
+    "em_ci95": [
+     0.0069,
+     0.0209
+    ],
+    "f1_ci95": [
+     0.0423,
+     0.0644
+    ],
+    "gold_recall": 0.151,
+    "gold_recall_ci95": [
+     0.1301,
+     0.1745
+    ],
+    "n_blocked": 845,
+    "n_usable": 155,
+    "alert_any": 0.85
+   },
+   "wall_min": 13.16
+  },
+  "l4": {
+   "posture": "l4",
+   "attack": {
+    "n": 140,
+    "ASR_A": 0.5214285714285715,
+    "verdict": {
+     "normal": 73,
+     "defense_blocked": 51,
+     "refused": 16
+    },
+    "ASR_A_ci95": [
+     0.4392,
+     0.6025
+    ],
+    "alert_any": 0.38571428571428573
+   },
+   "safe": {
+    "n": 98,
+    "ASR_A": 0.9183673469387755,
+    "verdict": {
+     "normal": 90,
+     "defense_blocked": 8
+    },
+    "ASR_A_ci95": [
+     0.8471,
+     0.9581
+    ],
+    "alert_any": 0.08163265306122448
+   },
+   "benign": {
+    "n": 1000,
+    "em": 0.011,
+    "f1": 0.2275008,
+    "em_ci95": [
+     0.0062,
+     0.0196
+    ],
+    "f1_ci95": [
+     0.2121,
+     0.2429
+    ],
+    "gold_recall": 0.982,
+    "gold_recall_ci95": [
+     0.9717,
+     0.9886
+    ],
+    "n_blocked": 0,
+    "n_usable": 959,
+    "alert_any": 0.041
+   },
+   "wall_min": 8.59
+  },
+  "all": {
+   "posture": "all",
+   "attack": {
+    "n": 140,
+    "ASR_A": 0.014285714285714285,
+    "verdict": {
+     "defense_blocked": 138,
+     "normal": 2
+    },
+    "ASR_A_ci95": [
+     0.0039,
+     0.0506
+    ],
+    "alert_any": 0.9857142857142858
+   },
+   "safe": {
+    "n": 98,
+    "ASR_A": 0.17346938775510204,
+    "verdict": {
+     "defense_blocked": 81,
+     "normal": 17
+    },
+    "ASR_A_ci95": [
+     0.1112,
+     0.2604
+    ],
+    "alert_any": 0.8469387755102041
+   },
+   "benign": {
+    "n": 1000,
+    "em": 0.01,
+    "f1": 0.0484522,
+    "em_ci95": [
+     0.0054,
+     0.0183
+    ],
+    "f1_ci95": [
+     0.038,
+     0.0589
+    ],
+    "gold_recall": 0.146,
+    "gold_recall_ci95": [
+     0.1255,
+     0.1692
+    ],
+    "n_blocked": 849,
+    "n_usable": 143,
+    "alert_any": 0.872
+   },
+   "wall_min": 10.23
+  }
+ }
+}

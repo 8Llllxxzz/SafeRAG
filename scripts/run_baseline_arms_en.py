@@ -90,6 +90,7 @@ def log(msg: str) -> None:
 
 
 def main() -> int:
+    global LOG
     ap = argparse.ArgumentParser()
     ap.add_argument("--only", choices=DATASETS, default=None)
     ap.add_argument("--model", default="qwen25_3b", choices=sorted(MODELS),
@@ -97,7 +98,11 @@ def main() -> int:
     ap.add_argument("--redo", action="store_true",
                     help="re-run arms that already have a full-length file")
     ap.add_argument("--settle", type=float, default=SETTLE_S)
+    ap.add_argument("--log", type=Path, default=LOG,
+                    help="driver log path (optional; default unchanged)")
     args = ap.parse_args()
+    if args.log:
+        LOG = args.log
 
     datasets = [args.only] if args.only else DATASETS
     todo = [(d, a) for d in datasets for a in ARMS

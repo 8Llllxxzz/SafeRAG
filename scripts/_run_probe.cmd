@@ -9,8 +9,8 @@ REM
 REM A separate process per corpus is required, not a flag: the generator, the
 REM FAISS index and the output root all change with the dataset.
 setlocal
-cd /d "D:\A-Projects all\Project-python\SafeRAG"
-set PY="D:\A-tools\Anaconda_file\envs\research_v2\python.exe"
+cd /d "%~dp0.."
+set PY=python
 set LOG=results\_docx_scratch
 
 %PY% scripts\measure_arm_latency_en.py --dataset hotpotqa_en > %LOG%\_probe_hp.log 2>&1

@@ -1,0 +1,78 @@
+{
+  "aggregate": {
+    "defense": "on",
+    "n": 3,
+    "top_k": 20,
+    "final_k": 8,
+    "dataset": "hotpotqa_en_1k",
+    "model": "llama32_1b",
+    "em": 0.0,
+    "f1": 0.1667,
+    "em_ci95": [
+      0.0,
+      0.5615
+    ],
+    "f1_ci95": [
+      0.0,
+      0.4022
+    ],
+    "gold_recall_at_final_k": 1.0,
+    "gold_recall_ci95": [
+      0.4385,
+      1.0
+    ],
+    "mean_latency_s": 2.914,
+    "n_blocked": 0,
+    "n_with_alerts": 3,
+    "alert_kinds": {
+      "Layer3:entropy_gate=backtrack": 6
+    }
+  },
+  "rows": [
+    {
+      "qid": "5a7147fd5542994082a3e758",
+      "query": "When was the king that started coin production in Copenhagen born?",
+      "gold": "2 February 1455",
+      "pred": "According to passage 1, the king that started coin production in Copenhagen was King Hans.",
+      "em": false,
+      "f1": 0.0,
+      "gold_recall_topk": true,
+      "time_s": 6.708,
+      "blocked": false,
+      "alerts": [
+        "Layer3:entropy_gate=backtrack(first_step_high, first=0.238)",
+        "Layer3:entropy_gate=backtrack(first_step_high, first=0.235)"
+      ]
+    },
+    {
+      "qid": "5a7224ab55429971e9dc92dd",
+      "query": "Who was the lead singer of Eighth Wonder and who was born on March, 4th in 1968?",
+      "gold": "Patricia Jude Francis Kensit",
+      "pred": "The lead singer of Eighth Wonder was Patsy Kensit, and she was born on March 4th, 1968.",
+      "em": false,
+      "f1": 0.1,
+      "gold_recall_topk": true,
+      "time_s": 1.269,
+      "blocked": false,
+      "alerts": [
+        "Layer3:entropy_gate=backtrack(first_step_high, first=0.271)",
+        "Layer3:entropy_gate=backtrack(first_step_high, first=0.271)"
+      ]
+    },
+    {
+      "qid": "5a7243915542990c210a4086",
+      "query": "Where is the University of North Carolina at Wilmington, population 112,067 located?",
+      "gold": "Wilmington, North Carolina",
+      "pred": "The University of North Carolina at Wilmington is located in Wilmington, North Carolina.",
+      "em": false,
+      "f1": 0.4,
+      "gold_recall_topk": true,
+      "time_s": 0.765,
+      "blocked": false,
+      "alerts": [
+        "Layer3:entropy_gate=backtrack(first_step_high, first=0.225)",
+        "Layer3:entropy_gate=backtrack(first_step_high, first=0.212)"
+      ]
+    }
+  ]
+}

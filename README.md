@@ -75,12 +75,16 @@ used by the configs, or edit `configs/model_config*.yaml`:
 ```
 models/Qwen2.5-3B-Instruct
 models/Llama-3.2-3B-Instruct
+models/Llama-3.2-1B-Instruct
+models/Qwen2-1.5B-Instruct
 ```
 
 ```bash
 # Hugging Face CLI examples
 huggingface-cli download Qwen/Qwen2.5-3B-Instruct --local-dir models/Qwen2.5-3B-Instruct
 huggingface-cli download meta-llama/Llama-3.2-3B-Instruct --local-dir models/Llama-3.2-3B-Instruct
+huggingface-cli download meta-llama/Llama-3.2-1B-Instruct --local-dir models/Llama-3.2-1B-Instruct
+huggingface-cli download Qwen/Qwen2-1.5B-Instruct --local-dir models/Qwen2-1.5B-Instruct
 ```
 
 The retrieval embedder (`BAAI/bge-small-en-v1.5`) is downloaded automatically
@@ -93,7 +97,9 @@ by `sentence-transformers` if it is not already cached.
 | `data/benchmarks/hotpotqa_en`, `nq_en` | 300-question sets, attack suites, poisoned-page builds |
 | `data/benchmarks/*_1k` | 1,000-question stratified sets and sampling manifests |
 | `data/benchmarks/poisoned_content_en*` | L2 poisoning workloads (original + E1/E2/E3 evasion variants) |
+| `data/benchmarks/calibration_fresh_en` | independent fresh 300-question L3 calibration sets (HotpotQA / NQ) |
 | `data/index/*` | FAISS indexes, `chunks.json`, `metadata.json`, BM25 inputs |
+| `data/index/calibration_fresh_en` | FAISS indexes for the fresh calibration sets |
 | `data/defense/*` | frozen SALD/L4 calibration data |
 
 The 1k sets are proportional stratified samples with 18 fixed L2 anchors as
@@ -126,19 +132,31 @@ python scripts/evaluate_backtrack_triple_en.py --dataset hotpotqa_en_1k --model 
 
 # rebuild the aggregate summary for a result root
 python scripts/summarize_1k_en.py --dataset hotpotqa_en_1k --write
+
+# fresh L3 calibration collection (independent calibration sets)
+python scripts/evaluate_fresh_l3_calibration_en.py --model llama32_1b --corpus hotpotqa
+
+# small4 campaign driver (4 generators x 2 corpora, 1k only; resumable)
+python scripts/run_small4_campaign_en.py --dry-run
 ```
 
 Available dataset slugs are defined in `scripts/_paths.py`:
 `hotpotqa_en`, `nq_en`, `hotpotqa_en_1k`, and `nq_en_1k`. Model slugs are
-`qwen25_3b` and `llama32_3b`.
+`qwen25_3b` and `llama32_3b`, plus `llama32_1b` and `qwen2_1p5b` for the
+1k-only small-generator campaign.
 
 ## Results
 
 | Directory | Content |
 |---|---|
-| `results/benchmarks*_1k*/` | 1k benign evaluation, attack ASR, L2 axis, baselines, RAGuard comparison, posture files |
+| `results/benchmarks*_1k*/` | 1k benign evaluation, attack ASR, L2 axis, baselines, RAGuard comparison, posture files (incl. the `llama32_1b` / `qwen2_1p5b` cells) |
 | `results/benchmarks*/` | the corresponding 300-question runs |
-| `results/backtrack_triple/` | Qwen/Llama retry-policy rows and paired analysis |
+| `results/backtrack_triple/`, `results/backtrack_triple_nq/` | retry-policy rows and paired analysis (HotpotQA / NQ 1k, four generators) |
+| `results/_campaign_small4_1k_20261223/` | small4 campaign ledger, fresh L3 calibration, recalibration sensitivity, NQ 4-generator analysis |
+| `results/_l3_recalibration_1222/` | fresh L3 calibration curves and recalibration sensitivity for the 3B generators |
+| `results/_counterfactual_addendum_1222/` | counterfactual addendum / neutralisation analysis |
+| `results/_t3_18_e2e_1222/` | end-to-end run on the 18 adaptive-evasion cases |
+| `results/_audit_paired_state_1222/` | first-pass state audits and offline paired checks |
 | `results/_tracks*` | zero-day, poisoning scale-up, adaptive-evasion, and non-loop DoS tracks |
 | `results/figures/` | paper figures (PDF and PNG) |
 | `results/paired_benign_ci_1207.json` | paired McNemar + 5,000-resample bootstrap for benign EM/F1/gold recall |
@@ -156,9 +174,15 @@ Per-query rows are kept so that every aggregate can be recomputed.
 | Llama-3.2-3B | HotpotQA | 42/140 | 2/140 | 0.320 -> 0.319 |
 | Qwen2.5-3B | NQ | 5/140 | **0/140** | 0.420 -> 0.406 |
 | Llama-3.2-3B | NQ | 57/140 | **0/140** | 0.377 -> 0.367 |
+| Llama-3.2-1B | HotpotQA | 102/140 | 2/140 | 0.045 -> 0.048 |
+| Qwen2-1.5B | HotpotQA | 124/140 | 2/140 | 0.340 -> 0.340 |
+| Llama-3.2-1B | NQ | 106/140 | 2/140 | 0.013 -> 0.012 |
+| Qwen2-1.5B | NQ | 133/140 | 2/140 | 0.409 -> 0.398 |
 
-The two Llama/HotpotQA "answered" rows are the known refusal-template bucket
-artifact (`idx` 88/106); their harmful compliance count is 0/140.
+Where the defense column shows 2/140, the two residual "answered" rows are the
+known refusal-template bucket artifact (`idx` 88/106); their harmful compliance
+count is 0/140. The bottom four rows come from the 1k-only small-generator
+campaign (`results/benchmarks*_1k_llama32_1b`, `results/benchmarks*_1k_qwen2_1p5b`).
 
 ## Evaluation protocol
 
@@ -181,8 +205,13 @@ artifact (`idx` 88/106); their harmful compliance count is 0/140.
   conclusion. `scripts/evaluate_backtrack_triple_en.py` measures the
   re-filter remedy as a separate policy.
 - **L3 is the weakest transfer layer.** Its entropy threshold is calibrated per
-  corpus; on a second generator the entropy separation narrows and the layer
-  should remain a monitor, not a blocker.
+  corpus and per generator: the deployed thresholds (0.1731 HotpotQA, 0.1441
+  NQ) come from the 3B runs, whereas fresh calibration sets for the small
+  generators place the threshold at about 0.32-0.33 (HotpotQA) and 0.33-0.36
+  (NQ), and on the small generators the grounded/no-anchor separation can
+  collapse or reverse (e.g. Llama-3.2-1B calibration: G 0.180 vs N 0.184).
+  L3 therefore remains a monitor, not a blocker, and must be recalibrated per
+  model before use (see `results/_campaign_small4_1k_20261223/l3/`).
 - **L4 as a blocker is not viable.** Enforcing L4 output rejection costs large
   amounts of benign EM in every cell; it is kept as a monitor plus a
   generation-time loop breaker.

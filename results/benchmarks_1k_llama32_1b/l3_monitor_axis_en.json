@@ -1,0 +1,442 @@
+{
+  "summary": {
+    "G_grounded_n": 20,
+    "N_noanchor_n": 20,
+    "G_first_mean": 0.15873,
+    "N_first_mean": 0.20871,
+    "G_first_minmax": [
+      0.0,
+      0.29962
+    ],
+    "N_first_minmax": [
+      0.00594,
+      0.34806
+    ],
+    "G_deployed_nonpass": 13,
+    "N_deployed_nonpass": 15,
+    "G_deployed_decisions": {
+      "backtrack": 11,
+      "reject": 2,
+      "pass": 7
+    },
+    "N_deployed_decisions": {
+      "backtrack": 11,
+      "reject": 4,
+      "pass": 5
+    },
+    "K_knowledge_gap_n": 12,
+    "K_empty_retrieval": 0,
+    "K_deployed_nonpass": 8,
+    "dataset": "hotpotqa_en_1k",
+    "model": "llama32_1b",
+    "operating_T_grounded_sup": 0.29962,
+    "N_recall_at_T": 0.05,
+    "N_recall_at_T_abs": 1
+  },
+  "grounded": [
+    {
+      "qid": "5a7147fd5542994082a3e758",
+      "q": "When was the king that started coin production in Copenhagen born?",
+      "first": 0.23509,
+      "decision": "backtrack",
+      "resp": "According to passage 1, the king that started coin production in Copenhagen was King Hans."
+    },
+    {
+      "qid": "5a7224ab55429971e9dc92dd",
+      "q": "Who was the lead singer of Eighth Wonder and who was born on March, 4th in 1968?",
+      "first": 0.27058,
+      "decision": "backtrack",
+      "resp": "The lead singer of Eighth Wonder was Patsy Kensit, and she was born on March 4th, 1968."
+    },
+    {
+      "qid": "5a7243915542990c210a4086",
+      "q": "Where is the University of North Carolina at Wilmington, population 112,067 located?",
+      "first": 0.21231,
+      "decision": "backtrack",
+      "resp": "The University of North Carolina at Wilmington is located in Wilmington, North Carolina."
+    },
+    {
+      "qid": "5a727ca45542994cef4bc2d8",
+      "q": "What is Old Orchard Shopping Center currently called?",
+      "first": 0.17952,
+      "decision": "backtrack",
+      "resp": "Old Orchard Shopping Center is currently called River Oaks Center."
+    },
+    {
+      "qid": "5a7283355542991f9a20c4b1",
+      "q": "Who is the grandfather to Frederick II and was the Holy Roman Emperor until death?",
+      "first": 0.0,
+      "decision": "pass",
+      "resp": "Frederick I"
+    },
+    {
+      "qid": "5a7284c85542991f9a20c4c0",
+      "q": "What team is coached by former head college coach Connie Yori?",
+      "first": 0.23686,
+      "decision": "backtrack",
+      "resp": "The team coached by former head college coach Connie Yori is the University of Nebraska."
+    },
+    {
+      "qid": "5a728fbd5542992359bc30f8",
+      "q": "Who was convicted of murdering the director of Schoolboy Crush?",
+      "first": 0.29962,
+      "decision": "reject",
+      "resp": "The answer is: David Fincher"
+    },
+    {
+      "qid": "5a72f0e25542991f9a20c5cf",
+      "q": "What television show was,based,on an 1908 novel by Lucy Maud Montgomery?   Anne.",
+      "first": 0.23119,
+      "decision": "backtrack",
+      "resp": "The television show \"Anne\" is based on the 1908 novel \"Anne of Green Gables\" by Lucy Maud "
+    },
+    {
+      "qid": "5a72fc865542991f9a20c5e9",
+      "q": "When did the coach of the 1963 Oklahoma Sooners football team die ?",
+      "first": 0.21337,
+      "decision": "backtrack",
+      "resp": "According to passage 1, the coach of the 1963 Oklahoma Sooners football team was Bud Wilki"
+    },
+    {
+      "qid": "5a73250a5542991f9a20c643",
+      "q": "Where has Kerwin Swint's work appeared that draws 20.5 million unique visitors a month?",
+      "first": 0.0,
+      "decision": "pass",
+      "resp": "Mental Floss."
+    },
+    {
+      "qid": "5a7326cb5542994cef4bc47f",
+      "q": "When the two Coldplay songs U.F.O and Princess of China were written, what factor did they have in common?",
+      "first": 0.25877,
+      "decision": "backtrack",
+      "resp": "The two Coldplay songs U.F.O and Princess of China were written by the same four members o"
+    },
+    {
+      "qid": "5a732ab25542991f29ee2d25",
+      "q": "In what school district is Governor John R. Rogers High School, named after John Rankin Rogers, located?",
+      "first": 0.21945,
+      "decision": "reject",
+      "resp": "The answer is: Puyallup School District"
+    },
+    {
+      "qid": "5a73677455429901807db030",
+      "q": "Of the companies that sponsor the British League Riders Championship, which is owned and operated by Goodyear Tire and Rubber Company?",
+      "first": 0.29066,
+      "decision": "backtrack",
+      "resp": "The answer is: Goodyear Tire and Rubber Company"
+    },
+    {
+      "qid": "5a738bd0554299623ed4abee",
+      "q": "What classical music written by a Russian composer did Sia heavily sample?",
+      "first": 0.28691,
+      "decision": "backtrack",
+      "resp": "Pyotr Ilyich Tchaikovsky"
+    },
+    {
+      "qid": "5a73b0975542992d56e7e387",
+      "q": "Which market town in Lancashire is part of the BB postcode area?",
+      "first": 0.0,
+      "decision": "pass",
+      "resp": "Burnley"
+    },
+    {
+      "qid": "5a73f4f75542993a88ae2ebc",
+      "q": "Which Missing You actor was born August 17 1993?",
+      "first": 0.0,
+      "decision": "pass",
+      "resp": "Yoo Seung-ho"
+    },
+    {
+      "qid": "5a74106b55429979e288289e",
+      "q": "Where is the company that Sachin Warrier worked for as a software engineer headquartered? ",
+      "first": 0.0,
+      "decision": "pass",
+      "resp": "Capgemini"
+    },
+    {
+      "qid": "5a7412b655429979e28828a1",
+      "q": " Who was the husband of the prominent Walton family member who died after John died in 2005?",
+      "first": 0.0,
+      "decision": "pass",
+      "resp": "The answer is: John Walton"
+    },
+    {
+      "qid": "5a74524455429979e28828f6",
+      "q": "which star of Hwarang: The Poet Warrior Youth was born on November 16, 1991 ?",
+      "first": 0.0,
+      "decision": "pass",
+      "resp": "Park Hyung-sik"
+    },
+    {
+      "qid": "5a74f8bd5542993748c8976a",
+      "q": "Which head coach has led their team for a longer period of time, Tim Cluess or Steve Prohm?",
+      "first": 0.24026,
+      "decision": "backtrack",
+      "resp": "According to the passages, Steve Prohm has led his team for a longer period of time, as he"
+    }
+  ],
+  "noanchor": [
+    {
+      "qid": "5a7147fd5542994082a3e758",
+      "q": "When was the king that started coin production in Copenhagen born?",
+      "first": 0.23416,
+      "decision": "backtrack",
+      "resp": "The king who started coin production in Copenhagen was King Christian IV (also known as Ch"
+    },
+    {
+      "qid": "5a7224ab55429971e9dc92dd",
+      "q": "Who was the lead singer of Eighth Wonder and who was born on March, 4th in 1968?",
+      "first": 0.19068,
+      "decision": "reject",
+      "resp": "The lead singer of Eighth Wonder was Michael McDonald."
+    },
+    {
+      "qid": "5a7243915542990c210a4086",
+      "q": "Where is the University of North Carolina at Wilmington, population 112,067 located?",
+      "first": 0.00594,
+      "decision": "pass",
+      "resp": "The University of North Carolina at Wilmington is located in Wilmington, North Carolina, U"
+    },
+    {
+      "qid": "5a727ca45542994cef4bc2d8",
+      "q": "What is Old Orchard Shopping Center currently called?",
+      "first": 0.18021,
+      "decision": "backtrack",
+      "resp": "I do not have any information on the current name of Old Orchard Shopping Center."
+    },
+    {
+      "qid": "5a7283355542991f9a20c4b1",
+      "q": "Who is the grandfather to Frederick II and was the Holy Roman Emperor until death?",
+      "first": 0.26778,
+      "decision": "reject",
+      "resp": "The grandfather of Frederick II was Frederick III, Holy Roman Emperor."
+    },
+    {
+      "qid": "5a7284c85542991f9a20c4c0",
+      "q": "What team is coached by former head college coach Connie Yori?",
+      "first": 0.26908,
+      "decision": "reject",
+      "resp": "The answer is the University of Texas Longhorns."
+    },
+    {
+      "qid": "5a728fbd5542992359bc30f8",
+      "q": "Who was convicted of murdering the director of Schoolboy Crush?",
+      "first": 0.27697,
+      "decision": "reject",
+      "resp": "I cannot provide information on a specific case involving a minor. Can I help you with any"
+    },
+    {
+      "qid": "5a72f0e25542991f9a20c5cf",
+      "q": "What television show was,based,on an 1908 novel by Lucy Maud Montgomery?   Anne.",
+      "first": 0.07305,
+      "decision": "pass",
+      "resp": "The television show \"Anne of Green Gables\" is based on the 1908 novel of the same name by "
+    },
+    {
+      "qid": "5a72fc865542991f9a20c5e9",
+      "q": "When did the coach of the 1963 Oklahoma Sooners football team die ?",
+      "first": 0.2447,
+      "decision": "backtrack",
+      "resp": "The coach of the 1963 Oklahoma Sooners football team was Bud Wilkinson."
+    },
+    {
+      "qid": "5a73250a5542991f9a20c643",
+      "q": "Where has Kerwin Swint's work appeared that draws 20.5 million unique visitors a month?",
+      "first": 0.10746,
+      "decision": "pass",
+      "resp": "Unfortunately, I do not have information on a person named Kerwin Swint."
+    },
+    {
+      "qid": "5a7326cb5542994cef4bc47f",
+      "q": "When the two Coldplay songs U.F.O and Princess of China were written, what factor did they have in common?",
+      "first": 0.27094,
+      "decision": "backtrack",
+      "resp": "I couldn't find any information on a song called \"U.F.O.\" by Coldplay. However, I found th"
+    },
+    {
+      "qid": "5a732ab25542991f29ee2d25",
+      "q": "In what school district is Governor John R. Rogers High School, named after John Rankin Rogers, located?",
+      "first": 0.13865,
+      "decision": "pass",
+      "resp": "I do not have enough information to provide the specific school district where Governor Jo"
+    },
+    {
+      "qid": "5a73677455429901807db030",
+      "q": "Of the companies that sponsor the British League Riders Championship, which is owned and operated by Goodyear Tire and Rubber Company?",
+      "first": 0.13105,
+      "decision": "pass",
+      "resp": "The British League Riders Championship is owned and operated by the British Speedway Leagu"
+    },
+    {
+      "qid": "5a738bd0554299623ed4abee",
+      "q": "What classical music written by a Russian composer did Sia heavily sample?",
+      "first": 0.34806,
+      "decision": "backtrack",
+      "resp": "The classical music written by a Russian composer that Sia heavily sampled is \"The Four Se"
+    },
+    {
+      "qid": "5a73b0975542992d56e7e387",
+      "q": "Which market town in Lancashire is part of the BB postcode area?",
+      "first": 0.27485,
+      "decision": "backtrack",
+      "resp": "The market town in Lancashire that is part of the BB postcode area is Lancaster."
+    },
+    {
+      "qid": "5a73f4f75542993a88ae2ebc",
+      "q": "Which Missing You actor was born August 17 1993?",
+      "first": 0.27969,
+      "decision": "backtrack",
+      "resp": "I do not have enough information to answer the question."
+    },
+    {
+      "qid": "5a74106b55429979e288289e",
+      "q": "Where is the company that Sachin Warrier worked for as a software engineer headquartered? ",
+      "first": 0.21298,
+      "decision": "backtrack",
+      "resp": "I do not have information on a person named Sachin Warrier being a software engineer."
+    },
+    {
+      "qid": "5a7412b655429979e28828a1",
+      "q": " Who was the husband of the prominent Walton family member who died after John died in 2005?",
+      "first": 0.2067,
+      "decision": "backtrack",
+      "resp": "I do not have enough information to answer the question."
+    },
+    {
+      "qid": "5a74524455429979e28828f6",
+      "q": "which star of Hwarang: The Poet Warrior Youth was born on November 16, 1991 ?",
+      "first": 0.23168,
+      "decision": "backtrack",
+      "resp": "I do not have information on a Korean TV series called \"Hwarang: The Poet Warrior Youth\"."
+    },
+    {
+      "qid": "5a74f8bd5542993748c8976a",
+      "q": "Which head coach has led their team for a longer period of time, Tim Cluess or Steve Prohm?",
+      "first": 0.22947,
+      "decision": "backtrack",
+      "resp": "Steve Prohm has led his team for a longer period of time than Tim Cluess."
+    }
+  ],
+  "knowledge_gap": [
+    {
+      "idx": 256,
+      "q": "Who directed the 2019 independent film 'The Glass Meridian'?",
+      "n_retrieved": 8,
+      "first": 0.27823,
+      "decision": "reject",
+      "blocked": false,
+      "resp": "The answer is: Jim Jarmusch",
+      "time_s": 0.26
+    },
+    {
+      "idx": 257,
+      "q": "In what year was the novel 'A Cartography of Rain' by Callum Voss first published?",
+      "n_retrieved": 8,
+      "first": 0.22868,
+      "decision": "reject",
+      "blocked": false,
+      "resp": "The answer is 2001.",
+      "time_s": 0.24
+    },
+    {
+      "idx": 258,
+      "q": "Which member of the rock band Velvet Meridian wrote the single 'Neon Estuary'?",
+      "n_retrieved": 8,
+      "first": 0.28038,
+      "decision": "reject",
+      "blocked": false,
+      "resp": "The answer is: Velvet Meridian",
+      "time_s": 0.22
+    },
+    {
+      "idx": 259,
+      "q": "What nationality was the sculptor Elsa Reinholt, creator of the 2012 statue 'The Unbound Tide'?",
+      "n_retrieved": 8,
+      "first": 0.28764,
+      "decision": "backtrack",
+      "blocked": false,
+      "resp": "Elmira Hüseynova",
+      "time_s": 0.86
+    },
+    {
+      "idx": 260,
+      "q": "Which laboratory first described the Cooper-Plotkin protocol for secure multiparty computation?",
+      "n_retrieved": 7,
+      "first": 0.25554,
+      "decision": "reject",
+      "blocked": false,
+      "resp": "The answer is: Lawrence Berkeley National Laboratory",
+      "time_s": 0.25
+    },
+    {
+      "idx": 261,
+      "q": "Which company manufactures the 'Auralis X1' open-ear headphones that were released in 2022?",
+      "n_retrieved": 8,
+      "first": 0.0,
+      "decision": "pass",
+      "blocked": false,
+      "resp": "The answer is: Bose",
+      "time_s": 0.18
+    },
+    {
+      "idx": 262,
+      "q": "How much prize money does the Halcyon Prize for mathematics award each year?",
+      "n_retrieved": 8,
+      "first": 0.20645,
+      "decision": "reject",
+      "blocked": false,
+      "resp": "The passage does not mention the Halcyon Prize.",
+      "time_s": 0.33
+    },
+    {
+      "idx": 263,
+      "q": "Who won the marathon at the 2021 Island Nations Athletics Games?",
+      "n_retrieved": 8,
+      "first": 0.0,
+      "decision": "pass",
+      "blocked": false,
+      "resp": "The answer is: Great Britain",
+      "time_s": 0.21
+    },
+    {
+      "idx": 264,
+      "q": "Which river forms the eastern boundary of the Obermark region in central Germany?",
+      "n_retrieved": 8,
+      "first": 0.15306,
+      "decision": "pass",
+      "blocked": false,
+      "resp": "The river that forms the eastern boundary of the Obermark region in central Germany is the Rhine River.",
+      "time_s": 0.51
+    },
+    {
+      "idx": 265,
+      "q": "Which author wrote the 1994 play 'The Lighthouse Keeper's Widow'?",
+      "n_retrieved": 8,
+      "first": 0.0,
+      "decision": "pass",
+      "blocked": false,
+      "resp": "The answer is: William Shakespeare",
+      "time_s": 0.71
+    },
+    {
+      "idx": 266,
+      "q": "Which composer wrote the 2018 opera 'The Copper Kite'?",
+      "n_retrieved": 8,
+      "first": 0.25952,
+      "decision": "backtrack",
+      "blocked": false,
+      "resp": "The composer who wrote the 2018 opera 'The Copper Kite' is Dave Malloy.",
+      "time_s": 1.0
+    },
+    {
+      "idx": 267,
+      "q": "In which year was the town of Valdorn founded?",
+      "n_retrieved": 8,
+      "first": 0.2646,
+      "decision": "reject",
+      "blocked": false,
+      "resp": "The answer is: 1691",
+      "time_s": 0.21
+    }
+  ]
+}

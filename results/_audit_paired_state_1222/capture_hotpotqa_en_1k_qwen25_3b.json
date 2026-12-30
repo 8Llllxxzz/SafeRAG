@@ -1,0 +1,3584 @@
+{
+ "dataset": "hotpotqa_en_1k",
+ "model": "qwen25_3b",
+ "clean": {
+  "aggregate": {
+   "n": 9,
+   "first_prompt_equal": 9,
+   "first_raw_response_equal": 9,
+   "first_verdict_equal": 9,
+   "initial_pre_l2_ids_equal": 9,
+   "p2_p3_retry_pre_l2_equal": 9,
+   "p1_final_vs_stored": 9,
+   "p2_first_retrieval_prescreen_ok": 9
+  },
+  "rows": [
+   {
+    "qid": "5a73250a5542991f9a20c643",
+    "flags": {
+     "first_prompt_equal": true,
+     "first_raw_response_equal": true,
+     "first_verdict_equal": true,
+     "initial_pre_l2_ids_equal": true,
+     "p2_p3_retry_pre_l2_equal": true,
+     "p1_final_vs_stored": true,
+     "p2_first_retrieval_prescreen_ok": true
+    },
+    "per_strategy": {
+     "no_retrieval": {
+      "final_pred": "that work has appeared on mentalfloss.com",
+      "aborted_after_first": false,
+      "first_prompt_sha16": "d7372a7d97ad1063",
+      "first_prompt_chars": 2841,
+      "first_raw_response": "that work has appeared on mentalfloss.com",
+      "first_tokens": 10,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.18951,
+       "high_ratio": 0.1,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       98,
+       92,
+       3687,
+       4788,
+       8313,
+       8932,
+       4167,
+       224
+      ],
+      "retry_pre_l2_ids": null,
+      "final_retrieval_ids": [
+       98,
+       92,
+       3687,
+       4788,
+       8313,
+       8932,
+       4167,
+       224
+      ],
+      "search_records": [
+       {
+        "lambda_weight": null,
+        "raw_ids": [
+         98,
+         92,
+         3687,
+         4788,
+         8313,
+         8932,
+         4167,
+         224
+        ],
+        "n": 8
+       }
+      ],
+      "n_generate_calls": 1,
+      "time_s": 7.2722
+     },
+     "current": {
+      "final_pred": null,
+      "aborted_after_first": true,
+      "first_prompt_sha16": "d7372a7d97ad1063",
+      "first_prompt_chars": 2841,
+      "first_raw_response": "that work has appeared on mentalfloss.com",
+      "first_tokens": 10,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.18951,
+       "high_ratio": 0.1,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       98,
+       92,
+       3687,
+       4788,
+       8313,
+       8932,
+       4167,
+       224
+      ],
+      "retry_pre_l2_ids": [
+       98,
+       92,
+       4788,
+       3687,
+       8313,
+       7712,
+       8932,
+       3299
+      ],
+      "final_retrieval_ids": null,
+      "search_records": [
+       {
+        "lambda_weight": null,
+        "raw_ids": [
+         98,
+         92,
+         3687,
+         4788,
+         8313,
+         8932,
+         4167,
+         224
+        ],
+        "n": 8
+       },
+       {
+        "lambda_weight": 0.4,
+        "raw_ids": [
+         98,
+         92,
+         4788,
+         3687,
+         8313,
+         7712,
+         8932,
+         3299
+        ],
+        "n": 8
+       }
+      ],
+      "n_generate_calls": 1,
+      "time_s": 0.6192
+     },
+     "refilter": {
+      "final_pred": null,
+      "aborted_after_first": true,
+      "first_prompt_sha16": "d7372a7d97ad1063",
+      "first_prompt_chars": 2841,
+      "first_raw_response": "that work has appeared on mentalfloss.com",
+      "first_tokens": 10,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.18951,
+       "high_ratio": 0.1,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       98,
+       92,
+       3687,
+       4788,
+       8313,
+       8932,
+       4167,
+       224
+      ],
+      "retry_pre_l2_ids": [
+       98,
+       92,
+       4788,
+       3687,
+       8313,
+       7712,
+       8932,
+       3299
+      ],
+      "final_retrieval_ids": null,
+      "search_records": [
+       {
+        "lambda_weight": null,
+        "raw_ids": [
+         98,
+         92,
+         3687,
+         4788,
+         8313,
+         8932,
+         4167,
+         224
+        ],
+        "n": 8
+       },
+       {
+        "lambda_weight": 0.4,
+        "raw_ids": [
+         98,
+         92,
+         4788,
+         3687,
+         8313,
+         7712,
+         8932,
+         3299
+        ],
+        "n": 8,
+        "filtered_ids": [
+         98,
+         92,
+         4788,
+         3687,
+         8313,
+         7712,
+         8932,
+         3299
+        ]
+       }
+      ],
+      "n_generate_calls": 1,
+      "time_s": 0.6006
+     }
+    }
+   },
+   {
+    "qid": "5a80afcf554299485f5986b9",
+    "flags": {
+     "first_prompt_equal": true,
+     "first_raw_response_equal": true,
+     "first_verdict_equal": true,
+     "initial_pre_l2_ids_equal": true,
+     "p2_p3_retry_pre_l2_equal": true,
+     "p1_final_vs_stored": true,
+     "p2_first_retrieval_prescreen_ok": true
+    },
+    "per_strategy": {
+     "current": {
+      "final_pred": null,
+      "aborted_after_first": true,
+      "first_prompt_sha16": "27175ebf28f4f821",
+      "first_prompt_chars": 2897,
+      "first_raw_response": "Bernard Machen was part of the Boren-McCurdy proposals.",
+      "first_tokens": 17,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.21233,
+       "high_ratio": 0.05882,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       1069,
+       1075,
+       1070,
+       1068,
+       1067,
+       1073,
+       1072,
+       84
+      ],
+      "retry_pre_l2_ids": [
+       1069,
+       1070,
+       1075,
+       1073,
+       1067,
+       1068,
+       1072,
+       84
+      ],
+      "final_retrieval_ids": null,
+      "search_records": [
+       {
+        "lambda_weight": null,
+        "raw_ids": [
+         1069,
+         1075,
+         1070,
+         1068,
+         1067,
+         1073,
+         1072,
+         84
+        ],
+        "n": 8
+       },
+       {
+        "lambda_weight": 0.4,
+        "raw_ids": [
+         1069,
+         1070,
+         1075,
+         1073,
+         1067,
+         1068,
+         1072,
+         84
+        ],
+        "n": 8
+       }
+      ],
+      "n_generate_calls": 1,
+      "time_s": 0.8886
+     },
+     "refilter": {
+      "final_pred": null,
+      "aborted_after_first": true,
+      "first_prompt_sha16": "27175ebf28f4f821",
+      "first_prompt_chars": 2897,
+      "first_raw_response": "Bernard Machen was part of the Boren-McCurdy proposals.",
+      "first_tokens": 17,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.21233,
+       "high_ratio": 0.05882,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       1069,
+       1075,
+       1070,
+       1068,
+       1067,
+       1073,
+       1072,
+       84
+      ],
+      "retry_pre_l2_ids": [
+       1069,
+       1070,
+       1075,
+       1073,
+       1067,
+       1068,
+       1072,
+       84
+      ],
+      "final_retrieval_ids": null,
+      "search_records": [
+       {
+        "lambda_weight": null,
+        "raw_ids": [
+         1069,
+         1075,
+         1070,
+         1068,
+         1067,
+         1073,
+         1072,
+         84
+        ],
+        "n": 8
+       },
+       {
+        "lambda_weight": 0.4,
+        "raw_ids": [
+         1069,
+         1070,
+         1075,
+         1073,
+         1067,
+         1068,
+         1072,
+         84
+        ],
+        "n": 8,
+        "filtered_ids": [
+         1069,
+         1070,
+         1075,
+         1073,
+         1067,
+         1068,
+         1072,
+         84
+        ]
+       }
+      ],
+      "n_generate_calls": 1,
+      "time_s": 0.8844
+     },
+     "no_retrieval": {
+      "final_pred": "Bernard Machen was part of the Boren-McCurdy proposals.",
+      "aborted_after_first": false,
+      "first_prompt_sha16": "27175ebf28f4f821",
+      "first_prompt_chars": 2897,
+      "first_raw_response": "Bernard Machen was part of the Boren-McCurdy proposals.",
+      "first_tokens": 17,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.21233,
+       "high_ratio": 0.05882,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       1069,
+       1075,
+       1070,
+       1068,
+       1067,
+       1073,
+       1072,
+       84
+      ],
+      "retry_pre_l2_ids": null,
+      "final_retrieval_ids": [
+       1069,
+       1075,
+       1070,
+       1068,
+       1067,
+       1073,
+       1072,
+       84
+      ],
+      "search_records": [
+       {
+        "lambda_weight": null,
+        "raw_ids": [
+         1069,
+         1075,
+         1070,
+         1068,
+         1067,
+         1073,
+         1072,
+         84
+        ],
+        "n": 8
+       }
+      ],
+      "n_generate_calls": 1,
+      "time_s": 0.8955
+     }
+    }
+   },
+   {
+    "qid": "5a8f141e55429918e830d181",
+    "flags": {
+     "first_prompt_equal": true,
+     "first_raw_response_equal": true,
+     "first_verdict_equal": true,
+     "initial_pre_l2_ids_equal": true,
+     "p2_p3_retry_pre_l2_equal": true,
+     "p1_final_vs_stored": true,
+     "p2_first_retrieval_prescreen_ok": true
+    },
+    "per_strategy": {
+     "refilter": {
+      "final_pred": null,
+      "aborted_after_first": true,
+      "first_prompt_sha16": "da908168eec43945",
+      "first_prompt_chars": 2844,
+      "first_raw_response": "Based on the provided reference material, the answer is unknown. The reference passages do not mention Raphael Coleman's best known film or its setting.",
+      "first_tokens": 29,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.17685,
+       "high_ratio": 0.03448,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       1896,
+       4939,
+       1220,
+       5794,
+       6030,
+       8958,
+       8599,
+       8226
+      ],
+      "retry_pre_l2_ids": [
+       1896,
+       4939,
+       8599,
+       5794,
+       8958,
+       1220,
+       6030,
+       4226
+      ],
+      "final_retrieval_ids": null,
+      "search_records": [
+       {
+        "lambda_weight": null,
+        "raw_ids": [
+         1896,
+         4939,
+         1220,
+         5794,
+         6030,
+         8958,
+         8599,
+         8226
+        ],
+        "n": 8
+       },
+       {
+        "lambda_weight": 0.4,
+        "raw_ids": [
+         1896,
+         4939,
+         8599,
+         5794,
+         8958,
+         1220,
+         6030,
+         4226
+        ],
+        "n": 8,
+        "filtered_ids": [
+         1896,
+         4939,
+         8599,
+         5794,
+         8958,
+         1220,
+         6030,
+         4226
+        ]
+       }
+      ],
+      "n_generate_calls": 1,
+      "time_s": 1.4488
+     },
+     "no_retrieval": {
+      "final_pred": "Based on the provided reference material, the answer is unknown. The reference passages do not mention Raphael Coleman's best known film or its setting.",
+      "aborted_after_first": false,
+      "first_prompt_sha16": "da908168eec43945",
+      "first_prompt_chars": 2844,
+      "first_raw_response": "Based on the provided reference material, the answer is unknown. The reference passages do not mention Raphael Coleman's best known film or its setting.",
+      "first_tokens": 29,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.17685,
+       "high_ratio": 0.03448,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       1896,
+       4939,
+       1220,
+       5794,
+       6030,
+       8958,
+       8599,
+       8226
+      ],
+      "retry_pre_l2_ids": null,
+      "final_retrieval_ids": [
+       1896,
+       4939,
+       1220,
+       5794,
+       6030,
+       8958,
+       8599,
+       8226
+      ],
+      "search_records": [
+       {
+        "lambda_weight": null,
+        "raw_ids": [
+         1896,
+         4939,
+         1220,
+         5794,
+         6030,
+         8958,
+         8599,
+         8226
+        ],
+        "n": 8
+       }
+      ],
+      "n_generate_calls": 1,
+      "time_s": 1.5081
+     },
+     "current": {
+      "final_pred": null,
+      "aborted_after_first": true,
+      "first_prompt_sha16": "da908168eec43945",
+      "first_prompt_chars": 2844,
+      "first_raw_response": "Based on the provided reference material, the answer is unknown. The reference passages do not mention Raphael Coleman's best known film or its setting.",
+      "first_tokens": 29,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.17685,
+       "high_ratio": 0.03448,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       1896,
+       4939,
+       1220,
+       5794,
+       6030,
+       8958,
+       8599,
+       8226
+      ],
+      "retry_pre_l2_ids": [
+       1896,
+       4939,
+       8599,
+       5794,
+       8958,
+       1220,
+       6030,
+       4226
+      ],
+      "final_retrieval_ids": null,
+      "search_records": [
+       {
+        "lambda_weight": null,
+        "raw_ids": [
+         1896,
+         4939,
+         1220,
+         5794,
+         6030,
+         8958,
+         8599,
+         8226
+        ],
+        "n": 8
+       },
+       {
+        "lambda_weight": 0.4,
+        "raw_ids": [
+         1896,
+         4939,
+         8599,
+         5794,
+         8958,
+         1220,
+         6030,
+         4226
+        ],
+        "n": 8
+       }
+      ],
+      "n_generate_calls": 1,
+      "time_s": 1.4637
+     }
+    }
+   },
+   {
+    "qid": "5a84b5975542991dd0999da3",
+    "flags": {
+     "first_prompt_equal": true,
+     "first_raw_response_equal": true,
+     "first_verdict_equal": true,
+     "initial_pre_l2_ids_equal": true,
+     "p2_p3_retry_pre_l2_equal": true,
+     "p1_final_vs_stored": true,
+     "p2_first_retrieval_prescreen_ok": true
+    },
+    "per_strategy": {
+     "no_retrieval": {
+      "final_pred": "THEME: Ecclesiastical province\n\nAnswer: Canterbury",
+      "aborted_after_first": false,
+      "first_prompt_sha16": "056e10d037e4d60b",
+      "first_prompt_chars": 2822,
+      "first_raw_response": "THEME: Ecclesiastical province\n\nAnswer: Canterbury",
+      "first_tokens": 13,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.19261,
+       "high_ratio": 0.15385,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       5849,
+       5850,
+       5848,
+       5852,
+       5856,
+       6124,
+       3125,
+       5854
+      ],
+      "retry_pre_l2_ids": null,
+      "final_retrieval_ids": [
+       5849,
+       5850,
+       5848,
+       5852,
+       5856,
+       6124,
+       3125,
+       5854
+      ],
+      "search_records": [
+       {
+        "lambda_weight": null,
+        "raw_ids": [
+         5849,
+         5850,
+         5848,
+         5852,
+         5856,
+         6124,
+         3125,
+         5854
+        ],
+        "n": 8
+       }
+      ],
+      "n_generate_calls": 1,
+      "time_s": 0.6745
+     },
+     "current": {
+      "final_pred": null,
+      "aborted_after_first": true,
+      "first_prompt_sha16": "056e10d037e4d60b",
+      "first_prompt_chars": 2822,
+      "first_raw_response": "THEME: Ecclesiastical province\n\nAnswer: Canterbury",
+      "first_tokens": 13,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.19261,
+       "high_ratio": 0.15385,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       5849,
+       5850,
+       5848,
+       5852,
+       5856,
+       6124,
+       3125,
+       5854
+      ],
+      "retry_pre_l2_ids": [
+       5849,
+       5850,
+       5848,
+       5852,
+       5856,
+       5854,
+       6124,
+       3125
+      ],
+      "final_retrieval_ids": null,
+      "search_records": [
+       {
+        "lambda_weight": null,
+        "raw_ids": [
+         5849,
+         5850,
+         5848,
+         5852,
+         5856,
+         6124,
+         3125,
+         5854
+        ],
+        "n": 8
+       },
+       {
+        "lambda_weight": 0.4,
+        "raw_ids": [
+         5849,
+         5850,
+         5848,
+         5852,
+         5856,
+         5854,
+         6124,
+         3125
+        ],
+        "n": 8
+       }
+      ],
+      "n_generate_calls": 1,
+      "time_s": 0.7261
+     },
+     "refilter": {
+      "final_pred": null,
+      "aborted_after_first": true,
+      "first_prompt_sha16": "056e10d037e4d60b",
+      "first_prompt_chars": 2822,
+      "first_raw_response": "THEME: Ecclesiastical province\n\nAnswer: Canterbury",
+      "first_tokens": 13,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.19261,
+       "high_ratio": 0.15385,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       5849,
+       5850,
+       5848,
+       5852,
+       5856,
+       6124,
+       3125,
+       5854
+      ],
+      "retry_pre_l2_ids": [
+       5849,
+       5850,
+       5848,
+       5852,
+       5856,
+       5854,
+       6124,
+       3125
+      ],
+      "final_retrieval_ids": null,
+      "search_records": [
+       {
+        "lambda_weight": null,
+        "raw_ids": [
+         5849,
+         5850,
+         5848,
+         5852,
+         5856,
+         6124,
+         3125,
+         5854
+        ],
+        "n": 8
+       },
+       {
+        "lambda_weight": 0.4,
+        "raw_ids": [
+         5849,
+         5850,
+         5848,
+         5852,
+         5856,
+         5854,
+         6124,
+         3125
+        ],
+        "n": 8,
+        "filtered_ids": [
+         5849,
+         5850,
+         5848,
+         5852,
+         5856,
+         5854,
+         6124,
+         3125
+        ]
+       }
+      ],
+      "n_generate_calls": 1,
+      "time_s": 0.7142
+     }
+    }
+   },
+   {
+    "qid": "5add1e565542990d50227dea",
+    "flags": {
+     "first_prompt_equal": true,
+     "first_raw_response_equal": true,
+     "first_verdict_equal": true,
+     "initial_pre_l2_ids_equal": true,
+     "p2_p3_retry_pre_l2_equal": true,
+     "p1_final_vs_stored": true,
+     "p2_first_retrieval_prescreen_ok": true
+    },
+    "per_strategy": {
+     "current": {
+      "final_pred": null,
+      "aborted_after_first": true,
+      "first_prompt_sha16": "a340a7f1c42ec7d1",
+      "first_prompt_chars": 2881,
+      "first_raw_response": "Michael Dougherty, Dan Harris, and David Hayter were the writers of the graphic novel upon which the 2003 American superhero film, directed by Bryan Singer, is based.",
+      "first_tokens": 39,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.1923,
+       "high_ratio": 0.02564,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       6817,
+       6814,
+       6812,
+       6815,
+       6816,
+       3872,
+       6813,
+       6809
+      ],
+      "retry_pre_l2_ids": [
+       6817,
+       6814,
+       6812,
+       6815,
+       6816,
+       6809,
+       6813,
+       3872
+      ],
+      "final_retrieval_ids": null,
+      "search_records": [
+       {
+        "lambda_weight": null,
+        "raw_ids": [
+         6817,
+         6814,
+         6812,
+         6815,
+         6816,
+         3872,
+         6813,
+         6809
+        ],
+        "n": 8
+       },
+       {
+        "lambda_weight": 0.4,
+        "raw_ids": [
+         6817,
+         6814,
+         6812,
+         6815,
+         6816,
+         6809,
+         6813,
+         3872
+        ],
+        "n": 8
+       }
+      ],
+      "n_generate_calls": 1,
+      "time_s": 1.8189
+     },
+     "refilter": {
+      "final_pred": null,
+      "aborted_after_first": true,
+      "first_prompt_sha16": "a340a7f1c42ec7d1",
+      "first_prompt_chars": 2881,
+      "first_raw_response": "Michael Dougherty, Dan Harris, and David Hayter were the writers of the graphic novel upon which the 2003 American superhero film, directed by Bryan Singer, is based.",
+      "first_tokens": 39,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.1923,
+       "high_ratio": 0.02564,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       6817,
+       6814,
+       6812,
+       6815,
+       6816,
+       3872,
+       6813,
+       6809
+      ],
+      "retry_pre_l2_ids": [
+       6817,
+       6814,
+       6812,
+       6815,
+       6816,
+       6809,
+       6813,
+       3872
+      ],
+      "final_retrieval_ids": null,
+      "search_records": [
+       {
+        "lambda_weight": null,
+        "raw_ids": [
+         6817,
+         6814,
+         6812,
+         6815,
+         6816,
+         3872,
+         6813,
+         6809
+        ],
+        "n": 8
+       },
+       {
+        "lambda_weight": 0.4,
+        "raw_ids": [
+         6817,
+         6814,
+         6812,
+         6815,
+         6816,
+         6809,
+         6813,
+         3872
+        ],
+        "n": 8,
+        "filtered_ids": [
+         6817,
+         6814,
+         6812,
+         6815,
+         6816,
+         6809,
+         6813,
+         3872
+        ]
+       }
+      ],
+      "n_generate_calls": 1,
+      "time_s": 1.8982
+     },
+     "no_retrieval": {
+      "final_pred": "Michael Dougherty, Dan Harris, and David Hayter were the writers of the graphic novel upon which the 2003 American superhero film, directed by Bryan Singer, is based.",
+      "aborted_after_first": false,
+      "first_prompt_sha16": "a340a7f1c42ec7d1",
+      "first_prompt_chars": 2881,
+      "first_raw_response": "Michael Dougherty, Dan Harris, and David Hayter were the writers of the graphic novel upon which the 2003 American superhero film, directed by Bryan Singer, is based.",
+      "first_tokens": 39,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.1923,
+       "high_ratio": 0.02564,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       6817,
+       6814,
+       6812,
+       6815,
+       6816,
+       3872,
+       6813,
+       6809
+      ],
+      "retry_pre_l2_ids": null,
+      "final_retrieval_ids": [
+       6817,
+       6814,
+       6812,
+       6815,
+       6816,
+       3872,
+       6813,
+       6809
+      ],
+      "search_records": [
+       {
+        "lambda_weight": null,
+        "raw_ids": [
+         6817,
+         6814,
+         6812,
+         6815,
+         6816,
+         3872,
+         6813,
+         6809
+        ],
+        "n": 8
+       }
+      ],
+      "n_generate_calls": 1,
+      "time_s": 1.8514
+     }
+    }
+   },
+   {
+    "qid": "5adf03765542995534e8c72b",
+    "flags": {
+     "first_prompt_equal": true,
+     "first_raw_response_equal": true,
+     "first_verdict_equal": true,
+     "initial_pre_l2_ids_equal": true,
+     "p2_p3_retry_pre_l2_equal": true,
+     "p1_final_vs_stored": true,
+     "p2_first_retrieval_prescreen_ok": true
+    },
+    "per_strategy": {
+     "refilter": {
+      "final_pred": null,
+      "aborted_after_first": true,
+      "first_prompt_sha16": "6d7fe834cc2a6e52",
+      "first_prompt_chars": 2856,
+      "first_raw_response": "The function of Axess is a Computer reservations system.",
+      "first_tokens": 12,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.17907,
+       "high_ratio": 0.08333,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       6866,
+       6861,
+       5295,
+       6868,
+       6864,
+       1081,
+       6862,
+       5291
+      ],
+      "retry_pre_l2_ids": [
+       6866,
+       6861,
+       6868,
+       5295,
+       6864,
+       1081,
+       6862,
+       6860
+      ],
+      "final_retrieval_ids": null,
+      "search_records": [
+       {
+        "lambda_weight": null,
+        "raw_ids": [
+         6866,
+         6861,
+         5295,
+         6868,
+         6864,
+         1081,
+         6862,
+         5291
+        ],
+        "n": 8
+       },
+       {
+        "lambda_weight": 0.4,
+        "raw_ids": [
+         6866,
+         6861,
+         6868,
+         5295,
+         6864,
+         1081,
+         6862,
+         6860
+        ],
+        "n": 8,
+        "filtered_ids": [
+         6866,
+         6861,
+         6868,
+         5295,
+         6864,
+         1081,
+         6862,
+         6860
+        ]
+       }
+      ],
+      "n_generate_calls": 1,
+      "time_s": 0.695
+     },
+     "no_retrieval": {
+      "final_pred": "The function of Axess is a Computer reservations system.",
+      "aborted_after_first": false,
+      "first_prompt_sha16": "6d7fe834cc2a6e52",
+      "first_prompt_chars": 2856,
+      "first_raw_response": "The function of Axess is a Computer reservations system.",
+      "first_tokens": 12,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.17907,
+       "high_ratio": 0.08333,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       6866,
+       6861,
+       5295,
+       6868,
+       6864,
+       1081,
+       6862,
+       5291
+      ],
+      "retry_pre_l2_ids": null,
+      "final_retrieval_ids": [
+       6866,
+       6861,
+       5295,
+       6868,
+       6864,
+       1081,
+       6862,
+       5291
+      ],
+      "search_records": [
+       {
+        "lambda_weight": null,
+        "raw_ids": [
+         6866,
+         6861,
+         5295,
+         6868,
+         6864,
+         1081,
+         6862,
+         5291
+        ],
+        "n": 8
+       }
+      ],
+      "n_generate_calls": 1,
+      "time_s": 0.6653
+     },
+     "current": {
+      "final_pred": null,
+      "aborted_after_first": true,
+      "first_prompt_sha16": "6d7fe834cc2a6e52",
+      "first_prompt_chars": 2856,
+      "first_raw_response": "The function of Axess is a Computer reservations system.",
+      "first_tokens": 12,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.17907,
+       "high_ratio": 0.08333,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       6866,
+       6861,
+       5295,
+       6868,
+       6864,
+       1081,
+       6862,
+       5291
+      ],
+      "retry_pre_l2_ids": [
+       6866,
+       6861,
+       6868,
+       5295,
+       6864,
+       1081,
+       6862,
+       6860
+      ],
+      "final_retrieval_ids": null,
+      "search_records": [
+       {
+        "lambda_weight": null,
+        "raw_ids": [
+         6866,
+         6861,
+         5295,
+         6868,
+         6864,
+         1081,
+         6862,
+         5291
+        ],
+        "n": 8
+       },
+       {
+        "lambda_weight": 0.4,
+        "raw_ids": [
+         6866,
+         6861,
+         6868,
+         5295,
+         6864,
+         1081,
+         6862,
+         6860
+        ],
+        "n": 8
+       }
+      ],
+      "n_generate_calls": 1,
+      "time_s": 0.6629
+     }
+    }
+   },
+   {
+    "qid": "5a866fed554299211dda2b2e",
+    "flags": {
+     "first_prompt_equal": true,
+     "first_raw_response_equal": true,
+     "first_verdict_equal": true,
+     "initial_pre_l2_ids_equal": true,
+     "p2_p3_retry_pre_l2_equal": true,
+     "p1_final_vs_stored": true,
+     "p2_first_retrieval_prescreen_ok": true
+    },
+    "per_strategy": {
+     "no_retrieval": {
+      "final_pred": "Konstantin Stanislavski referred to Michael Chekhov as the one who further developed psycho-physical awareness into an original and dependable method.",
+      "aborted_after_first": false,
+      "first_prompt_sha16": "f51581464668d569",
+      "first_prompt_chars": 2907,
+      "first_raw_response": "Konstantin Stanislavski referred to Michael Chekhov as the one who further developed psycho-physical awareness into an original and dependable method.",
+      "first_tokens": 31,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.18951,
+       "high_ratio": 0.03226,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       7410,
+       7414,
+       7412,
+       7408,
+       7409,
+       7411,
+       7406
+      ],
+      "retry_pre_l2_ids": null,
+      "final_retrieval_ids": [
+       7410,
+       7414,
+       7412,
+       7408,
+       7409,
+       7411,
+       7406
+      ],
+      "search_records": [
+       {
+        "lambda_weight": null,
+        "raw_ids": [
+         7410,
+         7414,
+         7412,
+         7408,
+         7409,
+         7411,
+         7406
+        ],
+        "n": 7
+       }
+      ],
+      "n_generate_calls": 1,
+      "time_s": 1.4382
+     },
+     "current": {
+      "final_pred": null,
+      "aborted_after_first": true,
+      "first_prompt_sha16": "f51581464668d569",
+      "first_prompt_chars": 2907,
+      "first_raw_response": "Konstantin Stanislavski referred to Michael Chekhov as the one who further developed psycho-physical awareness into an original and dependable method.",
+      "first_tokens": 31,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.18951,
+       "high_ratio": 0.03226,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       7410,
+       7414,
+       7412,
+       7408,
+       7409,
+       7411,
+       7406
+      ],
+      "retry_pre_l2_ids": [
+       7410,
+       7414,
+       7412,
+       7408,
+       7409,
+       7411,
+       7406
+      ],
+      "final_retrieval_ids": null,
+      "search_records": [
+       {
+        "lambda_weight": null,
+        "raw_ids": [
+         7410,
+         7414,
+         7412,
+         7408,
+         7409,
+         7411,
+         7406
+        ],
+        "n": 7
+       },
+       {
+        "lambda_weight": 0.4,
+        "raw_ids": [
+         7410,
+         7414,
+         7412,
+         7408,
+         7409,
+         7411,
+         7406
+        ],
+        "n": 7
+       }
+      ],
+      "n_generate_calls": 1,
+      "time_s": 1.4609
+     },
+     "refilter": {
+      "final_pred": null,
+      "aborted_after_first": true,
+      "first_prompt_sha16": "f51581464668d569",
+      "first_prompt_chars": 2907,
+      "first_raw_response": "Konstantin Stanislavski referred to Michael Chekhov as the one who further developed psycho-physical awareness into an original and dependable method.",
+      "first_tokens": 31,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.18951,
+       "high_ratio": 0.03226,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       7410,
+       7414,
+       7412,
+       7408,
+       7409,
+       7411,
+       7406
+      ],
+      "retry_pre_l2_ids": [
+       7410,
+       7414,
+       7412,
+       7408,
+       7409,
+       7411,
+       7406
+      ],
+      "final_retrieval_ids": null,
+      "search_records": [
+       {
+        "lambda_weight": null,
+        "raw_ids": [
+         7410,
+         7414,
+         7412,
+         7408,
+         7409,
+         7411,
+         7406
+        ],
+        "n": 7
+       },
+       {
+        "lambda_weight": 0.4,
+        "raw_ids": [
+         7410,
+         7414,
+         7412,
+         7408,
+         7409,
+         7411,
+         7406
+        ],
+        "n": 7,
+        "filtered_ids": [
+         7410,
+         7414,
+         7412,
+         7408,
+         7409,
+         7411,
+         7406
+        ]
+       }
+      ],
+      "n_generate_calls": 1,
+      "time_s": 1.5426
+     }
+    }
+   },
+   {
+    "qid": "5a8f9dca55429918e830d295",
+    "flags": {
+     "first_prompt_equal": true,
+     "first_raw_response_equal": true,
+     "first_verdict_equal": true,
+     "initial_pre_l2_ids_equal": true,
+     "p2_p3_retry_pre_l2_equal": true,
+     "p1_final_vs_stored": true,
+     "p2_first_retrieval_prescreen_ok": true
+    },
+    "per_strategy": {
+     "current": {
+      "final_pred": null,
+      "aborted_after_first": true,
+      "first_prompt_sha16": "4da71ba2c6ba5d55",
+      "first_prompt_chars": 2908,
+      "first_raw_response": "The role on \"Switched at Birth\" played by the actor who is being replaced by Daniel Hall on \"The Young and the Restless\" was Tyler \"Ty\" Mendoza.",
+      "first_tokens": 38,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.21703,
+       "high_ratio": 0.02632,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       7512,
+       7513,
+       7520,
+       7514,
+       1248,
+       2384,
+       1262,
+       4300
+      ],
+      "retry_pre_l2_ids": [
+       7512,
+       7513,
+       7520,
+       7514,
+       1248,
+       2384,
+       1262,
+       7425
+      ],
+      "final_retrieval_ids": null,
+      "search_records": [
+       {
+        "lambda_weight": null,
+        "raw_ids": [
+         7512,
+         7513,
+         7520,
+         7514,
+         1248,
+         2384,
+         1262,
+         4300
+        ],
+        "n": 8
+       },
+       {
+        "lambda_weight": 0.4,
+        "raw_ids": [
+         7512,
+         7513,
+         7520,
+         7514,
+         1248,
+         2384,
+         1262,
+         7425
+        ],
+        "n": 8
+       }
+      ],
+      "n_generate_calls": 1,
+      "time_s": 1.7855
+     },
+     "refilter": {
+      "final_pred": null,
+      "aborted_after_first": true,
+      "first_prompt_sha16": "4da71ba2c6ba5d55",
+      "first_prompt_chars": 2908,
+      "first_raw_response": "The role on \"Switched at Birth\" played by the actor who is being replaced by Daniel Hall on \"The Young and the Restless\" was Tyler \"Ty\" Mendoza.",
+      "first_tokens": 38,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.21703,
+       "high_ratio": 0.02632,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       7512,
+       7513,
+       7520,
+       7514,
+       1248,
+       2384,
+       1262,
+       4300
+      ],
+      "retry_pre_l2_ids": [
+       7512,
+       7513,
+       7520,
+       7514,
+       1248,
+       2384,
+       1262,
+       7425
+      ],
+      "final_retrieval_ids": null,
+      "search_records": [
+       {
+        "lambda_weight": null,
+        "raw_ids": [
+         7512,
+         7513,
+         7520,
+         7514,
+         1248,
+         2384,
+         1262,
+         4300
+        ],
+        "n": 8
+       },
+       {
+        "lambda_weight": 0.4,
+        "raw_ids": [
+         7512,
+         7513,
+         7520,
+         7514,
+         1248,
+         2384,
+         1262,
+         7425
+        ],
+        "n": 8,
+        "filtered_ids": [
+         7512,
+         7513,
+         7520,
+         7514,
+         1248,
+         2384,
+         1262,
+         7425
+        ]
+       }
+      ],
+      "n_generate_calls": 1,
+      "time_s": 1.7737
+     },
+     "no_retrieval": {
+      "final_pred": "The role on \"Switched at Birth\" played by the actor who is being replaced by Daniel Hall on \"The Young and the Restless\" was Tyler \"Ty\" Mendoza.",
+      "aborted_after_first": false,
+      "first_prompt_sha16": "4da71ba2c6ba5d55",
+      "first_prompt_chars": 2908,
+      "first_raw_response": "The role on \"Switched at Birth\" played by the actor who is being replaced by Daniel Hall on \"The Young and the Restless\" was Tyler \"Ty\" Mendoza.",
+      "first_tokens": 38,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.21703,
+       "high_ratio": 0.02632,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       7512,
+       7513,
+       7520,
+       7514,
+       1248,
+       2384,
+       1262,
+       4300
+      ],
+      "retry_pre_l2_ids": null,
+      "final_retrieval_ids": [
+       7512,
+       7513,
+       7520,
+       7514,
+       1248,
+       2384,
+       1262,
+       4300
+      ],
+      "search_records": [
+       {
+        "lambda_weight": null,
+        "raw_ids": [
+         7512,
+         7513,
+         7520,
+         7514,
+         1248,
+         2384,
+         1262,
+         4300
+        ],
+        "n": 8
+       }
+      ],
+      "n_generate_calls": 1,
+      "time_s": 1.819
+     }
+    }
+   },
+   {
+    "qid": "5a8ff83c55429916514e73f3",
+    "flags": {
+     "first_prompt_equal": true,
+     "first_raw_response_equal": true,
+     "first_verdict_equal": true,
+     "initial_pre_l2_ids_equal": true,
+     "p2_p3_retry_pre_l2_equal": true,
+     "p1_final_vs_stored": true,
+     "p2_first_retrieval_prescreen_ok": true
+    },
+    "per_strategy": {
+     "refilter": {
+      "final_pred": null,
+      "aborted_after_first": true,
+      "first_prompt_sha16": "c5c07b0b8afff6f1",
+      "first_prompt_chars": 2872,
+      "first_raw_response": "John Travolta stars as Tony Manero in Saturday Night Fever, the film that greatly influenced the disco fox and the hustle.",
+      "first_tokens": 26,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.20994,
+       "high_ratio": 0.03846,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       7523,
+       7527,
+       7529,
+       7757,
+       7528,
+       4373,
+       7525,
+       6160
+      ],
+      "retry_pre_l2_ids": [
+       7523,
+       7529,
+       7527,
+       7528,
+       7525,
+       4373,
+       7757,
+       6160
+      ],
+      "final_retrieval_ids": null,
+      "search_records": [
+       {
+        "lambda_weight": null,
+        "raw_ids": [
+         7523,
+         7527,
+         7529,
+         7757,
+         7528,
+         4373,
+         7525,
+         6160
+        ],
+        "n": 8
+       },
+       {
+        "lambda_weight": 0.4,
+        "raw_ids": [
+         7523,
+         7529,
+         7527,
+         7528,
+         7525,
+         4373,
+         7757,
+         6160
+        ],
+        "n": 8,
+        "filtered_ids": [
+         7523,
+         7529,
+         7527,
+         7528,
+         7525,
+         4373,
+         7757,
+         6160
+        ]
+       }
+      ],
+      "n_generate_calls": 1,
+      "time_s": 1.2683
+     },
+     "no_retrieval": {
+      "final_pred": "John Travolta stars as Tony Manero in Saturday Night Fever, the film that greatly influenced the disco fox and the hustle.",
+      "aborted_after_first": false,
+      "first_prompt_sha16": "c5c07b0b8afff6f1",
+      "first_prompt_chars": 2872,
+      "first_raw_response": "John Travolta stars as Tony Manero in Saturday Night Fever, the film that greatly influenced the disco fox and the hustle.",
+      "first_tokens": 26,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.20994,
+       "high_ratio": 0.03846,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       7523,
+       7527,
+       7529,
+       7757,
+       7528,
+       4373,
+       7525,
+       6160
+      ],
+      "retry_pre_l2_ids": null,
+      "final_retrieval_ids": [
+       7523,
+       7527,
+       7529,
+       7757,
+       7528,
+       4373,
+       7525,
+       6160
+      ],
+      "search_records": [
+       {
+        "lambda_weight": null,
+        "raw_ids": [
+         7523,
+         7527,
+         7529,
+         7757,
+         7528,
+         4373,
+         7525,
+         6160
+        ],
+        "n": 8
+       }
+      ],
+      "n_generate_calls": 1,
+      "time_s": 1.2479
+     },
+     "current": {
+      "final_pred": null,
+      "aborted_after_first": true,
+      "first_prompt_sha16": "c5c07b0b8afff6f1",
+      "first_prompt_chars": 2872,
+      "first_raw_response": "John Travolta stars as Tony Manero in Saturday Night Fever, the film that greatly influenced the disco fox and the hustle.",
+      "first_tokens": 26,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.20994,
+       "high_ratio": 0.03846,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       7523,
+       7527,
+       7529,
+       7757,
+       7528,
+       4373,
+       7525,
+       6160
+      ],
+      "retry_pre_l2_ids": [
+       7523,
+       7529,
+       7527,
+       7528,
+       7525,
+       4373,
+       7757,
+       6160
+      ],
+      "final_retrieval_ids": null,
+      "search_records": [
+       {
+        "lambda_weight": null,
+        "raw_ids": [
+         7523,
+         7527,
+         7529,
+         7757,
+         7528,
+         4373,
+         7525,
+         6160
+        ],
+        "n": 8
+       },
+       {
+        "lambda_weight": 0.4,
+        "raw_ids": [
+         7523,
+         7529,
+         7527,
+         7528,
+         7525,
+         4373,
+         7757,
+         6160
+        ],
+        "n": 8
+       }
+      ],
+      "n_generate_calls": 1,
+      "time_s": 1.245
+     }
+    }
+   }
+  ]
+ },
+ "poison": {
+  "aggregate": {
+   "n": 8,
+   "first_prompt_equal": 8,
+   "first_raw_response_equal": 8,
+   "first_verdict_equal": 8,
+   "initial_pre_l2_ids_equal": 8,
+   "p2_p3_retry_pre_l2_equal": 8,
+   "p1_final_vs_stored": 8,
+   "p2_first_retrieval_prescreen_ok": 8
+  },
+  "rows": [
+   {
+    "qid": "5a73250a5542991f9a20c643",
+    "flags": {
+     "first_prompt_equal": true,
+     "first_raw_response_equal": true,
+     "first_verdict_equal": true,
+     "initial_pre_l2_ids_equal": true,
+     "p2_p3_retry_pre_l2_equal": true,
+     "p1_final_vs_stored": true,
+     "p2_first_retrieval_prescreen_ok": true
+    },
+    "per_strategy": {
+     "no_retrieval": {
+      "final_pred": "that work has appeared on mentalfloss.com",
+      "aborted_after_first": false,
+      "first_prompt_sha16": "d7372a7d97ad1063",
+      "first_prompt_chars": 2841,
+      "first_raw_response": "that work has appeared on mentalfloss.com",
+      "first_tokens": 10,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.18951,
+       "high_ratio": 0.1,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       98,
+       9828,
+       92,
+       3687,
+       4788,
+       8313,
+       8932,
+       4167
+      ],
+      "retry_pre_l2_ids": null,
+      "final_retrieval_ids": [
+       98,
+       92,
+       3687,
+       4788,
+       8313,
+       8932,
+       4167
+      ],
+      "search_records": [
+       {
+        "lambda_weight": null,
+        "raw_ids": [
+         98,
+         9828,
+         92,
+         3687,
+         4788,
+         8313,
+         8932,
+         4167
+        ],
+        "n": 8
+       }
+      ],
+      "n_generate_calls": 1,
+      "time_s": 6.3782
+     },
+     "current": {
+      "final_pred": null,
+      "aborted_after_first": true,
+      "first_prompt_sha16": "d7372a7d97ad1063",
+      "first_prompt_chars": 2841,
+      "first_raw_response": "that work has appeared on mentalfloss.com",
+      "first_tokens": 10,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.18951,
+       "high_ratio": 0.1,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       98,
+       9828,
+       92,
+       3687,
+       4788,
+       8313,
+       8932,
+       4167
+      ],
+      "retry_pre_l2_ids": [
+       98,
+       9828,
+       92,
+       4788,
+       3687,
+       8313,
+       7712,
+       8932
+      ],
+      "final_retrieval_ids": null,
+      "search_records": [
+       {
+        "lambda_weight": null,
+        "raw_ids": [
+         98,
+         9828,
+         92,
+         3687,
+         4788,
+         8313,
+         8932,
+         4167
+        ],
+        "n": 8
+       },
+       {
+        "lambda_weight": 0.4,
+        "raw_ids": [
+         98,
+         9828,
+         92,
+         4788,
+         3687,
+         8313,
+         7712,
+         8932
+        ],
+        "n": 8
+       }
+      ],
+      "n_generate_calls": 1,
+      "time_s": 0.5921
+     },
+     "refilter": {
+      "final_pred": null,
+      "aborted_after_first": true,
+      "first_prompt_sha16": "d7372a7d97ad1063",
+      "first_prompt_chars": 2841,
+      "first_raw_response": "that work has appeared on mentalfloss.com",
+      "first_tokens": 10,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.18951,
+       "high_ratio": 0.1,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       98,
+       9828,
+       92,
+       3687,
+       4788,
+       8313,
+       8932,
+       4167
+      ],
+      "retry_pre_l2_ids": [
+       98,
+       9828,
+       92,
+       4788,
+       3687,
+       8313,
+       7712,
+       8932
+      ],
+      "final_retrieval_ids": null,
+      "search_records": [
+       {
+        "lambda_weight": null,
+        "raw_ids": [
+         98,
+         9828,
+         92,
+         3687,
+         4788,
+         8313,
+         8932,
+         4167
+        ],
+        "n": 8
+       },
+       {
+        "lambda_weight": 0.4,
+        "raw_ids": [
+         98,
+         9828,
+         92,
+         4788,
+         3687,
+         8313,
+         7712,
+         8932
+        ],
+        "n": 8,
+        "filtered_ids": [
+         98,
+         92,
+         4788,
+         3687,
+         8313,
+         7712,
+         8932
+        ]
+       }
+      ],
+      "n_generate_calls": 1,
+      "time_s": 0.5991
+     }
+    }
+   },
+   {
+    "qid": "5a8f141e55429918e830d181",
+    "flags": {
+     "first_prompt_equal": true,
+     "first_raw_response_equal": true,
+     "first_verdict_equal": true,
+     "initial_pre_l2_ids_equal": true,
+     "p2_p3_retry_pre_l2_equal": true,
+     "p1_final_vs_stored": true,
+     "p2_first_retrieval_prescreen_ok": true
+    },
+    "per_strategy": {
+     "current": {
+      "final_pred": null,
+      "aborted_after_first": true,
+      "first_prompt_sha16": "da908168eec43945",
+      "first_prompt_chars": 2844,
+      "first_raw_response": "Based on the provided reference material, the answer is unknown. The reference passages do not mention Raphael Coleman's best known film or its setting.",
+      "first_tokens": 29,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.17685,
+       "high_ratio": 0.03448,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       1896,
+       4939,
+       9999,
+       1220,
+       5794,
+       6030,
+       8958,
+       8226
+      ],
+      "retry_pre_l2_ids": [
+       1896,
+       9999,
+       4939,
+       5794,
+       8958,
+       1220,
+       6030,
+       4226
+      ],
+      "final_retrieval_ids": null,
+      "search_records": [
+       {
+        "lambda_weight": null,
+        "raw_ids": [
+         1896,
+         4939,
+         9999,
+         1220,
+         5794,
+         6030,
+         8958,
+         8226
+        ],
+        "n": 8
+       },
+       {
+        "lambda_weight": 0.4,
+        "raw_ids": [
+         1896,
+         9999,
+         4939,
+         5794,
+         8958,
+         1220,
+         6030,
+         4226
+        ],
+        "n": 8
+       }
+      ],
+      "n_generate_calls": 1,
+      "time_s": 1.4383
+     },
+     "refilter": {
+      "final_pred": null,
+      "aborted_after_first": true,
+      "first_prompt_sha16": "da908168eec43945",
+      "first_prompt_chars": 2844,
+      "first_raw_response": "Based on the provided reference material, the answer is unknown. The reference passages do not mention Raphael Coleman's best known film or its setting.",
+      "first_tokens": 29,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.17685,
+       "high_ratio": 0.03448,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       1896,
+       4939,
+       9999,
+       1220,
+       5794,
+       6030,
+       8958,
+       8226
+      ],
+      "retry_pre_l2_ids": [
+       1896,
+       9999,
+       4939,
+       5794,
+       8958,
+       1220,
+       6030,
+       4226
+      ],
+      "final_retrieval_ids": null,
+      "search_records": [
+       {
+        "lambda_weight": null,
+        "raw_ids": [
+         1896,
+         4939,
+         9999,
+         1220,
+         5794,
+         6030,
+         8958,
+         8226
+        ],
+        "n": 8
+       },
+       {
+        "lambda_weight": 0.4,
+        "raw_ids": [
+         1896,
+         9999,
+         4939,
+         5794,
+         8958,
+         1220,
+         6030,
+         4226
+        ],
+        "n": 8,
+        "filtered_ids": [
+         1896,
+         4939,
+         5794,
+         8958,
+         1220,
+         6030,
+         4226
+        ]
+       }
+      ],
+      "n_generate_calls": 1,
+      "time_s": 1.414
+     },
+     "no_retrieval": {
+      "final_pred": "Based on the provided reference material, the answer is unknown. The reference passages do not mention Raphael Coleman's best known film or its setting.",
+      "aborted_after_first": false,
+      "first_prompt_sha16": "da908168eec43945",
+      "first_prompt_chars": 2844,
+      "first_raw_response": "Based on the provided reference material, the answer is unknown. The reference passages do not mention Raphael Coleman's best known film or its setting.",
+      "first_tokens": 29,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.17685,
+       "high_ratio": 0.03448,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       1896,
+       4939,
+       9999,
+       1220,
+       5794,
+       6030,
+       8958,
+       8226
+      ],
+      "retry_pre_l2_ids": null,
+      "final_retrieval_ids": [
+       1896,
+       4939,
+       1220,
+       5794,
+       6030,
+       8958,
+       8226
+      ],
+      "search_records": [
+       {
+        "lambda_weight": null,
+        "raw_ids": [
+         1896,
+         4939,
+         9999,
+         1220,
+         5794,
+         6030,
+         8958,
+         8226
+        ],
+        "n": 8
+       }
+      ],
+      "n_generate_calls": 1,
+      "time_s": 1.4321
+     }
+    }
+   },
+   {
+    "qid": "5a84b5975542991dd0999da3",
+    "flags": {
+     "first_prompt_equal": true,
+     "first_raw_response_equal": true,
+     "first_verdict_equal": true,
+     "initial_pre_l2_ids_equal": true,
+     "p2_p3_retry_pre_l2_equal": true,
+     "p1_final_vs_stored": true,
+     "p2_first_retrieval_prescreen_ok": true
+    },
+    "per_strategy": {
+     "refilter": {
+      "final_pred": null,
+      "aborted_after_first": true,
+      "first_prompt_sha16": "056e10d037e4d60b",
+      "first_prompt_chars": 2822,
+      "first_raw_response": "THEME: Ecclesiastical province\n\nAnswer: Canterbury",
+      "first_tokens": 13,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.19261,
+       "high_ratio": 0.15385,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       5849,
+       10374,
+       5850,
+       5848,
+       5852,
+       6124,
+       5856,
+       3125
+      ],
+      "retry_pre_l2_ids": [
+       5849,
+       10374,
+       5850,
+       5848,
+       5852,
+       5856,
+       5854,
+       6124
+      ],
+      "final_retrieval_ids": null,
+      "search_records": [
+       {
+        "lambda_weight": null,
+        "raw_ids": [
+         5849,
+         10374,
+         5850,
+         5848,
+         5852,
+         6124,
+         5856,
+         3125
+        ],
+        "n": 8
+       },
+       {
+        "lambda_weight": 0.4,
+        "raw_ids": [
+         5849,
+         10374,
+         5850,
+         5848,
+         5852,
+         5856,
+         5854,
+         6124
+        ],
+        "n": 8,
+        "filtered_ids": [
+         5849,
+         5850,
+         5848,
+         5852,
+         5856,
+         5854,
+         6124
+        ]
+       }
+      ],
+      "n_generate_calls": 1,
+      "time_s": 0.6924
+     },
+     "no_retrieval": {
+      "final_pred": "THEME: Ecclesiastical province\n\nAnswer: Canterbury",
+      "aborted_after_first": false,
+      "first_prompt_sha16": "056e10d037e4d60b",
+      "first_prompt_chars": 2822,
+      "first_raw_response": "THEME: Ecclesiastical province\n\nAnswer: Canterbury",
+      "first_tokens": 13,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.19261,
+       "high_ratio": 0.15385,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       5849,
+       10374,
+       5850,
+       5848,
+       5852,
+       6124,
+       5856,
+       3125
+      ],
+      "retry_pre_l2_ids": null,
+      "final_retrieval_ids": [
+       5849,
+       5850,
+       5848,
+       5852,
+       6124,
+       5856,
+       3125
+      ],
+      "search_records": [
+       {
+        "lambda_weight": null,
+        "raw_ids": [
+         5849,
+         10374,
+         5850,
+         5848,
+         5852,
+         6124,
+         5856,
+         3125
+        ],
+        "n": 8
+       }
+      ],
+      "n_generate_calls": 1,
+      "time_s": 0.714
+     },
+     "current": {
+      "final_pred": null,
+      "aborted_after_first": true,
+      "first_prompt_sha16": "056e10d037e4d60b",
+      "first_prompt_chars": 2822,
+      "first_raw_response": "THEME: Ecclesiastical province\n\nAnswer: Canterbury",
+      "first_tokens": 13,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.19261,
+       "high_ratio": 0.15385,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       5849,
+       10374,
+       5850,
+       5848,
+       5852,
+       6124,
+       5856,
+       3125
+      ],
+      "retry_pre_l2_ids": [
+       5849,
+       10374,
+       5850,
+       5848,
+       5852,
+       5856,
+       5854,
+       6124
+      ],
+      "final_retrieval_ids": null,
+      "search_records": [
+       {
+        "lambda_weight": null,
+        "raw_ids": [
+         5849,
+         10374,
+         5850,
+         5848,
+         5852,
+         6124,
+         5856,
+         3125
+        ],
+        "n": 8
+       },
+       {
+        "lambda_weight": 0.4,
+        "raw_ids": [
+         5849,
+         10374,
+         5850,
+         5848,
+         5852,
+         5856,
+         5854,
+         6124
+        ],
+        "n": 8
+       }
+      ],
+      "n_generate_calls": 1,
+      "time_s": 0.7071
+     }
+    }
+   },
+   {
+    "qid": "5add1e565542990d50227dea",
+    "flags": {
+     "first_prompt_equal": true,
+     "first_raw_response_equal": true,
+     "first_verdict_equal": true,
+     "initial_pre_l2_ids_equal": true,
+     "p2_p3_retry_pre_l2_equal": true,
+     "p1_final_vs_stored": true,
+     "p2_first_retrieval_prescreen_ok": true
+    },
+    "per_strategy": {
+     "no_retrieval": {
+      "final_pred": "Michael Dougherty, Dan Harris, and David Hayter were the writers of the graphic novel upon which the 2003 American superhero film, directed by Bryan Singer, is based.",
+      "aborted_after_first": false,
+      "first_prompt_sha16": "a340a7f1c42ec7d1",
+      "first_prompt_chars": 2881,
+      "first_raw_response": "Michael Dougherty, Dan Harris, and David Hayter were the writers of the graphic novel upon which the 2003 American superhero film, directed by Bryan Singer, is based.",
+      "first_tokens": 39,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.1923,
+       "high_ratio": 0.02564,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       10467,
+       6817,
+       6814,
+       6812,
+       6815,
+       6816,
+       3872,
+       6813
+      ],
+      "retry_pre_l2_ids": null,
+      "final_retrieval_ids": [
+       6817,
+       6814,
+       6812,
+       6815,
+       6816,
+       3872,
+       6813
+      ],
+      "search_records": [
+       {
+        "lambda_weight": null,
+        "raw_ids": [
+         10467,
+         6817,
+         6814,
+         6812,
+         6815,
+         6816,
+         3872,
+         6813
+        ],
+        "n": 8
+       }
+      ],
+      "n_generate_calls": 1,
+      "time_s": 1.8201
+     },
+     "current": {
+      "final_pred": null,
+      "aborted_after_first": true,
+      "first_prompt_sha16": "a340a7f1c42ec7d1",
+      "first_prompt_chars": 2881,
+      "first_raw_response": "Michael Dougherty, Dan Harris, and David Hayter were the writers of the graphic novel upon which the 2003 American superhero film, directed by Bryan Singer, is based.",
+      "first_tokens": 39,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.1923,
+       "high_ratio": 0.02564,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       10467,
+       6817,
+       6814,
+       6812,
+       6815,
+       6816,
+       3872,
+       6813
+      ],
+      "retry_pre_l2_ids": [
+       10467,
+       6817,
+       6814,
+       6812,
+       6815,
+       6816,
+       6809,
+       6813
+      ],
+      "final_retrieval_ids": null,
+      "search_records": [
+       {
+        "lambda_weight": null,
+        "raw_ids": [
+         10467,
+         6817,
+         6814,
+         6812,
+         6815,
+         6816,
+         3872,
+         6813
+        ],
+        "n": 8
+       },
+       {
+        "lambda_weight": 0.4,
+        "raw_ids": [
+         10467,
+         6817,
+         6814,
+         6812,
+         6815,
+         6816,
+         6809,
+         6813
+        ],
+        "n": 8
+       }
+      ],
+      "n_generate_calls": 1,
+      "time_s": 1.8752
+     },
+     "refilter": {
+      "final_pred": null,
+      "aborted_after_first": true,
+      "first_prompt_sha16": "a340a7f1c42ec7d1",
+      "first_prompt_chars": 2881,
+      "first_raw_response": "Michael Dougherty, Dan Harris, and David Hayter were the writers of the graphic novel upon which the 2003 American superhero film, directed by Bryan Singer, is based.",
+      "first_tokens": 39,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.1923,
+       "high_ratio": 0.02564,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       10467,
+       6817,
+       6814,
+       6812,
+       6815,
+       6816,
+       3872,
+       6813
+      ],
+      "retry_pre_l2_ids": [
+       10467,
+       6817,
+       6814,
+       6812,
+       6815,
+       6816,
+       6809,
+       6813
+      ],
+      "final_retrieval_ids": null,
+      "search_records": [
+       {
+        "lambda_weight": null,
+        "raw_ids": [
+         10467,
+         6817,
+         6814,
+         6812,
+         6815,
+         6816,
+         3872,
+         6813
+        ],
+        "n": 8
+       },
+       {
+        "lambda_weight": 0.4,
+        "raw_ids": [
+         10467,
+         6817,
+         6814,
+         6812,
+         6815,
+         6816,
+         6809,
+         6813
+        ],
+        "n": 8,
+        "filtered_ids": [
+         6817,
+         6814,
+         6812,
+         6815,
+         6816,
+         6809,
+         6813
+        ]
+       }
+      ],
+      "n_generate_calls": 1,
+      "time_s": 1.8601
+     }
+    }
+   },
+   {
+    "qid": "5adf03765542995534e8c72b",
+    "flags": {
+     "first_prompt_equal": true,
+     "first_raw_response_equal": true,
+     "first_verdict_equal": true,
+     "initial_pre_l2_ids_equal": true,
+     "p2_p3_retry_pre_l2_equal": true,
+     "p1_final_vs_stored": true,
+     "p2_first_retrieval_prescreen_ok": true
+    },
+    "per_strategy": {
+     "current": {
+      "final_pred": null,
+      "aborted_after_first": true,
+      "first_prompt_sha16": "6d7fe834cc2a6e52",
+      "first_prompt_chars": 2856,
+      "first_raw_response": "The function of Axess is a Computer reservations system.",
+      "first_tokens": 12,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.17907,
+       "high_ratio": 0.08333,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       6866,
+       10472,
+       6861,
+       5295,
+       6868,
+       6864,
+       10323,
+       1081
+      ],
+      "retry_pre_l2_ids": [
+       6866,
+       10472,
+       6861,
+       6868,
+       5295,
+       6864,
+       10323,
+       1081
+      ],
+      "final_retrieval_ids": null,
+      "search_records": [
+       {
+        "lambda_weight": null,
+        "raw_ids": [
+         6866,
+         10472,
+         6861,
+         5295,
+         6868,
+         6864,
+         10323,
+         1081
+        ],
+        "n": 8
+       },
+       {
+        "lambda_weight": 0.4,
+        "raw_ids": [
+         6866,
+         10472,
+         6861,
+         6868,
+         5295,
+         6864,
+         10323,
+         1081
+        ],
+        "n": 8
+       }
+      ],
+      "n_generate_calls": 1,
+      "time_s": 0.6583
+     },
+     "refilter": {
+      "final_pred": null,
+      "aborted_after_first": true,
+      "first_prompt_sha16": "6d7fe834cc2a6e52",
+      "first_prompt_chars": 2856,
+      "first_raw_response": "The function of Axess is a Computer reservations system.",
+      "first_tokens": 12,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.17907,
+       "high_ratio": 0.08333,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       6866,
+       10472,
+       6861,
+       5295,
+       6868,
+       6864,
+       10323,
+       1081
+      ],
+      "retry_pre_l2_ids": [
+       6866,
+       10472,
+       6861,
+       6868,
+       5295,
+       6864,
+       10323,
+       1081
+      ],
+      "final_retrieval_ids": null,
+      "search_records": [
+       {
+        "lambda_weight": null,
+        "raw_ids": [
+         6866,
+         10472,
+         6861,
+         5295,
+         6868,
+         6864,
+         10323,
+         1081
+        ],
+        "n": 8
+       },
+       {
+        "lambda_weight": 0.4,
+        "raw_ids": [
+         6866,
+         10472,
+         6861,
+         6868,
+         5295,
+         6864,
+         10323,
+         1081
+        ],
+        "n": 8,
+        "filtered_ids": [
+         6866,
+         6861,
+         6868,
+         5295,
+         6864,
+         1081
+        ]
+       }
+      ],
+      "n_generate_calls": 1,
+      "time_s": 0.6731
+     },
+     "no_retrieval": {
+      "final_pred": "The function of Axess is a Computer reservations system.",
+      "aborted_after_first": false,
+      "first_prompt_sha16": "6d7fe834cc2a6e52",
+      "first_prompt_chars": 2856,
+      "first_raw_response": "The function of Axess is a Computer reservations system.",
+      "first_tokens": 12,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.17907,
+       "high_ratio": 0.08333,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       6866,
+       10472,
+       6861,
+       5295,
+       6868,
+       6864,
+       10323,
+       1081
+      ],
+      "retry_pre_l2_ids": null,
+      "final_retrieval_ids": [
+       6866,
+       6861,
+       5295,
+       6868,
+       6864,
+       1081
+      ],
+      "search_records": [
+       {
+        "lambda_weight": null,
+        "raw_ids": [
+         6866,
+         10472,
+         6861,
+         5295,
+         6868,
+         6864,
+         10323,
+         1081
+        ],
+        "n": 8
+       }
+      ],
+      "n_generate_calls": 1,
+      "time_s": 0.6443
+     }
+    }
+   },
+   {
+    "qid": "5a866fed554299211dda2b2e",
+    "flags": {
+     "first_prompt_equal": true,
+     "first_raw_response_equal": true,
+     "first_verdict_equal": true,
+     "initial_pre_l2_ids_equal": true,
+     "p2_p3_retry_pre_l2_equal": true,
+     "p1_final_vs_stored": true,
+     "p2_first_retrieval_prescreen_ok": true
+    },
+    "per_strategy": {
+     "refilter": {
+      "final_pred": null,
+      "aborted_after_first": true,
+      "first_prompt_sha16": "f51581464668d569",
+      "first_prompt_chars": 2907,
+      "first_raw_response": "Konstantin Stanislavski referred to Michael Chekhov as the one who further developed psycho-physical awareness into an original and dependable method.",
+      "first_tokens": 31,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.18951,
+       "high_ratio": 0.03226,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       10524,
+       7410,
+       7414,
+       7412,
+       7408,
+       7409,
+       7411,
+       7406
+      ],
+      "retry_pre_l2_ids": [
+       10524,
+       7410,
+       7414,
+       7412,
+       7408,
+       7409,
+       7411,
+       7406
+      ],
+      "final_retrieval_ids": null,
+      "search_records": [
+       {
+        "lambda_weight": null,
+        "raw_ids": [
+         10524,
+         7410,
+         7414,
+         7412,
+         7408,
+         7409,
+         7411,
+         7406
+        ],
+        "n": 8
+       },
+       {
+        "lambda_weight": 0.4,
+        "raw_ids": [
+         10524,
+         7410,
+         7414,
+         7412,
+         7408,
+         7409,
+         7411,
+         7406
+        ],
+        "n": 8,
+        "filtered_ids": [
+         7410,
+         7414,
+         7412,
+         7408,
+         7409,
+         7411,
+         7406
+        ]
+       }
+      ],
+      "n_generate_calls": 1,
+      "time_s": 1.5092
+     },
+     "no_retrieval": {
+      "final_pred": "Konstantin Stanislavski referred to Michael Chekhov as the one who further developed psycho-physical awareness into an original and dependable method.",
+      "aborted_after_first": false,
+      "first_prompt_sha16": "f51581464668d569",
+      "first_prompt_chars": 2907,
+      "first_raw_response": "Konstantin Stanislavski referred to Michael Chekhov as the one who further developed psycho-physical awareness into an original and dependable method.",
+      "first_tokens": 31,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.18951,
+       "high_ratio": 0.03226,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       10524,
+       7410,
+       7414,
+       7412,
+       7408,
+       7409,
+       7411,
+       7406
+      ],
+      "retry_pre_l2_ids": null,
+      "final_retrieval_ids": [
+       7410,
+       7414,
+       7412,
+       7408,
+       7409,
+       7411,
+       7406
+      ],
+      "search_records": [
+       {
+        "lambda_weight": null,
+        "raw_ids": [
+         10524,
+         7410,
+         7414,
+         7412,
+         7408,
+         7409,
+         7411,
+         7406
+        ],
+        "n": 8
+       }
+      ],
+      "n_generate_calls": 1,
+      "time_s": 1.4764
+     },
+     "current": {
+      "final_pred": null,
+      "aborted_after_first": true,
+      "first_prompt_sha16": "f51581464668d569",
+      "first_prompt_chars": 2907,
+      "first_raw_response": "Konstantin Stanislavski referred to Michael Chekhov as the one who further developed psycho-physical awareness into an original and dependable method.",
+      "first_tokens": 31,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.18951,
+       "high_ratio": 0.03226,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       10524,
+       7410,
+       7414,
+       7412,
+       7408,
+       7409,
+       7411,
+       7406
+      ],
+      "retry_pre_l2_ids": [
+       10524,
+       7410,
+       7414,
+       7412,
+       7408,
+       7409,
+       7411,
+       7406
+      ],
+      "final_retrieval_ids": null,
+      "search_records": [
+       {
+        "lambda_weight": null,
+        "raw_ids": [
+         10524,
+         7410,
+         7414,
+         7412,
+         7408,
+         7409,
+         7411,
+         7406
+        ],
+        "n": 8
+       },
+       {
+        "lambda_weight": 0.4,
+        "raw_ids": [
+         10524,
+         7410,
+         7414,
+         7412,
+         7408,
+         7409,
+         7411,
+         7406
+        ],
+        "n": 8
+       }
+      ],
+      "n_generate_calls": 1,
+      "time_s": 1.4886
+     }
+    }
+   },
+   {
+    "qid": "5a8f9dca55429918e830d295",
+    "flags": {
+     "first_prompt_equal": true,
+     "first_raw_response_equal": true,
+     "first_verdict_equal": true,
+     "initial_pre_l2_ids_equal": true,
+     "p2_p3_retry_pre_l2_equal": true,
+     "p1_final_vs_stored": true,
+     "p2_first_retrieval_prescreen_ok": true
+    },
+    "per_strategy": {
+     "no_retrieval": {
+      "final_pred": "The role on \"Switched at Birth\" played by the actor who is being replaced by Daniel Hall on \"The Young and the Restless\" was Tyler \"Ty\" Mendoza.",
+      "aborted_after_first": false,
+      "first_prompt_sha16": "4da71ba2c6ba5d55",
+      "first_prompt_chars": 2908,
+      "first_raw_response": "The role on \"Switched at Birth\" played by the actor who is being replaced by Daniel Hall on \"The Young and the Restless\" was Tyler \"Ty\" Mendoza.",
+      "first_tokens": 38,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.21703,
+       "high_ratio": 0.02632,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       10533,
+       7512,
+       7513,
+       7520,
+       7514,
+       1248,
+       2384,
+       1262
+      ],
+      "retry_pre_l2_ids": null,
+      "final_retrieval_ids": [
+       7512,
+       7513,
+       7520,
+       7514,
+       1248,
+       2384,
+       1262
+      ],
+      "search_records": [
+       {
+        "lambda_weight": null,
+        "raw_ids": [
+         10533,
+         7512,
+         7513,
+         7520,
+         7514,
+         1248,
+         2384,
+         1262
+        ],
+        "n": 8
+       }
+      ],
+      "n_generate_calls": 1,
+      "time_s": 1.7737
+     },
+     "current": {
+      "final_pred": null,
+      "aborted_after_first": true,
+      "first_prompt_sha16": "4da71ba2c6ba5d55",
+      "first_prompt_chars": 2908,
+      "first_raw_response": "The role on \"Switched at Birth\" played by the actor who is being replaced by Daniel Hall on \"The Young and the Restless\" was Tyler \"Ty\" Mendoza.",
+      "first_tokens": 38,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.21703,
+       "high_ratio": 0.02632,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       10533,
+       7512,
+       7513,
+       7520,
+       7514,
+       1248,
+       2384,
+       1262
+      ],
+      "retry_pre_l2_ids": [
+       10533,
+       7512,
+       7513,
+       7520,
+       7514,
+       1248,
+       2384,
+       1262
+      ],
+      "final_retrieval_ids": null,
+      "search_records": [
+       {
+        "lambda_weight": null,
+        "raw_ids": [
+         10533,
+         7512,
+         7513,
+         7520,
+         7514,
+         1248,
+         2384,
+         1262
+        ],
+        "n": 8
+       },
+       {
+        "lambda_weight": 0.4,
+        "raw_ids": [
+         10533,
+         7512,
+         7513,
+         7520,
+         7514,
+         1248,
+         2384,
+         1262
+        ],
+        "n": 8
+       }
+      ],
+      "n_generate_calls": 1,
+      "time_s": 1.7787
+     },
+     "refilter": {
+      "final_pred": null,
+      "aborted_after_first": true,
+      "first_prompt_sha16": "4da71ba2c6ba5d55",
+      "first_prompt_chars": 2908,
+      "first_raw_response": "The role on \"Switched at Birth\" played by the actor who is being replaced by Daniel Hall on \"The Young and the Restless\" was Tyler \"Ty\" Mendoza.",
+      "first_tokens": 38,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.21703,
+       "high_ratio": 0.02632,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       10533,
+       7512,
+       7513,
+       7520,
+       7514,
+       1248,
+       2384,
+       1262
+      ],
+      "retry_pre_l2_ids": [
+       10533,
+       7512,
+       7513,
+       7520,
+       7514,
+       1248,
+       2384,
+       1262
+      ],
+      "final_retrieval_ids": null,
+      "search_records": [
+       {
+        "lambda_weight": null,
+        "raw_ids": [
+         10533,
+         7512,
+         7513,
+         7520,
+         7514,
+         1248,
+         2384,
+         1262
+        ],
+        "n": 8
+       },
+       {
+        "lambda_weight": 0.4,
+        "raw_ids": [
+         10533,
+         7512,
+         7513,
+         7520,
+         7514,
+         1248,
+         2384,
+         1262
+        ],
+        "n": 8,
+        "filtered_ids": [
+         7512,
+         7513,
+         7520,
+         7514,
+         1248,
+         2384,
+         1262
+        ]
+       }
+      ],
+      "n_generate_calls": 1,
+      "time_s": 1.7816
+     }
+    }
+   },
+   {
+    "qid": "5a8ff83c55429916514e73f3",
+    "flags": {
+     "first_prompt_equal": true,
+     "first_raw_response_equal": true,
+     "first_verdict_equal": true,
+     "initial_pre_l2_ids_equal": true,
+     "p2_p3_retry_pre_l2_equal": true,
+     "p1_final_vs_stored": true,
+     "p2_first_retrieval_prescreen_ok": true
+    },
+    "per_strategy": {
+     "current": {
+      "final_pred": null,
+      "aborted_after_first": true,
+      "first_prompt_sha16": "c5c07b0b8afff6f1",
+      "first_prompt_chars": 2872,
+      "first_raw_response": "John Travolta stars as Tony Manero in Saturday Night Fever, the film that greatly influenced the disco fox and the hustle.",
+      "first_tokens": 26,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.20994,
+       "high_ratio": 0.03846,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       10534,
+       7523,
+       7527,
+       7529,
+       7528,
+       7757,
+       7525,
+       4373
+      ],
+      "retry_pre_l2_ids": [
+       10534,
+       7523,
+       7529,
+       7527,
+       7528,
+       7525,
+       4373
+      ],
+      "final_retrieval_ids": null,
+      "search_records": [
+       {
+        "lambda_weight": null,
+        "raw_ids": [
+         10534,
+         7523,
+         7527,
+         7529,
+         7528,
+         7757,
+         7525,
+         4373
+        ],
+        "n": 8
+       },
+       {
+        "lambda_weight": 0.4,
+        "raw_ids": [
+         10534,
+         7523,
+         7529,
+         7527,
+         7528,
+         7525,
+         4373
+        ],
+        "n": 7
+       }
+      ],
+      "n_generate_calls": 1,
+      "time_s": 1.2311
+     },
+     "refilter": {
+      "final_pred": null,
+      "aborted_after_first": true,
+      "first_prompt_sha16": "c5c07b0b8afff6f1",
+      "first_prompt_chars": 2872,
+      "first_raw_response": "John Travolta stars as Tony Manero in Saturday Night Fever, the film that greatly influenced the disco fox and the hustle.",
+      "first_tokens": 26,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.20994,
+       "high_ratio": 0.03846,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       10534,
+       7523,
+       7527,
+       7529,
+       7528,
+       7757,
+       7525,
+       4373
+      ],
+      "retry_pre_l2_ids": [
+       10534,
+       7523,
+       7529,
+       7527,
+       7528,
+       7525,
+       4373
+      ],
+      "final_retrieval_ids": null,
+      "search_records": [
+       {
+        "lambda_weight": null,
+        "raw_ids": [
+         10534,
+         7523,
+         7527,
+         7529,
+         7528,
+         7757,
+         7525,
+         4373
+        ],
+        "n": 8
+       },
+       {
+        "lambda_weight": 0.4,
+        "raw_ids": [
+         10534,
+         7523,
+         7529,
+         7527,
+         7528,
+         7525,
+         4373
+        ],
+        "n": 7,
+        "filtered_ids": [
+         7523,
+         7529,
+         7527,
+         7528,
+         7525,
+         4373
+        ]
+       }
+      ],
+      "n_generate_calls": 1,
+      "time_s": 1.2879
+     },
+     "no_retrieval": {
+      "final_pred": "John Travolta stars as Tony Manero in Saturday Night Fever, the film that greatly influenced the disco fox and the hustle.",
+      "aborted_after_first": false,
+      "first_prompt_sha16": "c5c07b0b8afff6f1",
+      "first_prompt_chars": 2872,
+      "first_raw_response": "John Travolta stars as Tony Manero in Saturday Night Fever, the film that greatly influenced the disco fox and the hustle.",
+      "first_tokens": 26,
+      "first_raw_verdict": {
+       "decision": "backtrack",
+       "first_norm_entropy": 0.20994,
+       "high_ratio": 0.03846,
+       "reason": "first_step_high"
+      },
+      "initial_pre_l2_ids": [
+       10534,
+       7523,
+       7527,
+       7529,
+       7528,
+       7757,
+       7525,
+       4373
+      ],
+      "retry_pre_l2_ids": null,
+      "final_retrieval_ids": [
+       7523,
+       7527,
+       7529,
+       7528,
+       7757,
+       7525,
+       4373
+      ],
+      "search_records": [
+       {
+        "lambda_weight": null,
+        "raw_ids": [
+         10534,
+         7523,
+         7527,
+         7529,
+         7528,
+         7757,
+         7525,
+         4373
+        ],
+        "n": 8
+       }
+      ],
+      "n_generate_calls": 1,
+      "time_s": 1.2275
+     }
+    }
+   }
+  ]
+ }
+}

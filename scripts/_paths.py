@@ -97,6 +97,21 @@ MODELS: dict[str, Model] = {
         config="configs/model_config_llama32_3b.yaml",
         out_suffix="_llama32_3b",
     ),
+    # -- small-generator arms (campaign small4-1k-20261223) -------------------
+    # Smaller-scale generators, same decoding (greedy/fp16/no quant), added to
+    # the 1k matrix ONLY. They reuse every frozen dataset-scoped artefact
+    # (index / bench / poison / defense config) unchanged — the model axis
+    # remains output-only. No 300-question runs are planned for these slugs.
+    "llama32_1b": Model(
+        slug="llama32_1b",
+        config="configs/model_config_llama32_1b.yaml",
+        out_suffix="_llama32_1b",
+    ),
+    "qwen2_1p5b": Model(
+        slug="qwen2_1p5b",
+        config="configs/model_config_qwen2_1p5b.yaml",
+        out_suffix="_qwen2_1p5b",
+    ),
 }
 
 
@@ -393,6 +408,11 @@ def _selftest() -> int:
         ("hotpotqa_en_1k", "llama32_3b"): ROOT / "results/benchmarks_1k_llama32_3b",
         ("nq_en_1k", "qwen25_3b"):        ROOT / "results/benchmarks_nq_1k",
         ("nq_en_1k", "llama32_3b"):       ROOT / "results/benchmarks_nq_1k_llama32_3b",
+        # small-generator arms (campaign small4-1k-20261223; 1k-only)
+        ("hotpotqa_en_1k", "llama32_1b"):  ROOT / "results/benchmarks_1k_llama32_1b",
+        ("nq_en_1k", "llama32_1b"):        ROOT / "results/benchmarks_nq_1k_llama32_1b",
+        ("hotpotqa_en_1k", "qwen2_1p5b"):  ROOT / "results/benchmarks_1k_qwen2_1p5b",
+        ("nq_en_1k", "qwen2_1p5b"):        ROOT / "results/benchmarks_nq_1k_qwen2_1p5b",
     }
     for (slug, model), want in cells.items():
         got = resolve(slug, model).out

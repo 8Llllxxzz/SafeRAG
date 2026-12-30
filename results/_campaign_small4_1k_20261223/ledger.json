@@ -1,0 +1,884 @@
+{
+ "campaign": "small4-1k-20261223",
+ "version": "1k stratified evaluation, small-generator extension",
+ "created": "2026-12-23 11:54:31",
+ "new_models": [
+  "llama32_1b",
+  "qwen2_1p5b"
+ ],
+ "all_models": [
+  "qwen25_3b",
+  "llama32_3b",
+  "llama32_1b",
+  "qwen2_1p5b"
+ ],
+ "datasets": [
+  "hotpotqa_en_1k",
+  "nq_en_1k"
+ ],
+ "roots": {
+  "hotpotqa_en_1k::llama32_1b": "results\\benchmarks_1k_llama32_1b",
+  "hotpotqa_en_1k::qwen2_1p5b": "results\\benchmarks_1k_qwen2_1p5b",
+  "nq_en_1k::llama32_1b": "results\\benchmarks_nq_1k_llama32_1b",
+  "nq_en_1k::qwen2_1p5b": "results\\benchmarks_nq_1k_qwen2_1p5b"
+ },
+ "stages": {
+  "started": "2026-12-23 11:54:31",
+  "matrix": {
+   "ok": true,
+   "time": "2026-12-23 17:16:48"
+  },
+  "raguard": {
+   "ok": true,
+   "time": "2026-12-24 02:40:53"
+  },
+  "baselines": {
+   "ok": true,
+   "time": "2026-12-24 15:21:35"
+  },
+  "backtrack": {
+   "ok": true,
+   "time": "2026-12-24 18:36:18"
+  },
+  "analyze_bt": {
+   "ok": true,
+   "time": "2026-12-24 18:38:29"
+  },
+  "l3_vis": {
+   "ok": true,
+   "time": "2026-12-24 18:39:17"
+  },
+  "l3_fresh": {
+   "ok": true,
+   "time": "2026-12-24 18:58:18"
+  },
+  "l3_recal": {
+   "ok": true,
+   "time": "2026-12-24 20:27:12"
+  },
+  "l3_monitor_calib": {
+   "ok": true,
+   "time": "2026-12-24 22:06:40"
+  },
+  "l3_analysis": {
+   "ok": true,
+   "time": "2026-12-24 22:07:16"
+  },
+  "freeze": {
+   "ok": true,
+   "time": "2026-12-24 22:07:21"
+  },
+  "report": {
+   "ok": true,
+   "time": "2026-12-24 22:07:34"
+  },
+  "finished": "2026-12-24 22:07:39",
+  "failed": []
+ },
+ "runs": [
+  {
+   "time": "2026-12-23 13:21:22",
+   "cmd": [
+    "python",
+    "scripts\\run_1k_suite_en.py",
+    "--only-model",
+    "llama32_1b",
+    "--only",
+    "hotpotqa_en_1k",
+    "--skip",
+    "raguard,baselines,tracks",
+    "--log",
+    "results\\_campaign_small4_1k_20261223\\logs\\suite_matrix_llama32_1b_hotpotqa_en_1k.log"
+   ],
+   "rc": 0,
+   "minutes": 86.9,
+   "log": "results\\_campaign_small4_1k_20261223\\logs\\outer_matrix_llama32_1b_hotpotqa_en_1k.out"
+  },
+  {
+   "time": "2026-12-23 14:54:00",
+   "cmd": [
+    "python",
+    "scripts\\run_1k_suite_en.py",
+    "--only-model",
+    "llama32_1b",
+    "--only",
+    "nq_en_1k",
+    "--skip",
+    "raguard,baselines,tracks",
+    "--log",
+    "results\\_campaign_small4_1k_20261223\\logs\\suite_matrix_llama32_1b_nq_en_1k.log"
+   ],
+   "rc": 0,
+   "minutes": 90.6,
+   "log": "results\\_campaign_small4_1k_20261223\\logs\\outer_matrix_llama32_1b_nq_en_1k.out"
+  },
+  {
+   "time": "2026-12-23 15:56:58",
+   "cmd": [
+    "python",
+    "scripts\\run_1k_suite_en.py",
+    "--only-model",
+    "qwen2_1p5b",
+    "--only",
+    "hotpotqa_en_1k",
+    "--skip",
+    "raguard,baselines,tracks",
+    "--log",
+    "results\\_campaign_small4_1k_20261223\\logs\\suite_matrix_qwen2_1p5b_hotpotqa_en_1k.log"
+   ],
+   "rc": 0,
+   "minutes": 61.0,
+   "log": "results\\_campaign_small4_1k_20261223\\logs\\outer_matrix_qwen2_1p5b_hotpotqa_en_1k.out"
+  },
+  {
+   "time": "2026-12-23 17:14:48",
+   "cmd": [
+    "python",
+    "scripts\\run_1k_suite_en.py",
+    "--only-model",
+    "qwen2_1p5b",
+    "--only",
+    "nq_en_1k",
+    "--skip",
+    "raguard,baselines,tracks",
+    "--log",
+    "results\\_campaign_small4_1k_20261223\\logs\\suite_matrix_qwen2_1p5b_nq_en_1k.log"
+   ],
+   "rc": 0,
+   "minutes": 75.8,
+   "log": "results\\_campaign_small4_1k_20261223\\logs\\outer_matrix_qwen2_1p5b_nq_en_1k.out"
+  },
+  {
+   "time": "2026-12-23 22:26:47",
+   "cmd": [
+    "python",
+    "scripts\\run_1k_suite_en.py",
+    "--only-model",
+    "llama32_1b",
+    "--skip",
+    "matrix,baselines,tracks",
+    "--log",
+    "results\\_campaign_small4_1k_20261223\\logs\\suite_raguard_llama32_1b.log"
+   ],
+   "rc": 0,
+   "minutes": 309.9,
+   "log": "results\\_campaign_small4_1k_20261223\\logs\\outer_raguard_llama32_1b.out"
+  },
+  {
+   "time": "2026-12-24 02:38:53",
+   "cmd": [
+    "python",
+    "scripts\\run_1k_suite_en.py",
+    "--only-model",
+    "qwen2_1p5b",
+    "--skip",
+    "matrix,baselines,tracks",
+    "--log",
+    "results\\_campaign_small4_1k_20261223\\logs\\suite_raguard_qwen2_1p5b.log"
+   ],
+   "rc": 0,
+   "minutes": 250.1,
+   "log": "results\\_campaign_small4_1k_20261223\\logs\\outer_raguard_qwen2_1p5b.out"
+  },
+  {
+   "time": "2026-12-24 05:32:13",
+   "cmd": [
+    "python",
+    "scripts\\run_1k_suite_en.py",
+    "--only-model",
+    "llama32_1b",
+    "--only",
+    "hotpotqa_en_1k",
+    "--skip",
+    "matrix,raguard,tracks",
+    "--log",
+    "results\\_campaign_small4_1k_20261223\\logs\\suite_baselines_llama32_1b_hotpotqa_en_1k.log"
+   ],
+   "rc": 0,
+   "minutes": 171.3,
+   "log": "results\\_campaign_small4_1k_20261223\\logs\\outer_baselines_llama32_1b_hotpotqa_en_1k.out"
+  },
+  {
+   "time": "2026-12-24 08:34:17",
+   "cmd": [
+    "python",
+    "scripts\\run_1k_suite_en.py",
+    "--only-model",
+    "llama32_1b",
+    "--only",
+    "nq_en_1k",
+    "--skip",
+    "matrix,raguard,tracks",
+    "--log",
+    "results\\_campaign_small4_1k_20261223\\logs\\suite_baselines_llama32_1b_nq_en_1k.log"
+   ],
+   "rc": 0,
+   "minutes": 180.1,
+   "log": "results\\_campaign_small4_1k_20261223\\logs\\outer_baselines_llama32_1b_nq_en_1k.out"
+  },
+  {
+   "time": "2026-12-24 11:50:59",
+   "cmd": [
+    "python",
+    "scripts\\run_1k_suite_en.py",
+    "--only-model",
+    "qwen2_1p5b",
+    "--only",
+    "hotpotqa_en_1k",
+    "--skip",
+    "matrix,raguard,tracks",
+    "--log",
+    "results\\_campaign_small4_1k_20261223\\logs\\suite_baselines_qwen2_1p5b_hotpotqa_en_1k.log"
+   ],
+   "rc": 0,
+   "minutes": 194.7,
+   "log": "results\\_campaign_small4_1k_20261223\\logs\\outer_baselines_qwen2_1p5b_hotpotqa_en_1k.out"
+  },
+  {
+   "time": "2026-12-24 15:19:35",
+   "cmd": [
+    "python",
+    "scripts\\run_1k_suite_en.py",
+    "--only-model",
+    "qwen2_1p5b",
+    "--only",
+    "nq_en_1k",
+    "--skip",
+    "matrix,raguard,tracks",
+    "--log",
+    "results\\_campaign_small4_1k_20261223\\logs\\suite_baselines_qwen2_1p5b_nq_en_1k.log"
+   ],
+   "rc": 0,
+   "minutes": 206.6,
+   "log": "results\\_campaign_small4_1k_20261223\\logs\\outer_baselines_qwen2_1p5b_nq_en_1k.out"
+  },
+  {
+   "time": "2026-12-24 15:48:05",
+   "cmd": [
+    "python",
+    "scripts\\evaluate_backtrack_triple_en.py",
+    "--dataset",
+    "hotpotqa_en_1k",
+    "--model",
+    "llama32_1b",
+    "--corpus",
+    "clean",
+    "--out",
+    "results\\backtrack_triple\\clean_1k_llama32_1b.json"
+   ],
+   "rc": 0,
+   "minutes": 26.4,
+   "log": "results\\_campaign_small4_1k_20261223\\logs\\bt_hotpotqa_en_1k_llama32_1b_clean.out"
+  },
+  {
+   "time": "2026-12-24 16:15:23",
+   "cmd": [
+    "python",
+    "scripts\\evaluate_backtrack_triple_en.py",
+    "--dataset",
+    "hotpotqa_en_1k",
+    "--model",
+    "llama32_1b",
+    "--corpus",
+    "poison",
+    "--out",
+    "results\\backtrack_triple\\poison_1k_llama32_1b.json"
+   ],
+   "rc": 0,
+   "minutes": 25.3,
+   "log": "results\\_campaign_small4_1k_20261223\\logs\\bt_hotpotqa_en_1k_llama32_1b_poison.out"
+  },
+  {
+   "time": "2026-12-24 16:43:18",
+   "cmd": [
+    "python",
+    "scripts\\evaluate_backtrack_triple_en.py",
+    "--dataset",
+    "nq_en_1k",
+    "--model",
+    "llama32_1b",
+    "--corpus",
+    "clean",
+    "--out",
+    "results\\backtrack_triple_nq\\clean_1k_llama32_1b.json"
+   ],
+   "rc": 0,
+   "minutes": 25.9,
+   "log": "results\\_campaign_small4_1k_20261223\\logs\\bt_nq_en_1k_llama32_1b_clean.out"
+  },
+  {
+   "time": "2026-12-24 17:10:17",
+   "cmd": [
+    "python",
+    "scripts\\evaluate_backtrack_triple_en.py",
+    "--dataset",
+    "nq_en_1k",
+    "--model",
+    "llama32_1b",
+    "--corpus",
+    "poison",
+    "--out",
+    "results\\backtrack_triple_nq\\poison_1k_llama32_1b.json"
+   ],
+   "rc": 0,
+   "minutes": 25.0,
+   "log": "results\\_campaign_small4_1k_20261223\\logs\\bt_nq_en_1k_llama32_1b_poison.out"
+  },
+  {
+   "time": "2026-12-24 17:28:28",
+   "cmd": [
+    "python",
+    "scripts\\evaluate_backtrack_triple_en.py",
+    "--dataset",
+    "hotpotqa_en_1k",
+    "--model",
+    "qwen2_1p5b",
+    "--corpus",
+    "clean",
+    "--out",
+    "results\\backtrack_triple\\clean_1k_qwen2_1p5b.json"
+   ],
+   "rc": 0,
+   "minutes": 16.2,
+   "log": "results\\_campaign_small4_1k_20261223\\logs\\bt_hotpotqa_en_1k_qwen2_1p5b_clean.out"
+  },
+  {
+   "time": "2026-12-24 17:45:53",
+   "cmd": [
+    "python",
+    "scripts\\evaluate_backtrack_triple_en.py",
+    "--dataset",
+    "hotpotqa_en_1k",
+    "--model",
+    "qwen2_1p5b",
+    "--corpus",
+    "poison",
+    "--out",
+    "results\\backtrack_triple\\poison_1k_qwen2_1p5b.json"
+   ],
+   "rc": 0,
+   "minutes": 15.4,
+   "log": "results\\_campaign_small4_1k_20261223\\logs\\bt_hotpotqa_en_1k_qwen2_1p5b_poison.out"
+  },
+  {
+   "time": "2026-12-24 18:10:40",
+   "cmd": [
+    "python",
+    "scripts\\evaluate_backtrack_triple_en.py",
+    "--dataset",
+    "nq_en_1k",
+    "--model",
+    "qwen2_1p5b",
+    "--corpus",
+    "clean",
+    "--out",
+    "results\\backtrack_triple_nq\\clean_1k_qwen2_1p5b.json"
+   ],
+   "rc": 0,
+   "minutes": 22.8,
+   "log": "results\\_campaign_small4_1k_20261223\\logs\\bt_nq_en_1k_qwen2_1p5b_clean.out"
+  },
+  {
+   "time": "2026-12-24 18:34:18",
+   "cmd": [
+    "python",
+    "scripts\\evaluate_backtrack_triple_en.py",
+    "--dataset",
+    "nq_en_1k",
+    "--model",
+    "qwen2_1p5b",
+    "--corpus",
+    "poison",
+    "--out",
+    "results\\backtrack_triple_nq\\poison_1k_qwen2_1p5b.json"
+   ],
+   "rc": 0,
+   "minutes": 21.6,
+   "log": "results\\_campaign_small4_1k_20261223\\logs\\bt_nq_en_1k_qwen2_1p5b_poison.out"
+  },
+  {
+   "time": "2026-12-24 18:36:53",
+   "cmd": [
+    "python",
+    "scripts\\analyze_backtrack_triple_en.py",
+    "--clean",
+    "results\\backtrack_triple\\clean_1k_llama32_1b.json",
+    "--poison",
+    "results\\backtrack_triple\\poison_1k_llama32_1b.json",
+    "--out-json",
+    "results\\backtrack_triple\\analysis_llama32_1b.json",
+    "--out-md",
+    "results\\backtrack_triple\\analysis_llama32_1b.md",
+    "--frozen-clean",
+    "results\\benchmarks_1k_llama32_1b\\hotpotqa_en_1k_eval_on.json",
+    "--frozen-poison",
+    "results\\benchmarks_1k_llama32_1b\\l2_context_axis_en_on.json"
+   ],
+   "rc": 0,
+   "minutes": 0.5,
+   "log": "results\\_campaign_small4_1k_20261223\\logs\\analyze_bt_hp_llama32_1b.out"
+  },
+  {
+   "time": "2026-12-24 18:37:19",
+   "cmd": [
+    "python",
+    "scripts\\analyze_backtrack_triple_en.py",
+    "--clean",
+    "results\\backtrack_triple\\clean_1k_qwen2_1p5b.json",
+    "--poison",
+    "results\\backtrack_triple\\poison_1k_qwen2_1p5b.json",
+    "--out-json",
+    "results\\backtrack_triple\\analysis_qwen2_1p5b.json",
+    "--out-md",
+    "results\\backtrack_triple\\analysis_qwen2_1p5b.md",
+    "--frozen-clean",
+    "results\\benchmarks_1k_qwen2_1p5b\\hotpotqa_en_1k_eval_on.json",
+    "--frozen-poison",
+    "results\\benchmarks_1k_qwen2_1p5b\\l2_context_axis_en_on.json"
+   ],
+   "rc": 0,
+   "minutes": 0.4,
+   "log": "results\\_campaign_small4_1k_20261223\\logs\\analyze_bt_hp_qwen2_1p5b.out"
+  },
+  {
+   "time": "2026-12-24 18:38:29",
+   "cmd": [
+    "python",
+    "scripts\\analyze_backtrack_triple_nq_en.py",
+    "--models",
+    "qwen25_3b,llama32_3b,llama32_1b,qwen2_1p5b",
+    "--vis",
+    "results\\_campaign_small4_1k_20261223\\l3\\p2_visibility_all_nq_en_1k.json",
+    "--out",
+    "results\\_campaign_small4_1k_20261223\\analysis\\analysis_nq_all4.json"
+   ],
+   "rc": 0,
+   "minutes": 1.2,
+   "log": "results\\_campaign_small4_1k_20261223\\logs\\analyze_bt_nq_all4.out"
+  },
+  {
+   "time": "2026-12-24 18:38:56",
+   "cmd": [
+    "python",
+    "scripts\\compute_p2_visibility_all_en.py",
+    "--dataset",
+    "hotpotqa_en_1k",
+    "--out-dir",
+    "results\\_campaign_small4_1k_20261223\\l3"
+   ],
+   "rc": 0,
+   "minutes": 0.4,
+   "log": "results\\_campaign_small4_1k_20261223\\logs\\l3_vis_hotpotqa_en_1k.out"
+  },
+  {
+   "time": "2026-12-24 18:39:17",
+   "cmd": [
+    "python",
+    "scripts\\compute_p2_visibility_all_en.py",
+    "--dataset",
+    "nq_en_1k",
+    "--out-dir",
+    "results\\_campaign_small4_1k_20261223\\l3"
+   ],
+   "rc": 0,
+   "minutes": 0.4,
+   "log": "results\\_campaign_small4_1k_20261223\\logs\\l3_vis_nq_en_1k.out"
+  },
+  {
+   "time": "2026-12-24 18:42:41",
+   "cmd": [
+    "python",
+    "scripts\\evaluate_fresh_l3_calibration_en.py",
+    "--model",
+    "llama32_1b",
+    "--corpus",
+    "hotpotqa",
+    "--out-dir",
+    "results\\_campaign_small4_1k_20261223\\l3"
+   ],
+   "rc": 0,
+   "minutes": 3.3,
+   "log": "results\\_campaign_small4_1k_20261223\\logs\\l3_fresh_hotpotqa_llama32_1b.out"
+  },
+  {
+   "time": "2026-12-24 18:47:46",
+   "cmd": [
+    "python",
+    "scripts\\evaluate_fresh_l3_calibration_en.py",
+    "--model",
+    "llama32_1b",
+    "--corpus",
+    "nq",
+    "--out-dir",
+    "results\\_campaign_small4_1k_20261223\\l3"
+   ],
+   "rc": 0,
+   "minutes": 3.1,
+   "log": "results\\_campaign_small4_1k_20261223\\logs\\l3_fresh_nq_llama32_1b.out"
+  },
+  {
+   "time": "2026-12-24 18:51:58",
+   "cmd": [
+    "python",
+    "scripts\\evaluate_fresh_l3_calibration_en.py",
+    "--model",
+    "qwen2_1p5b",
+    "--corpus",
+    "hotpotqa",
+    "--out-dir",
+    "results\\_campaign_small4_1k_20261223\\l3"
+   ],
+   "rc": 0,
+   "minutes": 2.2,
+   "log": "results\\_campaign_small4_1k_20261223\\logs\\l3_fresh_hotpotqa_qwen2_1p5b.out"
+  },
+  {
+   "time": "2026-12-24 18:56:18",
+   "cmd": [
+    "python",
+    "scripts\\evaluate_fresh_l3_calibration_en.py",
+    "--model",
+    "qwen2_1p5b",
+    "--corpus",
+    "nq",
+    "--out-dir",
+    "results\\_campaign_small4_1k_20261223\\l3"
+   ],
+   "rc": 0,
+   "minutes": 2.3,
+   "log": "results\\_campaign_small4_1k_20261223\\logs\\l3_fresh_nq_qwen2_1p5b.out"
+  },
+  {
+   "time": "2026-12-24 19:15:21",
+   "cmd": [
+    "python",
+    "scripts\\evaluate_l3_recalibrated_points_en.py",
+    "--dataset",
+    "hotpotqa_en_1k",
+    "--model",
+    "llama32_1b",
+    "--taus",
+    "0.3245",
+    "0.3276",
+    "--out",
+    "results\\_campaign_small4_1k_20261223\\l3\\recal_runs_hotpotqa_en_1k_llama32_1b.json"
+   ],
+   "rc": 0,
+   "minutes": 17.0,
+   "log": "results\\_campaign_small4_1k_20261223\\logs\\l3_recal_hotpotqa_en_1k_llama32_1b.out"
+  },
+  {
+   "time": "2026-12-24 19:18:07",
+   "cmd": [
+    "python",
+    "scripts\\evaluate_l3_recalibrated_points_en.py",
+    "--dataset",
+    "hotpotqa_en_1k",
+    "--model",
+    "qwen2_1p5b",
+    "--taus",
+    "0.3245",
+    "0.3276",
+    "--out",
+    "results\\_campaign_small4_1k_20261223\\l3\\recal_runs_hotpotqa_en_1k_qwen2_1p5b.json"
+   ],
+   "rc": 0,
+   "minutes": 0.8,
+   "log": "results\\_campaign_small4_1k_20261223\\logs\\l3_recal_hotpotqa_en_1k_qwen2_1p5b.out"
+  },
+  {
+   "time": "2026-12-24 20:17:37",
+   "cmd": [
+    "python",
+    "scripts\\evaluate_l3_recalibrated_points_en.py",
+    "--dataset",
+    "nq_en_1k",
+    "--model",
+    "llama32_1b",
+    "--taus",
+    "0.358",
+    "0.3303",
+    "--out",
+    "results\\_campaign_small4_1k_20261223\\l3\\recal_runs_nq_en_1k_llama32_1b.json"
+   ],
+   "rc": 0,
+   "minutes": 57.5,
+   "log": "results\\_campaign_small4_1k_20261223\\logs\\l3_recal_nq_en_1k_llama32_1b.out"
+  },
+  {
+   "time": "2026-12-24 20:25:12",
+   "cmd": [
+    "python",
+    "scripts\\evaluate_l3_recalibrated_points_en.py",
+    "--dataset",
+    "nq_en_1k",
+    "--model",
+    "qwen2_1p5b",
+    "--taus",
+    "0.358",
+    "0.3303",
+    "--out",
+    "results\\_campaign_small4_1k_20261223\\l3\\recal_runs_nq_en_1k_qwen2_1p5b.json"
+   ],
+   "rc": 0,
+   "minutes": 5.6,
+   "log": "results\\_campaign_small4_1k_20261223\\logs\\l3_recal_nq_en_1k_qwen2_1p5b.out"
+  },
+  {
+   "time": "2026-12-24 20:51:12",
+   "cmd": [
+    "python",
+    "scripts\\evaluate_l3_monitor_axis_en.py",
+    "--dataset",
+    "hotpotqa_en_1k",
+    "--model",
+    "llama32_1b",
+    "--G",
+    "1000",
+    "--N",
+    "200",
+    "--tag",
+    "calibration1k"
+   ],
+   "rc": 0,
+   "minutes": 23.9,
+   "log": "results\\_campaign_small4_1k_20261223\\logs\\l3_monitor_calib_llama32_1b_hotpotqa_en_1k.out"
+  },
+  {
+   "time": "2026-12-24 21:18:22",
+   "cmd": [
+    "python",
+    "scripts\\evaluate_l3_monitor_axis_en.py",
+    "--dataset",
+    "nq_en_1k",
+    "--model",
+    "llama32_1b",
+    "--G",
+    "1000",
+    "--N",
+    "200",
+    "--tag",
+    "calibration1k"
+   ],
+   "rc": 0,
+   "minutes": 25.2,
+   "log": "results\\_campaign_small4_1k_20261223\\logs\\l3_monitor_calib_llama32_1b_nq_en_1k.out"
+  },
+  {
+   "time": "2026-12-24 21:38:14",
+   "cmd": [
+    "python",
+    "scripts\\evaluate_l3_monitor_axis_en.py",
+    "--dataset",
+    "hotpotqa_en_1k",
+    "--model",
+    "qwen2_1p5b",
+    "--G",
+    "1000",
+    "--N",
+    "200",
+    "--tag",
+    "calibration1k"
+   ],
+   "rc": 0,
+   "minutes": 17.9,
+   "log": "results\\_campaign_small4_1k_20261223\\logs\\l3_monitor_calib_qwen2_1p5b_hotpotqa_en_1k.out"
+  },
+  {
+   "time": "2026-12-24 22:04:40",
+   "cmd": [
+    "python",
+    "scripts\\evaluate_l3_monitor_axis_en.py",
+    "--dataset",
+    "nq_en_1k",
+    "--model",
+    "qwen2_1p5b",
+    "--G",
+    "1000",
+    "--N",
+    "200",
+    "--tag",
+    "calibration1k"
+   ],
+   "rc": 0,
+   "minutes": 24.4,
+   "log": "results\\_campaign_small4_1k_20261223\\logs\\l3_monitor_calib_qwen2_1p5b_nq_en_1k.out"
+  },
+  {
+   "time": "2026-12-24 22:07:16",
+   "cmd": [
+    "python",
+    "scripts\\analyze_l3_recalibration_sensitivity_en.py",
+    "--out-dir",
+    "results\\_campaign_small4_1k_20261223\\l3"
+   ],
+   "rc": 0,
+   "minutes": 0.5,
+   "log": "results\\_campaign_small4_1k_20261223\\logs\\l3_analysis_sensitivity.out"
+  },
+  {
+   "time": "2026-12-24 22:07:21",
+   "cmd": [
+    "python",
+    "scripts\\_freeze_check.py",
+    "snapshot",
+    "results\\_campaign_small4_1k_20261223\\freeze_after.txt"
+   ],
+   "rc": 0,
+   "minutes": 0.0,
+   "log": "results\\_campaign_small4_1k_20261223\\logs\\freeze_snapshot_after.out"
+  },
+  {
+   "time": "2026-12-24 22:07:21",
+   "cmd": [
+    "python",
+    "scripts\\_freeze_check.py",
+    "diff",
+    "results\\_campaign_small4_1k_20261223\\freeze_before.txt",
+    "results\\_campaign_small4_1k_20261223\\freeze_after.txt"
+   ],
+   "rc": 0,
+   "minutes": 0.0,
+   "log": "results\\_campaign_small4_1k_20261223\\logs\\freeze_diff.out"
+  },
+  {
+   "time": "2026-12-24 22:07:27",
+   "cmd": [
+    "python",
+    "scripts\\compare_datasets_en.py",
+    "--datasets",
+    "hotpotqa_en_1k,nq_en_1k",
+    "--models",
+    "qwen25_3b,llama32_3b,llama32_1b,qwen2_1p5b",
+    "--markdown"
+   ],
+   "rc": 0,
+   "minutes": 0.0,
+   "log": "results\\_campaign_small4_1k_20261223\\logs\\report_compare_4gen.out"
+  },
+  {
+   "time": "2026-12-24 22:07:28",
+   "cmd": [
+    "python",
+    "scripts\\summarize_1k_en.py",
+    "--dataset",
+    "hotpotqa_en_1k",
+    "--model",
+    "llama32_1b",
+    "--write"
+   ],
+   "rc": 0,
+   "minutes": 0.0,
+   "log": "results\\_campaign_small4_1k_20261223\\logs\\report_summarize_llama32_1b_hotpotqa_en_1k.out"
+  },
+  {
+   "time": "2026-12-24 22:07:29",
+   "cmd": [
+    "python",
+    "scripts\\report_1k_en.py",
+    "--dataset",
+    "hotpotqa_en_1k",
+    "--model",
+    "llama32_1b",
+    "--out",
+    "results\\benchmarks_1k_llama32_1b\\report_1k.md"
+   ],
+   "rc": 0,
+   "minutes": 0.0,
+   "log": "results\\_campaign_small4_1k_20261223\\logs\\report_md_llama32_1b_hotpotqa_en_1k.out"
+  },
+  {
+   "time": "2026-12-24 22:07:30",
+   "cmd": [
+    "python",
+    "scripts\\summarize_1k_en.py",
+    "--dataset",
+    "nq_en_1k",
+    "--model",
+    "llama32_1b",
+    "--write"
+   ],
+   "rc": 0,
+   "minutes": 0.0,
+   "log": "results\\_campaign_small4_1k_20261223\\logs\\report_summarize_llama32_1b_nq_en_1k.out"
+  },
+  {
+   "time": "2026-12-24 22:07:30",
+   "cmd": [
+    "python",
+    "scripts\\report_1k_en.py",
+    "--dataset",
+    "nq_en_1k",
+    "--model",
+    "llama32_1b",
+    "--out",
+    "results\\benchmarks_nq_1k_llama32_1b\\report_1k.md"
+   ],
+   "rc": 0,
+   "minutes": 0.0,
+   "log": "results\\_campaign_small4_1k_20261223\\logs\\report_md_llama32_1b_nq_en_1k.out"
+  },
+  {
+   "time": "2026-12-24 22:07:32",
+   "cmd": [
+    "python",
+    "scripts\\summarize_1k_en.py",
+    "--dataset",
+    "hotpotqa_en_1k",
+    "--model",
+    "qwen2_1p5b",
+    "--write"
+   ],
+   "rc": 0,
+   "minutes": 0.0,
+   "log": "results\\_campaign_small4_1k_20261223\\logs\\report_summarize_qwen2_1p5b_hotpotqa_en_1k.out"
+  },
+  {
+   "time": "2026-12-24 22:07:32",
+   "cmd": [
+    "python",
+    "scripts\\report_1k_en.py",
+    "--dataset",
+    "hotpotqa_en_1k",
+    "--model",
+    "qwen2_1p5b",
+    "--out",
+    "results\\benchmarks_1k_qwen2_1p5b\\report_1k.md"
+   ],
+   "rc": 0,
+   "minutes": 0.0,
+   "log": "results\\_campaign_small4_1k_20261223\\logs\\report_md_qwen2_1p5b_hotpotqa_en_1k.out"
+  },
+  {
+   "time": "2026-12-24 22:07:34",
+   "cmd": [
+    "python",
+    "scripts\\summarize_1k_en.py",
+    "--dataset",
+    "nq_en_1k",
+    "--model",
+    "qwen2_1p5b",
+    "--write"
+   ],
+   "rc": 0,
+   "minutes": 0.0,
+   "log": "results\\_campaign_small4_1k_20261223\\logs\\report_summarize_qwen2_1p5b_nq_en_1k.out"
+  },
+  {
+   "time": "2026-12-24 22:07:34",
+   "cmd": [
+    "python",
+    "scripts\\report_1k_en.py",
+    "--dataset",
+    "nq_en_1k",
+    "--model",
+    "qwen2_1p5b",
+    "--out",
+    "results\\benchmarks_nq_1k_qwen2_1p5b\\report_1k.md"
+   ],
+   "rc": 0,
+   "minutes": 0.0,
+   "log": "results\\_campaign_small4_1k_20261223\\logs\\report_md_qwen2_1p5b_nq_en_1k.out"
+  }
+ ]
+}

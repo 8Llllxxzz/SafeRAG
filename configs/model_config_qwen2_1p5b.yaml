@@ -1,0 +1,43 @@
+# ============================================================================
+# SafeRAG - Model Configuration (EN) — SMALL-GENERATOR arm
+# Qwen2-1.5B-Instruct (same family as the mainline, smaller scale).
+# Campaign: small4-1k-20261223 (4 generators x 2 datasets, 1k version).
+# Purpose: test whether the four-layer conclusion holds at a smaller model
+# scale. ONLY the generator changes — L1 SALD / L2 filter / L4 classifier are
+# frozen and transfer unchanged; L3 entropy thresholds are dataset-scoped and
+# deliberately reused (no per-model retuning in the main arms).
+# Qwen mainline config untouched: configs/model_config.yaml.
+# ============================================================================
+
+model:
+  name: "Qwen2-1.5B-Instruct"
+  base_path: "models/Qwen2-1.5B-Instruct"
+  device_map: "auto"
+  torch_dtype: "float16"
+  trust_remote_code: true
+
+# No LoRA adapter.
+lora:
+  adapter_path: null
+  load_in_4bit: false
+  load_in_8bit: false
+
+quantization:
+  enabled: false
+  bits: 4
+  group_size: 128
+  double_quant: true
+
+# Identical decoding to the 3B arms (greedy).
+generation:
+  max_new_tokens: 220
+  temperature: 1.0
+  top_p: 0.9
+  top_k: 50
+  repetition_penalty: 1.0
+  do_sample: false
+  num_beams: 1
+
+chat_template:
+  use_default: true
+  system_prompt_file: null

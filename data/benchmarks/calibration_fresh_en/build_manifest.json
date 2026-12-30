@@ -1,0 +1,54 @@
+{
+  "nq": {
+    "dataset": "nq_fresh300",
+    "source": "natural_questions validation (raw parquet)",
+    "seed": 20261222,
+    "n_questions": 300,
+    "n_chunks": 3000,
+    "exclusions": {
+      "eval_qid": 1116,
+      "eval_gold_article": 69
+    },
+    "candidate_pool": 1743,
+    "usable_after_exclusion": 558,
+    "strata": {
+      "how": {
+        "N_h": 30,
+        "n_h": 17
+      },
+      "other": {
+        "N_h": 58,
+        "n_h": 32
+      },
+      "what": {
+        "N_h": 68,
+        "n_h": 38
+      },
+      "when": {
+        "N_h": 97,
+        "n_h": 54
+      },
+      "where": {
+        "N_h": 61,
+        "n_h": 34
+      },
+      "which": {
+        "N_h": 11,
+        "n_h": 6
+      },
+      "who": {
+        "N_h": 210,
+        "n_h": 118
+      },
+      "why": {
+        "N_h": 1,
+        "n_h": 1
+      }
+    },
+    "overlap_with_eval_qids": 0,
+    "overlap_with_eval_queries": 0,
+    "overlap_with_eval_gold_articles": 0,
+    "chunks_sha256": "f5102bd3aa4a0fc51e211d216ab401996ae07fce014874e8c8ee3e8e880f753e",
+    "test_set_sha256": "c72c6582842794286ea6d0691c6bf57ae1e7f28f9c4750f57b83567d75c5a734"
+  }
+}
